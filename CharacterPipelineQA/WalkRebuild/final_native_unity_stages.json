@@ -1,0 +1,446 @@
+[
+  {
+    "stage": "D Preview",
+    "frame": 1,
+    "error": 0.193834,
+    "worst": "Foot.R"
+  },
+  {
+    "stage": "D Preview",
+    "frame": 2,
+    "error": 0.180608273,
+    "worst": "Foot.R"
+  },
+  {
+    "stage": "D Preview",
+    "frame": 3,
+    "error": 0.169023737,
+    "worst": "Foot.L"
+  },
+  {
+    "stage": "D Preview",
+    "frame": 4,
+    "error": 0.196320385,
+    "worst": "Foot.L"
+  },
+  {
+    "stage": "D Preview",
+    "frame": 5,
+    "error": 0.212555408,
+    "worst": "Foot.L"
+  },
+  {
+    "stage": "D Preview",
+    "frame": 6,
+    "error": 0.220322162,
+    "worst": "Foot.L"
+  },
+  {
+    "stage": "D Preview",
+    "frame": 7,
+    "error": 0.222888529,
+    "worst": "Foot.L"
+  },
+  {
+    "stage": "D Preview",
+    "frame": 8,
+    "error": 0.222525269,
+    "worst": "Foot.L"
+  },
+  {
+    "stage": "D Preview",
+    "frame": 9,
+    "error": 0.234520718,
+    "worst": "Foot.R"
+  },
+  {
+    "stage": "D Preview",
+    "frame": 10,
+    "error": 0.269787878,
+    "worst": "Foot.R"
+  },
+  {
+    "stage": "D Preview",
+    "frame": 11,
+    "error": 0.286619574,
+    "worst": "Foot.R"
+  },
+  {
+    "stage": "D Preview",
+    "frame": 12,
+    "error": 0.2833658,
+    "worst": "Foot.R"
+  },
+  {
+    "stage": "D Preview",
+    "frame": 13,
+    "error": 0.2818472,
+    "worst": "Foot.R"
+  },
+  {
+    "stage": "D Preview",
+    "frame": 14,
+    "error": 0.259639829,
+    "worst": "Foot.R"
+  },
+  {
+    "stage": "D Preview",
+    "frame": 15,
+    "error": 0.227344543,
+    "worst": "Foot.L"
+  },
+  {
+    "stage": "D Preview",
+    "frame": 16,
+    "error": 0.222179279,
+    "worst": "Foot.L"
+  },
+  {
+    "stage": "D Preview",
+    "frame": 17,
+    "error": 0.21498549,
+    "worst": "Foot.L"
+  },
+  {
+    "stage": "D Preview",
+    "frame": 18,
+    "error": 0.2056694,
+    "worst": "Foot.L"
+  },
+  {
+    "stage": "D Preview",
+    "frame": 19,
+    "error": 0.193833888,
+    "worst": "Foot.L"
+  },
+  {
+    "stage": "D Preview",
+    "frame": 20,
+    "error": 0.180607334,
+    "worst": "Foot.L"
+  },
+  {
+    "stage": "D Preview",
+    "frame": 21,
+    "error": 0.16902478,
+    "worst": "Foot.R"
+  },
+  {
+    "stage": "D Preview",
+    "frame": 22,
+    "error": 0.196320459,
+    "worst": "Foot.R"
+  },
+  {
+    "stage": "D Preview",
+    "frame": 23,
+    "error": 0.212555453,
+    "worst": "Foot.R"
+  },
+  {
+    "stage": "D Preview",
+    "frame": 24,
+    "error": 0.220322028,
+    "worst": "Foot.R"
+  },
+  {
+    "stage": "D Preview",
+    "frame": 25,
+    "error": 0.222889841,
+    "worst": "Foot.R"
+  },
+  {
+    "stage": "D Preview",
+    "frame": 26,
+    "error": 0.222525,
+    "worst": "Foot.R"
+  },
+  {
+    "stage": "D Preview",
+    "frame": 27,
+    "error": 0.234522268,
+    "worst": "Foot.L"
+  },
+  {
+    "stage": "D Preview",
+    "frame": 28,
+    "error": 0.269787341,
+    "worst": "Foot.L"
+  },
+  {
+    "stage": "D Preview",
+    "frame": 29,
+    "error": 0.286615551,
+    "worst": "Foot.L"
+  },
+  {
+    "stage": "D Preview",
+    "frame": 30,
+    "error": 0.283364654,
+    "worst": "Foot.L"
+  },
+  {
+    "stage": "D Preview",
+    "frame": 31,
+    "error": 0.2818491,
+    "worst": "Foot.L"
+  },
+  {
+    "stage": "D Preview",
+    "frame": 32,
+    "error": 0.2596392,
+    "worst": "Foot.L"
+  },
+  {
+    "stage": "D Preview",
+    "frame": 33,
+    "error": 0.227345109,
+    "worst": "Foot.R"
+  },
+  {
+    "stage": "D Preview",
+    "frame": 34,
+    "error": 0.2221794,
+    "worst": "Foot.R"
+  },
+  {
+    "stage": "D Preview",
+    "frame": 35,
+    "error": 0.214985237,
+    "worst": "Foot.R"
+  },
+  {
+    "stage": "D Preview",
+    "frame": 36,
+    "error": 0.2056695,
+    "worst": "Foot.R"
+  },
+  {
+    "stage": "D Preview",
+    "frame": 37,
+    "error": 0.193834424,
+    "worst": "Foot.R"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 1,
+    "error": 0.193834066,
+    "worst": "Foot.R"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 2,
+    "error": 0.180608392,
+    "worst": "Foot.R"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 3,
+    "error": 0.169023812,
+    "worst": "Foot.L"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 4,
+    "error": 0.196320489,
+    "worst": "Foot.L"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 5,
+    "error": 0.212555423,
+    "worst": "Foot.L"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 6,
+    "error": 0.220322028,
+    "worst": "Foot.L"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 7,
+    "error": 0.2228886,
+    "worst": "Foot.L"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 8,
+    "error": 0.2225255,
+    "worst": "Foot.L"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 9,
+    "error": 0.234520882,
+    "worst": "Foot.R"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 10,
+    "error": 0.2697876,
+    "worst": "Foot.R"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 11,
+    "error": 0.286619663,
+    "worst": "Foot.R"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 12,
+    "error": 0.283365816,
+    "worst": "Foot.R"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 13,
+    "error": 0.281847358,
+    "worst": "Foot.R"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 14,
+    "error": 0.259639621,
+    "worst": "Foot.R"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 15,
+    "error": 0.227344662,
+    "worst": "Foot.L"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 16,
+    "error": 0.222179279,
+    "worst": "Foot.L"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 17,
+    "error": 0.214985713,
+    "worst": "Foot.L"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 18,
+    "error": 0.205669865,
+    "worst": "Foot.L"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 19,
+    "error": 0.193834186,
+    "worst": "Foot.L"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 20,
+    "error": 0.180607542,
+    "worst": "Foot.L"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 21,
+    "error": 0.169024721,
+    "worst": "Foot.R"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 22,
+    "error": 0.196320131,
+    "worst": "Foot.R"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 23,
+    "error": 0.212555155,
+    "worst": "Foot.R"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 24,
+    "error": 0.220321938,
+    "worst": "Foot.R"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 25,
+    "error": 0.2228894,
+    "worst": "Foot.R"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 26,
+    "error": 0.222524822,
+    "worst": "Foot.R"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 27,
+    "error": 0.234522462,
+    "worst": "Foot.L"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 28,
+    "error": 0.2697878,
+    "worst": "Foot.L"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 29,
+    "error": 0.2866161,
+    "worst": "Foot.L"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 30,
+    "error": 0.283365458,
+    "worst": "Foot.L"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 31,
+    "error": 0.2818494,
+    "worst": "Foot.L"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 32,
+    "error": 0.2596397,
+    "worst": "Foot.L"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 33,
+    "error": 0.227344558,
+    "worst": "Foot.R"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 34,
+    "error": 0.22217913,
+    "worst": "Foot.R"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 35,
+    "error": 0.214984864,
+    "worst": "Foot.R"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 36,
+    "error": 0.20566909,
+    "worst": "Foot.R"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 37,
+    "error": 0.193834066,
+    "worst": "Foot.R"
+  }
+]

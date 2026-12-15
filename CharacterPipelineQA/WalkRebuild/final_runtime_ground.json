@@ -1,0 +1,3498 @@
+[
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": -0.00218658149,
+    "speed": 0.6998028,
+    "rate": 1.11767733
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": -0.00213720649,
+    "speed": 0.700080752,
+    "rate": 1.11812127
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00221781433,
+    "speed": 0.6998295,
+    "rate": 1.11772
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00221776217,
+    "speed": 0.699961841,
+    "rate": 1.11793125
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00187523663,
+    "speed": 0.6998211,
+    "rate": 1.11770654
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.0018755272,
+    "speed": 0.6998846,
+    "rate": 1.11780787
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00163628161,
+    "speed": 0.6998355,
+    "rate": 1.11772943
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00163737684,
+    "speed": 0.699946046,
+    "rate": 1.11790609
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00206777453,
+    "speed": 0.69982177,
+    "rate": 1.11770761
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00206597149,
+    "speed": 0.700062037,
+    "rate": 1.11809134
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": -0.00104612112,
+    "speed": 0.6998229,
+    "rate": 1.1177094
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": -0.00178491324,
+    "speed": 0.699959,
+    "rate": 1.11792672
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.002212435,
+    "speed": 0.6998292,
+    "rate": 1.11771953
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00221272558,
+    "speed": 0.700115561,
+    "rate": 1.11817682
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00197630376,
+    "speed": 0.6998277,
+    "rate": 1.117717
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00198029727,
+    "speed": 0.6999278,
+    "rate": 1.11787689
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00163589418,
+    "speed": 0.699829757,
+    "rate": 1.11772037
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00163755566,
+    "speed": 0.7000456,
+    "rate": 1.118065
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00210186839,
+    "speed": 0.6998371,
+    "rate": 1.117732
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00209968537,
+    "speed": 0.7001364,
+    "rate": 1.11821008
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00192388892,
+    "speed": 0.6998319,
+    "rate": 1.11772382
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00191833824,
+    "speed": 0.7000972,
+    "rate": 1.11814749
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00217708945,
+    "speed": 0.699830234,
+    "rate": 1.11772108
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.0021712184,
+    "speed": 0.7000091,
+    "rate": 1.11800683
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00186594576,
+    "speed": 0.699829936,
+    "rate": 1.1177206
+  },
+  {
+    "player": false,
+    "id": -41080,
+    "name": "Crossing Pedestrian 2",
+    "gap": 0.002075836,
+    "speed": 0.4641309,
+    "rate": 0.741278231
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00175748765,
+    "speed": 0.699824,
+    "rate": 1.11771107
+  },
+  {
+    "player": false,
+    "id": -41080,
+    "name": "Crossing Pedestrian 2",
+    "gap": 0.00193287432,
+    "speed": 0.6856398,
+    "rate": 1.09505713
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00205712765,
+    "speed": 0.6998358,
+    "rate": 1.1177299
+  },
+  {
+    "player": false,
+    "id": -41080,
+    "name": "Crossing Pedestrian 2",
+    "gap": 0.00190900266,
+    "speed": 0.6989141,
+    "rate": 1.11625791
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00187609345,
+    "speed": 0.6998321,
+    "rate": 1.11772406
+  },
+  {
+    "player": false,
+    "id": -41080,
+    "name": "Crossing Pedestrian 2",
+    "gap": 0.00221070647,
+    "speed": 0.699758232,
+    "rate": 1.117606
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.002151534,
+    "speed": 0.699808955,
+    "rate": 1.11768711
+  },
+  {
+    "player": false,
+    "id": -41080,
+    "name": "Crossing Pedestrian 2",
+    "gap": 0.001839757,
+    "speed": 0.699827552,
+    "rate": 1.11771679
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00186395645,
+    "speed": 0.6998033,
+    "rate": 1.117678
+  },
+  {
+    "player": false,
+    "id": -41080,
+    "name": "Crossing Pedestrian 2",
+    "gap": 0.00198994577,
+    "speed": 0.6998268,
+    "rate": 1.1177156
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00187754631,
+    "speed": 0.699802,
+    "rate": 1.117676
+  },
+  {
+    "player": false,
+    "id": -41080,
+    "name": "Crossing Pedestrian 2",
+    "gap": 0.002023697,
+    "speed": 0.6998295,
+    "rate": 1.11772
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.002254516,
+    "speed": 0.6998091,
+    "rate": 1.11768734
+  },
+  {
+    "player": false,
+    "id": -41080,
+    "name": "Crossing Pedestrian 2",
+    "gap": 0.00191499293,
+    "speed": 0.699830055,
+    "rate": 1.11772084
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00191251934,
+    "speed": 0.699807048,
+    "rate": 1.11768413
+  },
+  {
+    "player": false,
+    "id": -41080,
+    "name": "Crossing Pedestrian 2",
+    "gap": 0.00222034752,
+    "speed": 0.699830532,
+    "rate": 1.11772156
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00205944479,
+    "speed": 0.6998093,
+    "rate": 1.1176877
+  },
+  {
+    "player": false,
+    "id": -41080,
+    "name": "Crossing Pedestrian 2",
+    "gap": 0.00187362731,
+    "speed": 0.699836,
+    "rate": 1.11773038
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.001962319,
+    "speed": 0.6998124,
+    "rate": 1.11769259
+  },
+  {
+    "player": false,
+    "id": -41080,
+    "name": "Crossing Pedestrian 2",
+    "gap": 0.00194989145,
+    "speed": 0.699838758,
+    "rate": 1.11773467
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00188561529,
+    "speed": 0.6998058,
+    "rate": 1.1176821
+  },
+  {
+    "player": false,
+    "id": -41080,
+    "name": "Crossing Pedestrian 2",
+    "gap": 0.00205938518,
+    "speed": 0.699829,
+    "rate": 1.117719
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.0021995157,
+    "speed": 0.699810266,
+    "rate": 1.11768925
+  },
+  {
+    "player": false,
+    "id": -41080,
+    "name": "Crossing Pedestrian 2",
+    "gap": 0.00195424259,
+    "speed": 0.6998395,
+    "rate": 1.11773586
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00185468048,
+    "speed": 0.6998094,
+    "rate": 1.11768782
+  },
+  {
+    "player": false,
+    "id": -41080,
+    "name": "Crossing Pedestrian 2",
+    "gap": 0.0021816045,
+    "speed": 0.6998333,
+    "rate": 1.117726
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00181417167,
+    "speed": 0.193422467,
+    "rate": 0.308921158
+  },
+  {
+    "player": false,
+    "id": -41080,
+    "name": "Crossing Pedestrian 2",
+    "gap": 0.00186955929,
+    "speed": 0.699832857,
+    "rate": 1.11772525
+  },
+  {
+    "player": false,
+    "id": -41080,
+    "name": "Crossing Pedestrian 2",
+    "gap": 0.00181257725,
+    "speed": 0.699829161,
+    "rate": 1.11771941
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.001998797,
+    "speed": 0.3197125,
+    "rate": 0.510623
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00206711143,
+    "speed": 0.3346162,
+    "rate": 0.5344262
+  },
+  {
+    "player": false,
+    "id": -41080,
+    "name": "Crossing Pedestrian 2",
+    "gap": 0.00224773586,
+    "speed": 0.6998355,
+    "rate": 1.11772943
+  },
+  {
+    "player": false,
+    "id": -42610,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00191508234,
+    "speed": 0.700430751,
+    "rate": 1.11868024
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00198056176,
+    "speed": 0.355820328,
+    "rate": 0.568291962
+  },
+  {
+    "player": false,
+    "id": -41080,
+    "name": "Crossing Pedestrian 2",
+    "gap": 0.00191508234,
+    "speed": 0.699830234,
+    "rate": 1.11772108
+  },
+  {
+    "player": false,
+    "id": -42610,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00221915543,
+    "speed": 0.7003454,
+    "rate": 1.11854386
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00187100843,
+    "speed": 0.340088725,
+    "rate": 0.5431665
+  },
+  {
+    "player": false,
+    "id": -41080,
+    "name": "Crossing Pedestrian 2",
+    "gap": 0.002085194,
+    "speed": 0.6998272,
+    "rate": 1.11771619
+  },
+  {
+    "player": false,
+    "id": -42610,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00187514722,
+    "speed": 0.700216,
+    "rate": 1.11833715
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.0018552132,
+    "speed": 0.384895027,
+    "rate": 0.6147281
+  },
+  {
+    "player": false,
+    "id": -41080,
+    "name": "Crossing Pedestrian 2",
+    "gap": 0.00201410055,
+    "speed": 0.699833632,
+    "rate": 1.11772656
+  },
+  {
+    "player": false,
+    "id": -42610,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00184552372,
+    "speed": 0.7002043,
+    "rate": 1.11831856
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.002163725,
+    "speed": 0.3568513,
+    "rate": 0.56993854
+  },
+  {
+    "player": false,
+    "id": -41080,
+    "name": "Crossing Pedestrian 2",
+    "gap": 0.00220357627,
+    "speed": 0.699829638,
+    "rate": 1.11772013
+  },
+  {
+    "player": false,
+    "id": -42610,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00207667053,
+    "speed": 0.7004368,
+    "rate": 1.11868978
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00210293,
+    "speed": 0.3293996,
+    "rate": 0.526094556
+  },
+  {
+    "player": false,
+    "id": -41080,
+    "name": "Crossing Pedestrian 2",
+    "gap": 0.00222388655,
+    "speed": 0.6998361,
+    "rate": 1.11773038
+  },
+  {
+    "player": false,
+    "id": -42610,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00192289054,
+    "speed": 0.7003438,
+    "rate": 1.11854136
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00193025544,
+    "speed": 0.3742249,
+    "rate": 0.59768647
+  },
+  {
+    "player": false,
+    "id": -41080,
+    "name": "Crossing Pedestrian 2",
+    "gap": 0.00184833258,
+    "speed": 0.6998361,
+    "rate": 1.11773038
+  },
+  {
+    "player": false,
+    "id": -42610,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00214970112,
+    "speed": 0.7003895,
+    "rate": 1.11861432
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00192131288,
+    "speed": 0.350082248,
+    "rate": 0.5591275
+  },
+  {
+    "player": false,
+    "id": -41080,
+    "name": "Crossing Pedestrian 2",
+    "gap": 0.00200729072,
+    "speed": 0.6998323,
+    "rate": 1.11772442
+  },
+  {
+    "player": false,
+    "id": -42610,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00186310709,
+    "speed": 0.700288057,
+    "rate": 1.11845231
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00178201869,
+    "speed": 0.353407055,
+    "rate": 0.5644376
+  },
+  {
+    "player": false,
+    "id": -41080,
+    "name": "Crossing Pedestrian 2",
+    "gap": 0.00203281641,
+    "speed": 0.6998328,
+    "rate": 1.11772513
+  },
+  {
+    "player": false,
+    "id": -42610,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00180800259,
+    "speed": 0.700217068,
+    "rate": 1.118339
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.002182385,
+    "speed": 0.293861777,
+    "rate": 0.469335973
+  },
+  {
+    "player": false,
+    "id": -41080,
+    "name": "Crossing Pedestrian 2",
+    "gap": -0.00264985859,
+    "speed": 0.699831665,
+    "rate": 1.11772335
+  },
+  {
+    "player": false,
+    "id": -42610,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00225967169,
+    "speed": 0.7004987,
+    "rate": 1.11878872
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.002223866,
+    "speed": 0.287201554,
+    "rate": 0.45869872
+  },
+  {
+    "player": false,
+    "id": -41080,
+    "name": "Crossing Pedestrian 2",
+    "gap": 0.00222069025,
+    "speed": 0.699835837,
+    "rate": 1.11773
+  },
+  {
+    "player": false,
+    "id": -42610,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.006316155,
+    "speed": 0.7000623,
+    "rate": 1.1180917
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00201418065,
+    "speed": 0.271633565,
+    "rate": 0.433834583
+  },
+  {
+    "player": false,
+    "id": -41080,
+    "name": "Crossing Pedestrian 2",
+    "gap": 0.00197097659,
+    "speed": 0.6998352,
+    "rate": 1.117729
+  },
+  {
+    "player": false,
+    "id": -42610,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00215753168,
+    "speed": 0.70035094,
+    "rate": 1.11855268
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00197364762,
+    "speed": 0.227523357,
+    "rate": 0.363384783
+  },
+  {
+    "player": false,
+    "id": -41080,
+    "name": "Crossing Pedestrian 2",
+    "gap": 0.00163907558,
+    "speed": 0.6998363,
+    "rate": 1.11773086
+  },
+  {
+    "player": false,
+    "id": -42610,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00192780793,
+    "speed": 0.700324655,
+    "rate": 1.11851072
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00191440061,
+    "speed": 0.24272193,
+    "rate": 0.3876589
+  },
+  {
+    "player": false,
+    "id": -41080,
+    "name": "Crossing Pedestrian 2",
+    "gap": 0.00203983486,
+    "speed": 0.699836969,
+    "rate": 1.11773181
+  },
+  {
+    "player": false,
+    "id": -42610,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.001813978,
+    "speed": 0.700036764,
+    "rate": 1.11805093
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00190122984,
+    "speed": 0.241674691,
+    "rate": 0.385986328
+  },
+  {
+    "player": false,
+    "id": -41080,
+    "name": "Crossing Pedestrian 2",
+    "gap": -0.00127502531,
+    "speed": 0.6998317,
+    "rate": 1.11772346
+  },
+  {
+    "player": false,
+    "id": -42610,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00224299729,
+    "speed": 0.7004077,
+    "rate": 1.1186434
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00185002759,
+    "speed": 0.2593257,
+    "rate": 0.414177328
+  },
+  {
+    "player": false,
+    "id": -41080,
+    "name": "Crossing Pedestrian 2",
+    "gap": 0.0022193566,
+    "speed": 0.699837148,
+    "rate": 1.11773217
+  },
+  {
+    "player": false,
+    "id": -42610,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00190865993,
+    "speed": 0.700403869,
+    "rate": 1.11863732
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.0021524,
+    "speed": 0.25216043,
+    "rate": 0.402733445
+  },
+  {
+    "player": false,
+    "id": -41080,
+    "name": "Crossing Pedestrian 2",
+    "gap": 0.00196633488,
+    "speed": 0.2740774,
+    "rate": 0.4377377
+  },
+  {
+    "player": false,
+    "id": -42610,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00213580579,
+    "speed": 0.700502753,
+    "rate": 1.11879516
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00216801837,
+    "speed": 0.27642405,
+    "rate": 0.441485643
+  },
+  {
+    "player": false,
+    "id": -42610,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00195887685,
+    "speed": 0.7003354,
+    "rate": 1.11852789
+  },
+  {
+    "player": false,
+    "id": -42382,
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00176770985,
+    "speed": 0.7000696,
+    "rate": 1.11810338
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.0019643493,
+    "speed": 0.26521,
+    "rate": 0.4235753
+  },
+  {
+    "player": false,
+    "id": -42610,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00185320526,
+    "speed": 0.700328,
+    "rate": 1.11851609
+  },
+  {
+    "player": false,
+    "id": -42382,
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00206355,
+    "speed": 0.700352132,
+    "rate": 1.11855459
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00191356614,
+    "speed": 0.257579535,
+    "rate": 0.411388457
+  },
+  {
+    "player": false,
+    "id": -42610,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00217039883,
+    "speed": 0.700368941,
+    "rate": 1.11858153
+  },
+  {
+    "player": false,
+    "id": -42382,
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.001945205,
+    "speed": 0.7003337,
+    "rate": 1.11852527
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00190808065,
+    "speed": 0.245975643,
+    "rate": 0.392855525
+  },
+  {
+    "player": false,
+    "id": -42610,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.001876764,
+    "speed": 0.700096846,
+    "rate": 1.1181469
+  },
+  {
+    "player": false,
+    "id": -42382,
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.002172418,
+    "speed": 0.700263441,
+    "rate": 1.118413
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00193776377,
+    "speed": 0.282901257,
+    "rate": 0.4518306
+  },
+  {
+    "player": false,
+    "id": -42610,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00202021,
+    "speed": 0.700431466,
+    "rate": 1.11868131
+  },
+  {
+    "player": false,
+    "id": -42382,
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00187727064,
+    "speed": 0.7002022,
+    "rate": 1.11831522
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00175239332,
+    "speed": 0.243553013,
+    "rate": 0.38898626
+  },
+  {
+    "player": false,
+    "id": -42610,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00199176,
+    "speed": 0.7003979,
+    "rate": 1.11862779
+  },
+  {
+    "player": false,
+    "id": -42382,
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00192143768,
+    "speed": 0.7003348,
+    "rate": 1.11852694
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00216664746,
+    "speed": 0.512270868,
+    "rate": 0.818164051
+  },
+  {
+    "player": false,
+    "id": -42610,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00187802315,
+    "speed": 0.7000392,
+    "rate": 1.11805487
+  },
+  {
+    "player": false,
+    "id": -42382,
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00214668363,
+    "speed": 0.700429142,
+    "rate": 1.11867762
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00188972428,
+    "speed": 0.574092448,
+    "rate": 0.9169013
+  },
+  {
+    "player": false,
+    "id": -42610,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00223125145,
+    "speed": 0.700107157,
+    "rate": 1.11816335
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00178124569,
+    "speed": 0.6900753,
+    "rate": 1.10214114
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00172396,
+    "speed": 0.6507302,
+    "rate": 1.03930187
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00200498477,
+    "speed": 0.661456645,
+    "rate": 1.05643344
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.002235908,
+    "speed": 0.675878942,
+    "rate": 1.07946777
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.0287437588,
+    "speed": 0.6956324,
+    "rate": 1.11101663
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00191875547,
+    "speed": 0.6968016,
+    "rate": 1.11288393
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00191988237,
+    "speed": 0.767279863,
+    "rate": 1.225447
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00195382163,
+    "speed": 0.6996056,
+    "rate": 1.11736226
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00216145068,
+    "speed": 0.699794352,
+    "rate": 1.11766374
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00219358876,
+    "speed": 0.649112642,
+    "rate": 1.03671837
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.0004345514,
+    "speed": 0.699977338,
+    "rate": 1.117956
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00187205151,
+    "speed": 0.7003022,
+    "rate": 1.11847484
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00191666372,
+    "speed": 0.63592,
+    "rate": 1.015648
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00185313448,
+    "speed": 0.700002253,
+    "rate": 1.11799586
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00169889629,
+    "speed": 0.7002299,
+    "rate": 1.11835945
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00191976689,
+    "speed": 0.7702277,
+    "rate": 1.23015511
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00173778832,
+    "speed": 0.6999992,
+    "rate": 1.117991
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00210642815,
+    "speed": 0.700059533,
+    "rate": 1.11808729
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00222720578,
+    "speed": 0.7220456,
+    "rate": 1.15320194
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00226005167,
+    "speed": 0.7000017,
+    "rate": 1.117995
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00194262341,
+    "speed": 0.7002248,
+    "rate": 1.11835134
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00193281658,
+    "speed": 0.7059133,
+    "rate": 1.12743652
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00191292912,
+    "speed": 0.699998736,
+    "rate": 1.11799026
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00222013518,
+    "speed": 0.700013638,
+    "rate": 1.118014
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.002166409,
+    "speed": 0.724191248,
+    "rate": 1.15662885
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.002069801,
+    "speed": 0.700000048,
+    "rate": 1.11799228
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00198082626,
+    "speed": 0.700002968,
+    "rate": 1.11799693
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.001986403,
+    "speed": 0.7565224,
+    "rate": 1.208266
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00194336474,
+    "speed": 0.6999989,
+    "rate": 1.11799049
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00188558176,
+    "speed": 0.7002068,
+    "rate": 1.11832249
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00193562172,
+    "speed": 0.7047218,
+    "rate": 1.12553358
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00192397833,
+    "speed": 0.69999975,
+    "rate": 1.11799181
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00220850855,
+    "speed": 0.7002666,
+    "rate": 1.118418
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00222637132,
+    "speed": 0.6783597,
+    "rate": 1.08342981
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00222429261,
+    "speed": 0.7,
+    "rate": 1.11799216
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00191435963,
+    "speed": 0.70007807,
+    "rate": 1.118117
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00188030675,
+    "speed": 0.6703984,
+    "rate": 1.07071459
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00193177164,
+    "speed": 0.699998558,
+    "rate": 1.1179899
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00204101577,
+    "speed": 0.700201,
+    "rate": 1.11831319
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00205387548,
+    "speed": 0.6652968,
+    "rate": 1.06256664
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.002002243,
+    "speed": 0.700001836,
+    "rate": 1.11799514
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00196075439,
+    "speed": 0.7002756,
+    "rate": 1.1184324
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00196810439,
+    "speed": 0.70584023,
+    "rate": 1.12731981
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00201547518,
+    "speed": 0.6999992,
+    "rate": 1.117991
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00192995,
+    "speed": 0.7000945,
+    "rate": 1.1181432
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": -0.0009773187,
+    "speed": 0.7194112,
+    "rate": 1.14899445
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00191949308,
+    "speed": 0.7000045,
+    "rate": 1.11799943
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00218757987,
+    "speed": 0.700244069,
+    "rate": 1.1183821
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.0022145696,
+    "speed": 0.657986641,
+    "rate": 1.0508914
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00221375,
+    "speed": 0.699999452,
+    "rate": 1.11799133
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00194844976,
+    "speed": 0.7002657,
+    "rate": 1.11841655
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00189091638,
+    "speed": 0.674548566,
+    "rate": 1.077343
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00194574147,
+    "speed": 0.700001538,
+    "rate": 1.11799467
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00168606266,
+    "speed": 0.699944,
+    "rate": 1.11790287
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.002038082,
+    "speed": 0.655392647,
+    "rate": 1.0467484
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.001695089,
+    "speed": 0.700001061,
+    "rate": 1.117994
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00199912116,
+    "speed": 0.7003778,
+    "rate": 1.11859572
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.0019925423,
+    "speed": 0.6661301,
+    "rate": 1.06389761
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.0020592846,
+    "speed": 0.7000026,
+    "rate": 1.11799645
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00191938877,
+    "speed": 0.6999688,
+    "rate": 1.11794245
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": -0.00260380842,
+    "speed": 0.81413877,
+    "rate": 1.30028689
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00193207711,
+    "speed": 0.700003743,
+    "rate": 1.11799824
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00221337751,
+    "speed": 0.700059533,
+    "rate": 1.11808729
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00221289881,
+    "speed": 0.7819193,
+    "rate": 1.24882817
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00215173513,
+    "speed": 0.700001,
+    "rate": 1.11799383
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00197506323,
+    "speed": 0.7000684,
+    "rate": 1.11810148
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.001904387,
+    "speed": 0.639601767,
+    "rate": 1.02152824
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00189460069,
+    "speed": 0.7000002,
+    "rate": 1.11799264
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00169334933,
+    "speed": 0.700027764,
+    "rate": 1.11803663
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00197734125,
+    "speed": 0.6964902,
+    "rate": 1.1123867
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.0018119067,
+    "speed": 0.7000013,
+    "rate": 1.11799431
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00208373,
+    "speed": 0.700054049,
+    "rate": 1.11807859
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00202645734,
+    "speed": 0.699569046,
+    "rate": 1.117304
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.002105102,
+    "speed": 0.69999975,
+    "rate": 1.11799181
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.001941856,
+    "speed": 0.7003037,
+    "rate": 1.11847723
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.000816721469,
+    "speed": 0.6905336,
+    "rate": 1.10287309
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00192427635,
+    "speed": 0.7000018,
+    "rate": 1.117995
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00221963227,
+    "speed": 0.7002347,
+    "rate": 1.11836708
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.002251286,
+    "speed": 0.486070663,
+    "rate": 0.7763189
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00222170353,
+    "speed": 0.7000018,
+    "rate": 1.117995
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00191390887,
+    "speed": 0.700120032,
+    "rate": 1.118184
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.001929719,
+    "speed": 0.8376269,
+    "rate": 1.3378005
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.0019143,
+    "speed": 0.700002134,
+    "rate": 1.11799562
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00207660347,
+    "speed": 0.7000355,
+    "rate": 1.11804891
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00220616721,
+    "speed": 0.7074734,
+    "rate": 1.12992823
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.0019929558,
+    "speed": 0.700001061,
+    "rate": 1.117994
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00196643919,
+    "speed": 0.7006751,
+    "rate": 1.11907041
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.001989264,
+    "speed": 0.7136015,
+    "rate": 1.13971567
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00200513,
+    "speed": 0.7000019,
+    "rate": 1.11799526
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00193882361,
+    "speed": 0.7008533,
+    "rate": 1.11935508
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00188758038,
+    "speed": 0.796685755,
+    "rate": 1.27241218
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00192682445,
+    "speed": 0.7000016,
+    "rate": 1.11799479
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.002199404,
+    "speed": 0.7009902,
+    "rate": 1.11957371
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00217332318,
+    "speed": 0.795362234,
+    "rate": 1.27029824
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00221698731,
+    "speed": 0.7000002,
+    "rate": 1.11799264
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00190031528,
+    "speed": 0.700983644,
+    "rate": 1.11956322
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.0019104667,
+    "speed": 0.703390062,
+    "rate": 1.12340665
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00188035518,
+    "speed": 0.7000011,
+    "rate": 1.11799407
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.002036512,
+    "speed": 0.700692832,
+    "rate": 1.11909878
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00214960054,
+    "speed": 0.754982054,
+    "rate": 1.20580578
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00173980743,
+    "speed": 0.7000017,
+    "rate": 1.117995
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00197717175,
+    "speed": 0.7009274,
+    "rate": 1.11947334
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.0019507613,
+    "speed": 0.785716653,
+    "rate": 1.25489306
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00207152963,
+    "speed": 0.700000465,
+    "rate": 1.117993
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00192612782,
+    "speed": 0.700893342,
+    "rate": 1.119419
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00189651921,
+    "speed": 0.7009594,
+    "rate": 1.11952448
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00194901973,
+    "speed": 0.700001657,
+    "rate": 1.1179949
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00221882388,
+    "speed": 0.7011452,
+    "rate": 1.11982119
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00216605142,
+    "speed": 0.666930556,
+    "rate": 1.065176
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00215052068,
+    "speed": 0.7000024,
+    "rate": 1.117996
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00190517679,
+    "speed": 0.700906038,
+    "rate": 1.11943924
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.001957612,
+    "speed": 0.7618471,
+    "rate": 1.21677017
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00187693536,
+    "speed": 0.7000015,
+    "rate": 1.11799455
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00169365853,
+    "speed": 0.7009071,
+    "rate": 1.119441
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00210287236,
+    "speed": 0.6992093,
+    "rate": 1.11672938
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.0017469041,
+    "speed": 0.7000017,
+    "rate": 1.117995
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00208740681,
+    "speed": 0.7007176,
+    "rate": 1.11913836
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00198765658,
+    "speed": 0.6639249,
+    "rate": 1.06037545
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00225884467,
+    "speed": 0.7000011,
+    "rate": 1.11799407
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00192434341,
+    "speed": 0.7008169,
+    "rate": 1.119297
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00194623135,
+    "speed": 0.682788968,
+    "rate": 1.09050393
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00191368908,
+    "speed": 0.700001657,
+    "rate": 1.1179949
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00218134373,
+    "speed": 0.7009802,
+    "rate": 1.11955774
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00215019658,
+    "speed": 0.174258232,
+    "rate": 0.278313369
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.002079308,
+    "speed": 0.6999999,
+    "rate": 1.11799216
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00196609274,
+    "speed": 0.70075506,
+    "rate": 1.1191982
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00192812085,
+    "speed": 0.700000048,
+    "rate": 1.11799228
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00185229629,
+    "speed": 0.700813234,
+    "rate": 1.11929107
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00192721188,
+    "speed": 0.6999999,
+    "rate": 1.11799216
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00217833,
+    "speed": 0.7006418,
+    "rate": 1.11901724
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00223078579,
+    "speed": 0.6999999,
+    "rate": 1.11799216
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00193523243,
+    "speed": 0.700658739,
+    "rate": 1.1190443
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00185900554,
+    "speed": 0.699999869,
+    "rate": 1.117992
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00216988474,
+    "speed": 0.7009105,
+    "rate": 1.1194464
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00200557336,
+    "speed": 0.7,
+    "rate": 1.11799216
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00197473913,
+    "speed": 0.700787961,
+    "rate": 1.11925077
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00196525827,
+    "speed": 0.699999869,
+    "rate": 1.117992
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00188220292,
+    "speed": 0.7008606,
+    "rate": 1.11936677
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": -0.00265451521,
+    "speed": 0.700001538,
+    "rate": 1.11799467
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00220014527,
+    "speed": 0.700971365,
+    "rate": 1.11954367
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00221478939,
+    "speed": 0.7000012,
+    "rate": 1.11799407
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00194486976,
+    "speed": 0.7009152,
+    "rate": 1.11945391
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00187923014,
+    "speed": 0.700001,
+    "rate": 1.11799383
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.002061233,
+    "speed": 0.70075953,
+    "rate": 1.11920536
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00165779516,
+    "speed": 0.7000013,
+    "rate": 1.11799431
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.002024047,
+    "speed": 0.7003863,
+    "rate": 1.11860919
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00206977129,
+    "speed": 0.7000019,
+    "rate": 1.11799526
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": -0.00241090357,
+    "speed": 0.7000601,
+    "rate": 1.11808825
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00187333673,
+    "speed": 0.700001538,
+    "rate": 1.11799467
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00221432,
+    "speed": 0.7001136,
+    "rate": 1.11817372
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00222183764,
+    "speed": 0.7000012,
+    "rate": 1.11799407
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00192193687,
+    "speed": 0.700410366,
+    "rate": 1.11864769
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00197133422,
+    "speed": 0.700000346,
+    "rate": 1.11799276
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00176039711,
+    "speed": 0.7001192,
+    "rate": 1.11818266
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00191880018,
+    "speed": 0.700001,
+    "rate": 1.11799383
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00205814838,
+    "speed": 0.7000551,
+    "rate": 1.11808026
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00218039379,
+    "speed": 0.7000009,
+    "rate": 1.11799359
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00187425315,
+    "speed": 0.7003102,
+    "rate": 1.1184876
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00194560736,
+    "speed": 0.700000346,
+    "rate": 1.11799276
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00219950825,
+    "speed": 0.7002232,
+    "rate": 1.11834872
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00216114521,
+    "speed": 0.7000011,
+    "rate": 1.11799407
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00186991692,
+    "speed": 0.7002542,
+    "rate": 1.11839819
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00186385214,
+    "speed": 0.7000022,
+    "rate": 1.11799574
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00168407708,
+    "speed": 0.700372636,
+    "rate": 1.11858737
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00172825158,
+    "speed": 0.7000033,
+    "rate": 1.11799753
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00209569931,
+    "speed": 0.7001905,
+    "rate": 1.1182965
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.002239503,
+    "speed": 0.700001657,
+    "rate": 1.1179949
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00193206221,
+    "speed": 0.700158656,
+    "rate": 1.1182456
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00194914266,
+    "speed": 0.7000025,
+    "rate": 1.11799622
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.0021930337,
+    "speed": 0.700183451,
+    "rate": 1.11828518
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00224190578,
+    "speed": 0.7000019,
+    "rate": 1.11799526
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.001955215,
+    "speed": 0.7002981,
+    "rate": 1.11846828
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00193583593,
+    "speed": 0.7000048,
+    "rate": 1.11799991
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.0018399246,
+    "speed": 0.7002795,
+    "rate": 1.1184386
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00190655515,
+    "speed": 0.700000167,
+    "rate": 1.11799252
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00213519484,
+    "speed": 0.7001124,
+    "rate": 1.11817181
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00225628167,
+    "speed": 0.7000028,
+    "rate": 1.11799669
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.0019101128,
+    "speed": 0.7002124,
+    "rate": 1.11833155
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00191806257,
+    "speed": 0.700000346,
+    "rate": 1.11799276
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00216751173,
+    "speed": 0.700333,
+    "rate": 1.11852407
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00206457078,
+    "speed": 0.7000038,
+    "rate": 1.11799836
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00188408792,
+    "speed": 0.700176358,
+    "rate": 1.11827385
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00194477662,
+    "speed": 0.7000027,
+    "rate": 1.11799645
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00186837837,
+    "speed": 0.70038,
+    "rate": 1.11859918
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.001891695,
+    "speed": 0.700001359,
+    "rate": 1.11799443
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00219571218,
+    "speed": 0.7001015,
+    "rate": 1.11815429
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00220317766,
+    "speed": 0.7000004,
+    "rate": 1.11799288
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00190912932,
+    "speed": 0.699958444,
+    "rate": 1.11792588
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00183974206,
+    "speed": 0.699997365,
+    "rate": 1.117988
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00205934048,
+    "speed": 0.7000395,
+    "rate": 1.11805534
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00199524313,
+    "speed": 0.699998438,
+    "rate": 1.11798978
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00194457546,
+    "speed": 0.700398,
+    "rate": 1.11862791
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00198850036,
+    "speed": 0.7000005,
+    "rate": 1.11799312
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00190306827,
+    "speed": 0.7001887,
+    "rate": 1.11829364
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.001916755,
+    "speed": 0.7000033,
+    "rate": 1.11799753
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.002226457,
+    "speed": 0.7002214,
+    "rate": 1.11834586
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00221964344,
+    "speed": 0.6999999,
+    "rate": 1.11799216
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00184648484,
+    "speed": 0.7002837,
+    "rate": 1.1184454
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.001878269,
+    "speed": 0.7000025,
+    "rate": 1.11799622
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00207789987,
+    "speed": 0.7000631,
+    "rate": 1.118093
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00184881315,
+    "speed": 0.7000011,
+    "rate": 1.11799407
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00206010044,
+    "speed": 0.7001216,
+    "rate": 1.11818647
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00216779113,
+    "speed": 0.6999971,
+    "rate": 1.11798763
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00194691867,
+    "speed": 0.700285554,
+    "rate": 1.11844826
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00191685557,
+    "speed": 0.70000124,
+    "rate": 1.11799419
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00216474757,
+    "speed": 0.7000977,
+    "rate": 1.11814821
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.0020634532,
+    "speed": 0.7000058,
+    "rate": 1.11800158
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.0018629767,
+    "speed": 0.700103164,
+    "rate": 1.118157
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00194529444,
+    "speed": 0.7000014,
+    "rate": 1.11799455
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00173638016,
+    "speed": 0.7002542,
+    "rate": 1.11839819
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00189115852,
+    "speed": 0.700000763,
+    "rate": 1.11799347
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00218956918,
+    "speed": 0.7001525,
+    "rate": 1.11823583
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.0255468711,
+    "speed": 0.7000025,
+    "rate": 1.11799622
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00193435326,
+    "speed": 0.700187564,
+    "rate": 1.11829185
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.005738184,
+    "speed": 0.6999968,
+    "rate": 1.11798716
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00215852261,
+    "speed": 0.7000983,
+    "rate": 1.11814916
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00215709955,
+    "speed": 0.7000046,
+    "rate": 1.11799955
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00194262713,
+    "speed": 0.699934065,
+    "rate": 1.1178869
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00201436877,
+    "speed": 0.6705698,
+    "rate": 1.0709883
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00184586644,
+    "speed": 0.700199664,
+    "rate": 1.11831117
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00190299749,
+    "speed": 0.6971929,
+    "rate": 1.11350894
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.0022302568,
+    "speed": 0.7002345,
+    "rate": 1.11836672
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": -0.0160038471,
+    "speed": 0.6996337,
+    "rate": 1.1174072
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.001839295,
+    "speed": 0.699692,
+    "rate": 1.11750031
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.0019172132,
+    "speed": 0.699816346,
+    "rate": 1.11769891
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00199372321,
+    "speed": 0.699591458,
+    "rate": 1.11733973
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00163528323,
+    "speed": 0.699834466,
+    "rate": 1.11772788
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00200085342,
+    "speed": 0.699418366,
+    "rate": 1.11706328
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00220267475,
+    "speed": 0.699835837,
+    "rate": 1.11773
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": -0.00269050151,
+    "speed": 0.6994729,
+    "rate": 1.11715043
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00190843642,
+    "speed": 0.699832857,
+    "rate": 1.11772525
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00221201777,
+    "speed": 0.6998874,
+    "rate": 1.1178124
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00206308067,
+    "speed": 0.6998335,
+    "rate": 1.11772633
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00187257677,
+    "speed": 0.677365959,
+    "rate": 1.08184266
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00193234161,
+    "speed": 0.703650057,
+    "rate": 1.12382185
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00194185972,
+    "speed": 0.699834049,
+    "rate": 1.11772716
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00173639134,
+    "speed": 0.6980682,
+    "rate": 1.11490691
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00177462585,
+    "speed": 0.7217431,
+    "rate": 1.1527189
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00184756517,
+    "speed": 0.6998362,
+    "rate": 1.11773062
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00225824118,
+    "speed": 0.699770153,
+    "rate": 1.11762512
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00225605629,
+    "speed": 0.627287149,
+    "rate": 1.00186026
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00222618878,
+    "speed": 0.699840844,
+    "rate": 1.117738
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.0019338429,
+    "speed": 0.6998047,
+    "rate": 1.11768031
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.001952786,
+    "speed": 0.7535119,
+    "rate": 1.20345783
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00192452967,
+    "speed": 0.6998415,
+    "rate": 1.11773908
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00213942677,
+    "speed": 0.699722,
+    "rate": 1.11754823
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00218989328,
+    "speed": 0.7163126,
+    "rate": 1.14404559
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.002060458,
+    "speed": 0.6998269,
+    "rate": 1.11771572
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00186986476,
+    "speed": 0.6999806,
+    "rate": 1.11796129
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00187088922,
+    "speed": 0.7461427,
+    "rate": 1.19168818
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00197552145,
+    "speed": 0.699817538,
+    "rate": 1.11770082
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00192507356,
+    "speed": 0.6998751,
+    "rate": 1.11779273
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00172437914,
+    "speed": 0.6995747,
+    "rate": 1.117313
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00193962455,
+    "speed": 0.699816346,
+    "rate": 1.11769891
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.0021584928,
+    "speed": 0.6999317,
+    "rate": 1.11788309
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.002242228,
+    "speed": 0.6975934,
+    "rate": 1.11414862
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00219346583,
+    "speed": 0.699818134,
+    "rate": 1.11770177
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.001906015,
+    "speed": 0.700305164,
+    "rate": 1.11847961
+  },
+  {
+    "player": true,
+    "id": -43668,
+    "name": "Player_Character",
+    "gap": 0.00190933421,
+    "speed": 0.6414699,
+    "rate": 1.02451193
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00195273757,
+    "speed": 0.6998087,
+    "rate": 1.11768675
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00212489814,
+    "speed": 0.7004233,
+    "rate": 1.11866832
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00202943385,
+    "speed": 0.699818969,
+    "rate": 1.11770308
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.001956828,
+    "speed": 0.7003843,
+    "rate": 1.11860609
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00202763081,
+    "speed": 0.6998207,
+    "rate": 1.11770582
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00193364173,
+    "speed": 0.700515568,
+    "rate": 1.11881566
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00194436312,
+    "speed": 0.699811459,
+    "rate": 1.11769116
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.002185993,
+    "speed": 0.7004627,
+    "rate": 1.11873126
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00221940875,
+    "speed": 0.699805439,
+    "rate": 1.1176815
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00184616446,
+    "speed": 0.7002491,
+    "rate": 1.11839008
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00190098584,
+    "speed": 0.699795544,
+    "rate": 1.11766565
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00206793845,
+    "speed": 0.700567663,
+    "rate": 1.11889887
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00164784491,
+    "speed": 0.6998058,
+    "rate": 1.1176821
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00199376047,
+    "speed": 0.7001391,
+    "rate": 1.11821437
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.002084449,
+    "speed": 0.699804842,
+    "rate": 1.11768055
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00191801041,
+    "speed": 0.7003841,
+    "rate": 1.11860561
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00192156434,
+    "speed": 0.6998028,
+    "rate": 1.11767733
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00221325457,
+    "speed": 0.700334966,
+    "rate": 1.11852717
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00215195119,
+    "speed": 0.6998031,
+    "rate": 1.11767781
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00187986344,
+    "speed": 0.7005392,
+    "rate": 1.11885333
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.001976177,
+    "speed": 0.699807465,
+    "rate": 1.11768472
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00197550654,
+    "speed": 0.7004181,
+    "rate": 1.11866
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00182132423,
+    "speed": 0.6998009,
+    "rate": 1.11767423
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.002057068,
+    "speed": 0.700344563,
+    "rate": 1.11854255
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.002232939,
+    "speed": 0.699797869,
+    "rate": 1.11766946
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00193908811,
+    "speed": 0.7004603,
+    "rate": 1.11872745
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.0019107312,
+    "speed": 0.6998039,
+    "rate": 1.117679
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.002150707,
+    "speed": 0.700539,
+    "rate": 1.11885309
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00207653642,
+    "speed": 0.699803531,
+    "rate": 1.1176784
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.0018697232,
+    "speed": 0.7004262,
+    "rate": 1.118673
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.001987487,
+    "speed": 0.6998016,
+    "rate": 1.11767542
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00188674778,
+    "speed": 0.7006294,
+    "rate": 1.11899745
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00225844234,
+    "speed": 0.700396955,
+    "rate": 1.11862624
+  },
+  {
+    "player": false,
+    "id": -42610,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00199223682,
+    "speed": 0.7004065,
+    "rate": 1.1186415
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00190901011,
+    "speed": 0.700315237,
+    "rate": 1.1184957
+  },
+  {
+    "player": false,
+    "id": -42610,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00189897791,
+    "speed": 0.7005217,
+    "rate": 1.11882544
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00205906481,
+    "speed": 0.700585961,
+    "rate": 1.11892807
+  },
+  {
+    "player": false,
+    "id": -42610,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00221789628,
+    "speed": 0.7003905,
+    "rate": 1.118616
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.0019306615,
+    "speed": 0.7005721,
+    "rate": 1.1189059
+  },
+  {
+    "player": false,
+    "id": -42610,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00184361637,
+    "speed": 0.7004679,
+    "rate": 1.11873949
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.001849018,
+    "speed": 0.7005781,
+    "rate": 1.11891556
+  },
+  {
+    "player": false,
+    "id": -42610,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.001990743,
+    "speed": 0.700492561,
+    "rate": 1.118779
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00223130733,
+    "speed": 0.7004882,
+    "rate": 1.118772
+  },
+  {
+    "player": false,
+    "id": -42610,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00202147663,
+    "speed": 0.7005391,
+    "rate": 1.11885321
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.0019300133,
+    "speed": 0.634147763,
+    "rate": 1.0128175
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00183781236,
+    "speed": 0.7001433,
+    "rate": 1.118221
+  },
+  {
+    "player": false,
+    "id": -40968,
+    "name": "Crossing Pedestrian 1",
+    "gap": 0.00187106431,
+    "speed": 0.6944422,
+    "rate": 1.10911572
+  },
+  {
+    "player": false,
+    "id": -42496,
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00198911875,
+    "speed": 0.7006109,
+    "rate": 1.11896789
+  }
+]

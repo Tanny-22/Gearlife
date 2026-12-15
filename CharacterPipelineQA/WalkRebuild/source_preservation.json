@@ -1,0 +1,35 @@
+{
+  "before": {
+    "Body": "4c3bee3945df52316d9f1a3141aa8ca56d256cedde305d6346a2e18a7feac9fe",
+    "Head": "b240be65d393a6cbb1712acf3d6d307b8b2aab4cc9f306d8174737c5cb536604",
+    "rest_bones": "4fc2d20e2027e0d60b2b752a6c559fbb699dabc23c738585dfdde843fe433e77",
+    "Driving_Accelerate": "2632aafcdc4743cd767ec049d53d8914c3662fef0d83b57702513d06bef0bbd9",
+    "Driving_Brake": "2ee806aa42cdb49999ac80589ed6ea82922be14f554d8a010b26f4cabeba7e59",
+    "Driving_Handbrake": "649dbdb759d658ede80106e43b6d79f8f80cbc9209ecd6f7db04ac0c3f2eeb4e",
+    "Driving_Idle": "ab63a9d4f2ba03188e43192c549a793d10f5b7fdbe70ff18f2fdfcdbf0749c87",
+    "Driving_Shift_Gear": "e9c127e65aea449a16cf0ae8b960bb4d97fca98e83b896c7f0269f5d70c820bb",
+    "Driving_Steer_Left": "7ade7c35d7df29f0b691826742d296d88dd89c2a4485d6f2da60138cbba6081e",
+    "Driving_Steer_Right": "f55a5d0989553834299ef57304922d85b766d0273f3c18b66e35e95f69283124",
+    "Enter_Vehicle": "d9642e686a57a6da1d04837d7961f74f392322b0557aa191d0e40ac33b641c4a",
+    "Exit_Vehicle": "52266fe566064c5308a110a56bfcd41766bbba228ef58a6a8e93eb0c470cb7a0",
+    "Walk_Loop": "6e629c03f7df3258087256b13f17eca59433aa4ada5e6f0997c785386ed80238",
+    "Walk_Loop_PreRework": "e332dbe36750d7135c822c9f70a3428597a8bb9987de06c1959b34f8f151d863"
+  },
+  "after": {
+    "Body": "4c3bee3945df52316d9f1a3141aa8ca56d256cedde305d6346a2e18a7feac9fe",
+    "Head": "b240be65d393a6cbb1712acf3d6d307b8b2aab4cc9f306d8174737c5cb536604",
+    "rest_bones": "4fc2d20e2027e0d60b2b752a6c559fbb699dabc23c738585dfdde843fe433e77",
+    "Driving_Accelerate": "2632aafcdc4743cd767ec049d53d8914c3662fef0d83b57702513d06bef0bbd9",
+    "Driving_Brake": "2ee806aa42cdb49999ac80589ed6ea82922be14f554d8a010b26f4cabeba7e59",
+    "Driving_Handbrake": "649dbdb759d658ede80106e43b6d79f8f80cbc9209ecd6f7db04ac0c3f2eeb4e",
+    "Driving_Idle": "ab63a9d4f2ba03188e43192c549a793d10f5b7fdbe70ff18f2fdfcdbf0749c87",
+    "Driving_Shift_Gear": "e9c127e65aea449a16cf0ae8b960bb4d97fca98e83b896c7f0269f5d70c820bb",
+    "Driving_Steer_Left": "7ade7c35d7df29f0b691826742d296d88dd89c2a4485d6f2da60138cbba6081e",
+    "Driving_Steer_Right": "f55a5d0989553834299ef57304922d85b766d0273f3c18b66e35e95f69283124",
+    "Enter_Vehicle": "d9642e686a57a6da1d04837d7961f74f392322b0557aa191d0e40ac33b641c4a",
+    "Exit_Vehicle": "52266fe566064c5308a110a56bfcd41766bbba228ef58a6a8e93eb0c470cb7a0",
+    "Walk_Loop": "6e629c03f7df3258087256b13f17eca59433aa4ada5e6f0997c785386ed80238",
+    "Walk_Loop_PreRework": "e332dbe36750d7135c822c9f70a3428597a8bb9987de06c1959b34f8f151d863"
+  },
+  "unchanged": true
+}

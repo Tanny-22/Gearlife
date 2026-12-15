@@ -1,0 +1,110 @@
+{
+  "status": "Rebuilt walk integrated and runtime validated; native Humanoid Inspector preview limitation remains",
+  "rootCause": {
+    "firstProblemStage": "D — Unity Humanoid conversion. Source control-rig animation, deform bake and FBX roundtrip preserve the poses.",
+    "evidence": "The raw imported Humanoid clip changes lower-leg rotations and child translation offsets. The rebuilt clip showed up to 0.2866 m joint error and a diagnostic rotation error of 77.83 degrees before correction. Generic pose sampling matched the source within 0.00000044 m.",
+    "additionalProblem": "The previous walking ground-contact pass moved knees by up to 0.1518 m and changed their orientation by up to 38.94 degrees. It used a fixed pole rather than preserving the authored bend plane.",
+    "ruledOut": "No negative playback, duplicate speed multiplier, active driving layers while walking, animation compression, changing source limb lengths, or altered skin weights was found."
+  },
+  "rebuiltAnimation": {
+    "action": "Walk_Loop_Rebuilt",
+    "fps": 30,
+    "frames": [
+      1,
+      37
+    ],
+    "seconds": 1.2,
+    "stepsPerCycle": 2,
+    "keyFrames": [
+      1,
+      5,
+      10,
+      14,
+      19,
+      23,
+      28,
+      32,
+      37
+    ],
+    "source": "CharacterPipelineTools/WalkRebuild/Character_Walk_Rebuilt.blend",
+    "export": "Assets/_DivingInBangkok/Characters/Shared/Animations/Character_Base@Walk_Loop_Rebuilt.fbx",
+    "method": "Fresh polynomial foot trajectories, analytic constant-length leg IK baked to the existing FK controls, stable forward knee bend planes, flat rounded-foot orientation, opposite gentle arm swing, subtle pelvis motion and stable head. No old walking keys or curves copied.",
+    "stride": {
+      "virtualDistancePerCycleM": 0.7513468979836458,
+      "authoredSpeedMps": 0.6261224149863716,
+      "footSwingClearanceM": 0.027981194821459915
+    },
+    "loop": "First and last poses match within floating-point precision; supporting-foot trajectories move backward relative to the root.",
+    "fbx": "Animation only, 19 original deform bones and compatible hierarchy. A neutral bind reference at frame 0 is excluded from the Unity gameplay clip, which imports frames 1–37.",
+    "oldActions": "Walk_Loop and Walk_Loop_PreRework retained unchanged."
+  },
+  "unityCorrection": {
+    "avatar": "Original shared Humanoid Avatar retained and valid. No shared rig or Avatar changes made.",
+    "pose": "Walk-only authored quaternion curves restore six leg-bone orientations and original child bind offsets after Humanoid evaluation. Clean idle-to-walk blending avoids reintroducing the Humanoid distortion during transitions.",
+    "grounding": "Existing on-foot contact support now uses authored ankle heights, preserves the current knee bend plane, compensates for capsule clearance and samples ground beneath each rounded foot. All of this is bypassed while vehicle-controlled.",
+    "controller": "Same AC_Character_Base. Existing Idle and vehicle states/layers retained. Locomotion Walk motion now references the rebuilt clip; Idle threshold 0 and full Walk threshold 0.10 m/s.",
+    "speed": "Speed uses filtered measured horizontal velocity in m/s. One WalkRate factor = actual speed / 0.626122415, clamped 0.05–1.6 while moving. Idle returns to rate 1 after the walking blend fades. Global Animator speed remains 1; root motion remains disabled.",
+    "examples": {
+      "playerNormalMps": 0.7,
+      "normalRate": 1.1179922380118534,
+      "slowMps": 0.25,
+      "slowRate": 0.39928294214709054,
+      "passengerMps": 0.8,
+      "passengerRate": 1.2777054148706897
+    },
+    "movement": "Existing Player/NPC movement speeds and gameplay controls were not changed in this rework."
+  },
+  "validation": {
+    "A": "Final source evaluated at quarter-frame intervals; all primary poses reviewed from front, side, rear and three-quarter views, plus wireframe. Live normal and half-speed playback recorded.",
+    "B": "Baked deform pose maximum position error 0.000000135 m.",
+    "C": "FBX roundtrip maximum position error 0.000000605 m; no meshes included; 19 bones.",
+    "D": "Native Humanoid preview fault reproduced independently. The raw Inspector preview does not execute the walk-only component, so it continues to show the diagnosed retargeting fault.",
+    "E": "Corrected isolated character compared against all 19 source bones over 37 samples: maximum position error 0.000001471 m.",
+    "FandG": "Final uninterrupted runtime suite: 19/19 passed. Standing, start, slow/normal movement, more than five consecutive cycles, turning, stopping, existing independent NPC movement, seat/steering isolation, enter/exit, and walking after exit.",
+    "length": "Runtime measured limb-length error 0. Source maximum length error approximately 0.000000130 m; scale deviation approximately 0.00000155.",
+    "knees": "No backward knee projection detected by the runtime checks; source knee-forward minimum approximately 0.04997 m.",
+    "loop": "Unity loop position/rotation error 0; root drift 0.",
+    "feet": "Final Unity isolated pose check sampled supporting-foot clearance of 0.001855–0.002233 m. A detailed snapshot sampled 201 foot-surface points on each of seven moving NPCs, with no penetration exceeding 5 mm in that snapshot.",
+    "direction": "Temporary forward-moving root preview completed with five cycles and 3.75673449 m virtual travel in anatomical forward (-Y). Authored moving-preview stance displacement error was at most 0.000221 m per quarter frame.",
+    "driving": "All nine source driving/enter/exit Actions, their Unity assets, vehicle scripts/model and shared character mesh/rig hashes unchanged. Serialized driving state objects and layer definitions unchanged. Walk pose weight and both driving layers were zero in the appropriate opposite modes.",
+    "console": "Final compilation complete; no current Unity errors. MCP transport emitted duplicate-command suppression warnings during domain reload.",
+    "evidence": [
+      "runtime_walk.json",
+      "pose_validation.txt",
+      "blender_gate.json",
+      "export_gate.json",
+      "final_corrected_source_comparison.json",
+      "source_preservation.json",
+      "controller_protection.json",
+      "changed_assets.json",
+      "live_playback.json",
+      "forward_root_preview.json"
+    ]
+  },
+  "modified": {
+    "existing": [
+      "Assets/_DivingInBangkok/Characters/Shared/Scripts/CharacterVisual.cs",
+      "Assets/_DivingInBangkok/Characters/Shared/AnimatorControllers/AC_Character_Base.controller",
+      "Assets/_DivingInBangkok/Characters/Player/Prefabs/Player_Character.prefab",
+      "Assets/_DivingInBangkok/Prefabs/NPCs/Pedestrian.prefab",
+      "Assets/_DivingInBangkok/Prefabs/NPCs/PassengerNPC.prefab",
+      "Assets/_DivingInBangkok/Scenes/PathumWan_Prototype.unity",
+      "Assets/_DivingInBangkok/Editor/CharacterPoseQA.cs"
+    ],
+    "added": [
+      "Assets/_DivingInBangkok/Characters/Shared/Animations/Character_Base@Walk_Loop_Rebuilt.fbx",
+      "Assets/_DivingInBangkok/Editor/WalkRebuildValidation.cs"
+    ],
+    "backups": "CharacterPipelineBackups/WalkRebuild",
+    "backupNote": "Two NPC prefab restore copies reconstruct the previously inspected referenceWalkSpeed value (0.604532); this provenance is recorded in before_hashes.json. Other affected existing files were copied before modification.",
+    "protectedChanges": "None outside the explicitly modified walking assets, prefabs, scene references and pose QA."
+  },
+  "limitations": [
+    "Raw FBX Humanoid Inspector preview does not run the walking pose correction. Validate final deformation on the character with CharacterVisual active; the shared Avatar was deliberately preserved to protect driving.",
+    "Normal/half-speed source playback and five-cycle movement checks were performed; a moving-taxi road trial was not performed. Driving regression covered seated state, steering, entry/exit and returning to walking.",
+    "Curb-edge contact is not exhaustively accepted. Coarse route samples contained gaps/penetration readings up to approximately 29/16 mm; detailed foot-surface sampling later found no >5 mm penetration in seven NPC snapshots. Further complex-curb traversal testing remains appropriate.",
+    "Inherited Blender QA findings (missing source material slots, 73 zero-area UV faces, UV overlap and the original Head object scale) were preserved because the model, UVs, rig and working driving system are protected. Existing Unity materials were not changed.",
+    "The walk pose data requires the compatible base skeleton/bind axes; it supports the existing shared model and compatible mesh/material replacements.",
+    "No production or standalone build was performed. No Computer Use was used."
+  ]
+}

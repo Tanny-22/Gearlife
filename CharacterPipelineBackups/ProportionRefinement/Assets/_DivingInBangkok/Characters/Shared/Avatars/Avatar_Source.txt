@@ -1,0 +1,1 @@
+Shared Avatar is the validated Humanoid subasset in Character_Base.fbx. Animation-only FBX importers copy this Avatar; no duplicate Avatar asset is generated.

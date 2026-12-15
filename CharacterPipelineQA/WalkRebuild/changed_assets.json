@@ -1,0 +1,12 @@
+{
+  "changed": [
+    "Assets/_DivingInBangkok/Characters/Player/Prefabs/Player_Character.prefab",
+    "Assets/_DivingInBangkok/Characters/Shared/AnimatorControllers/AC_Character_Base.controller",
+    "Assets/_DivingInBangkok/Characters/Shared/Scripts/CharacterVisual.cs",
+    "Assets/_DivingInBangkok/Scenes/PathumWan_Prototype.unity",
+    "Assets/_DivingInBangkok/Prefabs/NPCs/Pedestrian.prefab",
+    "Assets/_DivingInBangkok/Prefabs/NPCs/PassengerNPC.prefab",
+    "Assets/_DivingInBangkok/Editor/CharacterPoseQA.cs"
+  ],
+  "unexpectedProtectedChanges": []
+}

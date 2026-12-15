@@ -1,0 +1,220 @@
+[
+  {
+    "path": "Assets/_DivingInBangkok/Characters/NPC/Prefabs/NPC_Base.prefab",
+    "hash": "EFF7BF09BF431FF33240B463AF46A118EC338AB10DC36B7D1B825C204D250230"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Characters/Player/Prefabs/Player_Character.prefab",
+    "hash": "29D882FE6F30D211D6F1EA687A9FB1675002B2477769423ADF928D0214ACBC7A"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Characters/Player/Scripts/DriverOnFootCharacter.cs",
+    "hash": "6774D0ACD01A5905CB19D7BE02A5841C16F8C56B18FCDC8D6905515367169F21"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Characters/Player/Scripts/DriverRigAnchors.cs",
+    "hash": "EED65C12D935FA0B6B42E1988F1EC8F641CCA54FED6697F3AE8CC0E547560301"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Characters/Player/Scripts/VehicleDriverAnimation.cs",
+    "hash": "7ED1D5A58DC3D115FE7CC116E7E8E19B257E83AC126D3067925C2C57763DCC66"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Characters/Shared/Animations/Character_Base@Driving_Accelerate.fbx",
+    "hash": "B37921F1B1A4C5210163C99099DD66FFF1BDF8B4009F5B89A801E3C90BB66F16"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Characters/Shared/Animations/Character_Base@Driving_Brake.fbx",
+    "hash": "72DCE9AD1E647BD8F5417FBFCE849EDB6680524EE4CC185441472526D7AE62A4"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Characters/Shared/Animations/Character_Base@Driving_Handbrake.fbx",
+    "hash": "DA3F9849879EE6B69342850361412E1C5B5D4DBA6BAF0BE2D2D6C5EB20B564B3"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Characters/Shared/Animations/Character_Base@Driving_Idle.fbx",
+    "hash": "BAA69CCE40A40E7ACD29279D4A8E3E23B3FDE7D6492FC0E2D3295A505596907A"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Characters/Shared/Animations/Character_Base@Driving_Shift_Gear.fbx",
+    "hash": "6A66DBD695CACA1EE8C6764EDA89E50733F68E2B56A761EF185E3C6F17F368C7"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Characters/Shared/Animations/Character_Base@Driving_Steer_Left.fbx",
+    "hash": "57D7C8CDB317AD2912360E58E872B03A59BB22F2054353544D41FB8198274391"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Characters/Shared/Animations/Character_Base@Driving_Steer_Right.fbx",
+    "hash": "031A1FA5704E7B2EA22EDE3ABF17DA53EF2FB188BFA4FD68FA71A233DF666199"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Characters/Shared/Animations/Character_Base@Enter_Vehicle.fbx",
+    "hash": "04401AEF2B6FDA9D7B996473BFCFBE51A9113FFD66C97621C1EC9C268D09CE9F"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Characters/Shared/Animations/Character_Base@Exit_Vehicle.fbx",
+    "hash": "25C19343A18B525E383A8885EF3098938D9BD8AC367761C09FEA8E31C46C25F2"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Characters/Shared/Animations/Character_Base@Idle.fbx",
+    "hash": "489891BD89DAC721E07B3314D2081DDBA884227888BDB2BD7D7909472028606C"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Characters/Shared/Animations/Character_Base@Walk_Loop.fbx",
+    "hash": "4233AD7CFFBAA29440FC4F57520F815FAB0DB36CBA54D54F1AAA8A840741DC82"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Characters/Shared/AnimatorControllers/AC_Character_Base.controller",
+    "hash": "31338D47C0BDA8D010A90358840519BBE9F6116E98FD19F5CB35CA6A2A892EBE"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Characters/Shared/AnimatorControllers/AM_Driver_LeftArm.mask",
+    "hash": "3EC622C4FC4F902AF3D7F20B0C49A6B528AF247998D512FC90F6C744D8E4DC8F"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Characters/Shared/AnimatorControllers/AM_Driver_RightLeg.mask",
+    "hash": "40383C140797C7D17896B5BE18B7497409FD304499B01105324DBE28C621E4C0"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Characters/Shared/Avatars/Avatar_Source.txt",
+    "hash": "E84A48FF84E3330DCD00147B7D95DADE0D613BC6EFABF6FB303FE1344C4B113F"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Characters/Shared/Materials/M_Character_Base_Neutral.mat",
+    "hash": "4CACC66FE6304B6CE762C0E594E3D78EF70657821B66B19E0C2C791A22703442"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Characters/Shared/Models/Character_Base.fbx",
+    "hash": "0DDB95E618F35467C016D1A400776323250C13D8DB304B34AEDBFF009889A07B"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Characters/Shared/Prefabs/Character_Visual.prefab",
+    "hash": "4E662BBE5FC83F16B6ED8ED91B27129FDA0A98838175EE69A4C2A7B0A83DD39A"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Characters/Shared/Scripts/CharacterVisual.cs",
+    "hash": "2E77381531E313D30A88C3C7E2D044C8B1B451EEAFEFE0D0C637F54B46CA2C3F"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Prefabs/Vehicles/Civilian_Burgundy.prefab",
+    "hash": "E0D4236045085256FD4F834518B16EF800371FA0C162F07669F1020A04344BAD"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Prefabs/Vehicles/Civilian_Graphite.prefab",
+    "hash": "A9271234FBFA3A880CDCC3303F9701A52596E11CB0CDDEB69C6B6091B9D09C16"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Prefabs/Vehicles/Civilian_MidnightBlue.prefab",
+    "hash": "83BA7DC9374022DB82F899B9C170950D954484B26E218C65BF59F2C9A1D02B20"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Prefabs/Vehicles/Civilian_PearlWhite.prefab",
+    "hash": "7A178E2BBA2F4DDE3123F05B5DEBCAFD2BFDB2A5EE5D59A20402E8600F57B3EE"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Prefabs/Vehicles/Civilian_Silver.prefab",
+    "hash": "B7943184F2B1CAFD1768AF0AC0CCED582A690FF5B335DCC2767C6C0B12BD2693"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Prefabs/Vehicles/NPCVehicle.prefab",
+    "hash": "BF13732F3A42B5CD8831B4D2253B432351D908095722D5DE7A6677A4438A9D1A"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Prefabs/Vehicles/PlayerTaxi.prefab",
+    "hash": "4212BD088453D2471C9D4088272A84B2059EE992B3D230BCE8EF18F630985808"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Prefabs/Vehicles/PoliceVehicle.prefab",
+    "hash": "9883C88A640ACC046AB30F89FC08BFFA63A2AC6110F1DD3DBF3BE89F96FB1444"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Scripts/Vehicles/AutomaticTaxiTransmission.cs",
+    "hash": "C8E107392435470A471A8E374C9D12BA5833DB6F972779E0CADC2A8AAC82825A"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Scripts/Vehicles/CarMusicPlayer.cs",
+    "hash": "E01200781B2A256F7D041FDE8547DD2B55C4AE1CC8015E0E5270E3E7EF75F40E"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Scripts/Vehicles/CenterDisplayController.cs",
+    "hash": "7A3C818963F8366F3147FE4D519018193DD077CB5A301E61A86F7B56345B6AD0"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Scripts/Vehicles/InstrumentCluster.cs",
+    "hash": "D9CFFCAE03864E77419D2AB1C0BE326D872EC8D6CD455ECE0445F6B4CA2DE548"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Scripts/Vehicles/TaxiCameraController.cs",
+    "hash": "05F4A82072782FF1A6C93CFD848038C22ADC18539A65A71D59FEE6DFFB50C09D"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Scripts/Vehicles/TaxiCockpit.cs",
+    "hash": "4B1EB1EA72B4C995D518EBDF74099EE1606B863420812878710091CD0A54402A"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Scripts/Vehicles/TaxiDrift.cs",
+    "hash": "1297584983F30AFC96668893BCB58C28832F2166267BA1D3AEC6E2F4F83C9F1F"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Scripts/Vehicles/TaxiInput.cs",
+    "hash": "6DF45CFA669853AFA133A04DE0E152493C58C0BEF854CA1EC8A3947D7EAD24ED"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Scripts/Vehicles/TaxiPowertrain.cs",
+    "hash": "FE4171813B643787EFC2DFB5EA5767694776DA4B63C350B5FC9AA7CC930CD62B"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Scripts/Vehicles/TaxiTelemetry.cs",
+    "hash": "C102706FE146F91CC56D7B016D7536D76E48A0E527E0CF14ABA5389BF5D20140"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Scripts/Vehicles/TaxiTransmission.cs",
+    "hash": "946E23E4383F8DA09D98F53124FD4EB837ACAF145E690EAD93F9987CDB55F6B5"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Scripts/Vehicles/VehicleDamage.cs",
+    "hash": "838D7766F4E5009A192029A7B6007F5653131DDE14A14458774108DE68322274"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Scripts/Vehicles/VehicleDoorController.cs",
+    "hash": "046195D9AB210F51C4A6BCE5760623160DB898D1622795EF778607D976E79809"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Scripts/Vehicles/VehicleFuel.cs",
+    "hash": "5BBA3F276B8A54B7FA0B9BABA3D7D0575437469B0E3CB71628168FF07B93B763"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Scripts/Vehicles/VehicleMirror.cs",
+    "hash": "D5FE25B2B1185F5CBEC3AE0986B515B61F6D47CE8E8B4226A8E9867B5C1911F4"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Scripts/Vehicles/VehicleModelLights.cs",
+    "hash": "639F69B90A166419A06EE2A03265EF7DE31151C1A59CA0671A6EB31890C51CAA"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Scripts/Vehicles/VehiclePedalVisual.cs",
+    "hash": "9BDFA555A31A170B478B65338841A441645E2106F311C9EF69EBB9EFF1FC3C44"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Scripts/Vehicles/VehiclePhysicsConfig.cs",
+    "hash": "D481B4F5A1E2E9B2B9ED5698010C2F3272107A59A427BC983344AEDCD21055AF"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Scenes/PathumWan_Prototype.unity",
+    "hash": "E0C0ABC171C48191DC8767F147236A6706BC84DBD51D096C85AA29E42E7FA094"
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Prefabs/NPCs/Pedestrian.prefab",
+    "hash": "B382FDF3F4A83D6422F33D536FB17D8F938B8E5978B71B36E7D91D03160F6B62",
+    "backupNote": "Restored previous serialized referenceWalkSpeed (0.604532) from inspected pre-change value; only changed field."
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Prefabs/NPCs/PassengerNPC.prefab",
+    "hash": "2F6AF589DDB072436108A8B8EF6B928A78407CEDFCD1EDC3AC89272FDF26D20B",
+    "backupNote": "Restored previous serialized referenceWalkSpeed (0.604532) from inspected pre-change value; only changed field."
+  },
+  {
+    "path": "Assets/_DivingInBangkok/Editor/CharacterPoseQA.cs",
+    "hash": "5FDB87D6855CBA63ABE5E96465C3A6B85D0859C6EB290520298E2BA752DC837D"
+  }
+]

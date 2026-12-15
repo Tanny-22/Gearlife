@@ -1,0 +1,6 @@
+Pathum Wan Junction GIS Preview
+Map data © OpenStreetMap contributors
+https://www.openstreetmap.org/copyright
+Open Database License 1.0
+https://opendatacommons.org/licenses/odbl/1-0/
+The accompanying JSON identifies source ways, versions, and projected preview geometry. The local road widths are provisional and the navigation preview only exposes the verified westbound straight chain.

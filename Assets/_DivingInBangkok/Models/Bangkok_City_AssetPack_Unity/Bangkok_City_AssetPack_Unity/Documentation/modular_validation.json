@@ -1,0 +1,158 @@
+{
+  "checks": [
+    {
+      "name": "MOD_ApartmentMiddleFloor",
+      "nominalWidth": 8,
+      "nominalDepth": 8,
+      "stackHeight": 3.0,
+      "verticalJoinGapM": 0.0,
+      "horizontalJoinGapM": 0.0,
+      "issues": []
+    },
+    {
+      "name": "MOD_BalconyFloor",
+      "nominalWidth": 4,
+      "nominalDepth": 8,
+      "stackHeight": 3.0,
+      "verticalJoinGapM": 0.0,
+      "horizontalJoinGapM": 0.0,
+      "issues": []
+    },
+    {
+      "name": "MOD_CondoMiddleFloor",
+      "nominalWidth": 8,
+      "nominalDepth": 8,
+      "stackHeight": 3.0,
+      "verticalJoinGapM": 0.0,
+      "horizontalJoinGapM": 0.0,
+      "issues": []
+    },
+    {
+      "name": "MOD_CornerBay",
+      "nominalWidth": 4,
+      "nominalDepth": 8,
+      "stackHeight": 4.0,
+      "verticalJoinGapM": 0.0,
+      "horizontalJoinGapM": 0.0,
+      "issues": []
+    },
+    {
+      "name": "MOD_DormitoryMiddleFloor",
+      "nominalWidth": 8,
+      "nominalDepth": 8,
+      "stackHeight": 3.0,
+      "verticalJoinGapM": 0.0,
+      "horizontalJoinGapM": 0.0,
+      "issues": []
+    },
+    {
+      "name": "MOD_GlassFloor",
+      "nominalWidth": 4,
+      "nominalDepth": 8,
+      "stackHeight": 3.0,
+      "verticalJoinGapM": 0.0,
+      "horizontalJoinGapM": 0.0,
+      "issues": []
+    },
+    {
+      "name": "MOD_GlassTowerMiddleFloor",
+      "nominalWidth": 8,
+      "nominalDepth": 8,
+      "stackHeight": 3.0,
+      "verticalJoinGapM": 0.0,
+      "horizontalJoinGapM": 0.0,
+      "issues": []
+    },
+    {
+      "name": "MOD_GroundFloor",
+      "nominalWidth": 4,
+      "nominalDepth": 8,
+      "stackHeight": 4.0,
+      "verticalJoinGapM": 0.0,
+      "horizontalJoinGapM": 0.0,
+      "issues": []
+    },
+    {
+      "name": "MOD_MiddleFloor",
+      "nominalWidth": 4,
+      "nominalDepth": 8,
+      "stackHeight": 3.0,
+      "verticalJoinGapM": 0.0,
+      "horizontalJoinGapM": 0.0,
+      "issues": []
+    },
+    {
+      "name": "MOD_OfficeMiddleFloor",
+      "nominalWidth": 4,
+      "nominalDepth": 8,
+      "stackHeight": 3.0,
+      "verticalJoinGapM": 0.0,
+      "horizontalJoinGapM": 0.0,
+      "issues": []
+    },
+    {
+      "name": "MOD_ParkingFloor",
+      "nominalWidth": 4,
+      "nominalDepth": 8,
+      "stackHeight": 3.0,
+      "verticalJoinGapM": 0.0,
+      "horizontalJoinGapM": 0.0,
+      "issues": []
+    },
+    {
+      "name": "MOD_PlainWall",
+      "nominalWidth": 4.0,
+      "nominalDepth": 0.2,
+      "stackHeight": 3.0,
+      "verticalJoinGapM": 0.0,
+      "horizontalJoinGapM": 0.0,
+      "issues": []
+    },
+    {
+      "name": "MOD_RoofCap",
+      "nominalWidth": 4,
+      "nominalDepth": 8,
+      "stackHeight": 0.3,
+      "verticalJoinGapM": 0.0,
+      "horizontalJoinGapM": 0.0,
+      "issues": []
+    },
+    {
+      "name": "MOD_RowHouseBay",
+      "nominalWidth": 4,
+      "nominalDepth": 8,
+      "stackHeight": 6.0,
+      "verticalJoinGapM": 0.0,
+      "horizontalJoinGapM": 0.0,
+      "issues": []
+    },
+    {
+      "name": "MOD_ShopfrontFloor",
+      "nominalWidth": 4,
+      "nominalDepth": 8,
+      "stackHeight": 4.0,
+      "verticalJoinGapM": 0.0,
+      "horizontalJoinGapM": 0.0,
+      "issues": []
+    },
+    {
+      "name": "MOD_SingleBay",
+      "nominalWidth": 4,
+      "nominalDepth": 8,
+      "stackHeight": 7.0,
+      "verticalJoinGapM": 0.0,
+      "horizontalJoinGapM": 0.0,
+      "issues": []
+    },
+    {
+      "name": "MOD_WindowWall",
+      "nominalWidth": 4.0,
+      "nominalDepth": 0.2,
+      "stackHeight": 3.0,
+      "verticalJoinGapM": 0.0,
+      "horizontalJoinGapM": 0.0,
+      "issues": []
+    }
+  ],
+  "method": "Preserved original corner pivots; exact nominal horizontal side planes and bottom/top elevations checked. Roundtrip checks prove exported dimensions and all surfaces/UVs match source. Front/rear architectural projections outside core are intentional. RoofCap tiles on the same 4m grid. Flush opposite internal cap faces at assembly joins are intentional, not external overlapping surfaces."
+}

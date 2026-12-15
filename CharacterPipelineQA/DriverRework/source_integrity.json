@@ -1,0 +1,15 @@
+{
+  "before": {
+    "Body": "bd6ff3b370360b72a015bc0f384ba685e49875197434dbb886b892a5243845f3",
+    "Head": "d9647932754b1d1d10ca46cc380f92acb0500bc4ece03cd77701bfefc9f16d7b",
+    "rig_rest": "fe0c25038c019f8dbb40511cf4f3a181a7758d6196434d5840bcb5148dd188d6",
+    "bone_count": 60
+  },
+  "after": {
+    "Body": "bd6ff3b370360b72a015bc0f384ba685e49875197434dbb886b892a5243845f3",
+    "Head": "d9647932754b1d1d10ca46cc380f92acb0500bc4ece03cd77701bfefc9f16d7b",
+    "rig_rest": "fe0c25038c019f8dbb40511cf4f3a181a7758d6196434d5840bcb5148dd188d6",
+    "bone_count": 60
+  },
+  "identical_source_meshes_weights_uvs_materials_and_rig_rest": true
+}

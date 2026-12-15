@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Player_Character",
+    "gap": 0.00215520337,
+    "feetWorldY": 0.00215520337,
+    "groundY": 0.0,
+    "layers": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.001886189,
+    "feetWorldY": 0.001886189,
+    "groundY": 0.0,
+    "layers": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.023142226,
+    "feetWorldY": 0.023142226,
+    "groundY": 0.0,
+    "layers": [
+      0.0,
+      0.0
+    ]
+  }
+]

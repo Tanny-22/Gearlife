@@ -1,0 +1,160 @@
+[
+  {
+    "file": "Character_Base.fbx",
+    "bone_count": 19,
+    "bones": [
+      "Hips",
+      "Spine",
+      "Chest",
+      "Neck",
+      "Head",
+      "Shoulder.L",
+      "UpperArm.L",
+      "Forearm.L",
+      "Hand.L",
+      "Shoulder.R",
+      "UpperArm.R",
+      "Forearm.R",
+      "Hand.R",
+      "Thigh.L",
+      "Shin.L",
+      "Foot.L",
+      "Thigh.R",
+      "Shin.R",
+      "Foot.R"
+    ],
+    "roots": [
+      "Hips"
+    ],
+    "armature_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "meshes": [
+      {
+        "name": "Body.001",
+        "vertices": 7001,
+        "triangles": 13952,
+        "uv_layers": 1,
+        "unweighted": 0,
+        "max_influences": 5,
+        "materials": [
+          "M_Character_Base_Neutral"
+        ]
+      },
+      {
+        "name": "Head.001",
+        "vertices": 386,
+        "triangles": 768,
+        "uv_layers": 1,
+        "unweighted": 0,
+        "max_influences": 1,
+        "materials": [
+          "M_Character_Base_Neutral"
+        ]
+      }
+    ],
+    "actions": [],
+    "bounds": {
+      "min": [
+        -0.7578612565994263,
+        -0.2508213520050049,
+        2.4272196696983883e-07
+      ],
+      "max": [
+        0.7578612565994263,
+        0.25082188844680786,
+        1.749999761581421
+      ]
+    }
+  },
+  {
+    "file": "Character_Base@Walk_Loop.fbx",
+    "bone_count": 19,
+    "bones": [
+      "Hips",
+      "Spine",
+      "Chest",
+      "Neck",
+      "Head",
+      "Shoulder.L",
+      "UpperArm.L",
+      "Forearm.L",
+      "Hand.L",
+      "Shoulder.R",
+      "UpperArm.R",
+      "Forearm.R",
+      "Hand.R",
+      "Thigh.L",
+      "Shin.L",
+      "Foot.L",
+      "Thigh.R",
+      "Shin.R",
+      "Foot.R"
+    ],
+    "roots": [
+      "Hips"
+    ],
+    "armature_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "meshes": [],
+    "actions": [
+      {
+        "name": "Character_Skeleton.001|Unity_Export_Staging",
+        "range": [
+          2.0,
+          26.0
+        ]
+      }
+    ],
+    "loop_matrix_error": 0.0
+  },
+  {
+    "file": "Character_Base@Idle.fbx",
+    "bone_count": 19,
+    "bones": [
+      "Hips",
+      "Spine",
+      "Chest",
+      "Neck",
+      "Head",
+      "Shoulder.L",
+      "UpperArm.L",
+      "Forearm.L",
+      "Hand.L",
+      "Shoulder.R",
+      "UpperArm.R",
+      "Forearm.R",
+      "Hand.R",
+      "Thigh.L",
+      "Shin.L",
+      "Foot.L",
+      "Thigh.R",
+      "Shin.R",
+      "Foot.R"
+    ],
+    "roots": [
+      "Hips"
+    ],
+    "armature_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "meshes": [],
+    "actions": [
+      {
+        "name": "Character_Skeleton.002|Unity_Export_Staging",
+        "range": [
+          2.0,
+          98.0
+        ]
+      }
+    ],
+    "loop_matrix_error": 0.0
+  }
+]

@@ -1,0 +1,22 @@
+Snapscape - City Mega Pack
+Copyright (c) 2026 Dabba. All rights reserved.
+
+This license applies to every file in this pack (models, shaders, scripts and documentation),
+in both the free and the full edition.
+
+YOU MAY
+  - Use the assets in personal and commercial projects: games, apps, prototypes, videos,
+    renders, streams and marketing material for those projects.
+  - Modify the assets, recolor them and combine them with your own work.
+  - Ship the assets inside a compiled or built project (a game or app) where they cannot be
+    easily extracted and reused as stand-alone assets.
+
+YOU MAY NOT
+  - Resell, redistribute, share or sublicense the assets on their own, modified or not.
+  - Include the assets in another asset pack, template, kit or library, free or paid.
+  - Claim the assets as your own creation.
+
+Credit is appreciated but not required, for example: "Terrain: Snapscape - City Mega Pack by Dabba".
+
+THE ASSETS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. IN NO EVENT SHALL THE AUTHOR BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF THE ASSETS.

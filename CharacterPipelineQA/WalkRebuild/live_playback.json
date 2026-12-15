@@ -1,0 +1,16 @@
+[
+  {
+    "action": "Walk_Loop_Rebuilt",
+    "final_opposite_arm_version": true,
+    "rate": 1,
+    "elapsed_seconds": 6.293753099977039,
+    "evaluated_frames": 181
+  },
+  {
+    "action": "Walk_Loop_Rebuilt",
+    "final_opposite_arm_version": true,
+    "rate": 0.5,
+    "elapsed_seconds": 12.505625099991448,
+    "evaluated_frames": 187
+  }
+]

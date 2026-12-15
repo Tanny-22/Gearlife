@@ -1,0 +1,4059 @@
+{
+  "version": "4.6",
+  "assets": [
+    {
+      "name": "BLD_COM_Barber_01",
+      "category": "Commercial",
+      "fbx": "Models/Commercial/BLD_COM_Barber_01.fbx",
+      "triangles": 1180,
+      "vertices": 592,
+      "boundsBlender": [
+        [
+          -4.070000171661377,
+          -5.165999889373779,
+          0.0
+        ],
+        [
+          4.069999694824219,
+          4.0,
+          7.1999993324279785
+        ]
+      ],
+      "dimensionsBlender": [
+        8.139999866485596,
+        9.16599988937378,
+        7.1999993324279785
+      ],
+      "dimensionsUnity": [
+        8.139999866485596,
+        7.1999993324279785,
+        9.16599988937378
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        8,
+        8
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_White",
+        "MAT_Awning_White",
+        "MAT_Roof_Gray",
+        "MAT_Concrete_LightGray",
+        "MAT_Sign_Black",
+        "MAT_Glass_Blue",
+        "MAT_Metal_Silver",
+        "MAT_Awning_Red",
+        "MAT_Awning_Blue",
+        "MAT_Text_Sign_Black",
+        "MAT_Metal_Dark"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_White": 754,
+        "MAT_Awning_White": 71,
+        "MAT_Roof_Gray": 10,
+        "MAT_Concrete_LightGray": 202,
+        "MAT_Sign_Black": 32,
+        "MAT_Glass_Blue": 38,
+        "MAT_Metal_Silver": 34,
+        "MAT_Awning_Red": 12,
+        "MAT_Awning_Blue": 12,
+        "MAT_Text_Sign_Black": 3,
+        "MAT_Metal_Dark": 12
+      },
+      "displayPosition": [
+        22.0,
+        542.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_COM_Cafe_01",
+      "category": "Commercial",
+      "fbx": "Models/Commercial/BLD_COM_Cafe_01.fbx",
+      "triangles": 1098,
+      "vertices": 551,
+      "boundsBlender": [
+        [
+          -4.070000171661377,
+          -5.480999946594238,
+          0.0
+        ],
+        [
+          4.069999694824219,
+          4.0,
+          7.699997901916504
+        ]
+      ],
+      "dimensionsBlender": [
+        8.139999866485596,
+        9.480999946594238,
+        7.699997901916504
+      ],
+      "dimensionsUnity": [
+        8.139999866485596,
+        7.699997901916504,
+        9.480999946594238
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        8,
+        8
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Wall_Brown",
+        "MAT_Sign_Brown",
+        "MAT_Wall_Beige",
+        "MAT_V44_Muted_Brick",
+        "MAT_Roof_Gray",
+        "MAT_Wood_Dark",
+        "MAT_Glass_Blue",
+        "MAT_Text_Sign_Brown",
+        "MAT_Roof_Brown"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Wall_Brown": 675,
+        "MAT_Sign_Brown": 30,
+        "MAT_Wall_Beige": 199,
+        "MAT_V44_Muted_Brick": 99,
+        "MAT_Roof_Gray": 10,
+        "MAT_Wood_Dark": 38,
+        "MAT_Glass_Blue": 42,
+        "MAT_Text_Sign_Brown": 3,
+        "MAT_Roof_Brown": 2
+      },
+      "displayPosition": [
+        58.0,
+        524.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_COM_Convenience_01",
+      "category": "Commercial",
+      "fbx": "Models/Commercial/BLD_COM_Convenience_01.fbx",
+      "triangles": 1184,
+      "vertices": 594,
+      "boundsBlender": [
+        [
+          -4.070000171661377,
+          -5.264999866485596,
+          0.0
+        ],
+        [
+          4.069999694824219,
+          4.0,
+          7.869999408721924
+        ]
+      ],
+      "dimensionsBlender": [
+        8.139999866485596,
+        9.264999866485596,
+        7.869999408721924
+      ],
+      "dimensionsUnity": [
+        8.139999866485596,
+        7.869999408721924,
+        9.264999866485596
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        8,
+        8
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_Gray",
+        "MAT_Awning_Orange",
+        "MAT_Roof_Gray",
+        "MAT_Concrete_White",
+        "MAT_V44_Ceramic_Plinth",
+        "MAT_Awning_Green",
+        "MAT_Sign_Green",
+        "MAT_Glass_Blue",
+        "MAT_Awning_Red",
+        "MAT_Text_Sign_Green"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_Gray": 804,
+        "MAT_Awning_Orange": 16,
+        "MAT_Roof_Gray": 11,
+        "MAT_Concrete_White": 218,
+        "MAT_V44_Ceramic_Plinth": 39,
+        "MAT_Awning_Green": 12,
+        "MAT_Sign_Green": 24,
+        "MAT_Glass_Blue": 42,
+        "MAT_Awning_Red": 16,
+        "MAT_Text_Sign_Green": 2
+      },
+      "displayPosition": [
+        22.0,
+        524.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_COM_Corner_01",
+      "category": "Commercial",
+      "fbx": "Models/Commercial/BLD_COM_Corner_01.fbx",
+      "triangles": 1918,
+      "vertices": 961,
+      "boundsBlender": [
+        [
+          -6.070000171661377,
+          -5.715000152587891,
+          0.0
+        ],
+        [
+          7.100000381469727,
+          4.0,
+          10.549999237060547
+        ]
+      ],
+      "dimensionsBlender": [
+        13.170000553131104,
+        9.71500015258789,
+        10.549999237060547
+      ],
+      "dimensionsUnity": [
+        13.170000553131104,
+        10.549999237060547,
+        9.71500015258789
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        12,
+        8
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_Cream",
+        "MAT_Awning_Yellow",
+        "MAT_Wall_Yellow",
+        "MAT_Wall_Pink",
+        "MAT_Roof_Gray",
+        "MAT_Glass_Blue",
+        "MAT_Text_Wall_Yellow"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_Cream": 1376,
+        "MAT_Awning_Yellow": 59,
+        "MAT_Wall_Yellow": 30,
+        "MAT_Wall_Pink": 375,
+        "MAT_Roof_Gray": 14,
+        "MAT_Glass_Blue": 62,
+        "MAT_Text_Wall_Yellow": 2
+      },
+      "displayPosition": [
+        60.0,
+        560.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_COM_Grocery_01",
+      "category": "Commercial",
+      "fbx": "Models/Commercial/BLD_COM_Grocery_01.fbx",
+      "triangles": 1130,
+      "vertices": 567,
+      "boundsBlender": [
+        [
+          -4.070000171661377,
+          -5.480999946594238,
+          0.0
+        ],
+        [
+          4.069999694824219,
+          4.0,
+          7.549999237060547
+        ]
+      ],
+      "dimensionsBlender": [
+        8.139999866485596,
+        9.480999946594238,
+        7.549999237060547
+      ],
+      "dimensionsUnity": [
+        8.139999866485596,
+        7.549999237060547,
+        9.480999946594238
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        8,
+        8
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Wall_Yellow",
+        "MAT_Concrete_White",
+        "MAT_Text_Sign_Green",
+        "MAT_Sign_Green",
+        "MAT_Awning_Green",
+        "MAT_V44_Ceramic_Plinth",
+        "MAT_Roof_Gray",
+        "MAT_Metal_Dark",
+        "MAT_Glass_Blue"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Wall_Yellow": 210,
+        "MAT_Concrete_White": 759,
+        "MAT_Text_Sign_Green": 3,
+        "MAT_Sign_Green": 33,
+        "MAT_Awning_Green": 38,
+        "MAT_V44_Ceramic_Plinth": 34,
+        "MAT_Roof_Gray": 13,
+        "MAT_Metal_Dark": 20,
+        "MAT_Glass_Blue": 20
+      },
+      "displayPosition": [
+        4.0,
+        542.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_COM_Laundromat_01",
+      "category": "Commercial",
+      "fbx": "Models/Commercial/BLD_COM_Laundromat_01.fbx",
+      "triangles": 1130,
+      "vertices": 567,
+      "boundsBlender": [
+        [
+          -4.070000171661377,
+          -5.304999828338623,
+          0.0
+        ],
+        [
+          4.069999694824219,
+          4.0,
+          7.869999408721924
+        ]
+      ],
+      "dimensionsBlender": [
+        8.139999866485596,
+        9.304999828338623,
+        7.869999408721924
+      ],
+      "dimensionsUnity": [
+        8.139999866485596,
+        7.869999408721924,
+        9.304999828338623
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        8,
+        8
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_LightGray",
+        "MAT_Concrete_White",
+        "MAT_Roof_Gray",
+        "MAT_Text_Sign_Blue",
+        "MAT_V44_Ceramic_Plinth",
+        "MAT_Awning_Blue",
+        "MAT_Sign_Blue",
+        "MAT_Glass_Blue"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_LightGray": 756,
+        "MAT_Concrete_White": 211,
+        "MAT_Roof_Gray": 11,
+        "MAT_Text_Sign_Blue": 3,
+        "MAT_V44_Ceramic_Plinth": 34,
+        "MAT_Awning_Blue": 38,
+        "MAT_Sign_Blue": 35,
+        "MAT_Glass_Blue": 42
+      },
+      "displayPosition": [
+        22.0,
+        560.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_COM_ModernShophouse_01",
+      "category": "Commercial",
+      "fbx": "Models/Commercial/BLD_COM_ModernShophouse_01.fbx",
+      "triangles": 1124,
+      "vertices": 564,
+      "boundsBlender": [
+        [
+          -4.070000171661377,
+          -4.800000190734863,
+          0.0
+        ],
+        [
+          4.069999694824219,
+          4.0,
+          7.929999351501465
+        ]
+      ],
+      "dimensionsBlender": [
+        8.139999866485596,
+        8.800000190734863,
+        7.929999351501465
+      ],
+      "dimensionsUnity": [
+        8.139999866485596,
+        7.929999351501465,
+        8.800000190734863
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        8,
+        8
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Roof_Gray",
+        "MAT_Wood_Dark",
+        "MAT_Concrete_White",
+        "MAT_Metal_Dark",
+        "MAT_Glass_Gray",
+        "MAT_Concrete_LightGray",
+        "MAT_Roof_Brown"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Roof_Gray": 19,
+        "MAT_Wood_Dark": 865,
+        "MAT_Concrete_White": 186,
+        "MAT_Metal_Dark": 12,
+        "MAT_Glass_Gray": 32,
+        "MAT_Concrete_LightGray": 8,
+        "MAT_Roof_Brown": 2
+      },
+      "displayPosition": [
+        4.0,
+        560.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_COM_NoodleShop_01",
+      "category": "Commercial",
+      "fbx": "Models/Commercial/BLD_COM_NoodleShop_01.fbx",
+      "triangles": 1122,
+      "vertices": 563,
+      "boundsBlender": [
+        [
+          -4.070000171661377,
+          -5.480999946594238,
+          0.0
+        ],
+        [
+          4.069999694824219,
+          4.0,
+          7.549999237060547
+        ]
+      ],
+      "dimensionsBlender": [
+        8.139999866485596,
+        9.480999946594238,
+        7.549999237060547
+      ],
+      "dimensionsUnity": [
+        8.139999866485596,
+        7.549999237060547,
+        9.480999946594238
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        8,
+        8
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_White",
+        "MAT_Sign_Red",
+        "MAT_Awning_Red",
+        "MAT_Concrete_Cream",
+        "MAT_Text_Sign_Red",
+        "MAT_Metal_Dark",
+        "MAT_V44_Muted_Brick",
+        "MAT_Roof_Gray",
+        "MAT_Glass_Blue"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_White": 786,
+        "MAT_Sign_Red": 34,
+        "MAT_Awning_Red": 38,
+        "MAT_Concrete_Cream": 188,
+        "MAT_Text_Sign_Red": 4,
+        "MAT_Metal_Dark": 20,
+        "MAT_V44_Muted_Brick": 20,
+        "MAT_Roof_Gray": 12,
+        "MAT_Glass_Blue": 20
+      },
+      "displayPosition": [
+        40.0,
+        560.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_COM_OldShophouse_01",
+      "category": "Commercial",
+      "fbx": "Models/Commercial/BLD_COM_OldShophouse_01.fbx",
+      "triangles": 1180,
+      "vertices": 592,
+      "boundsBlender": [
+        [
+          -4.070000171661377,
+          -5.099999904632568,
+          0.0
+        ],
+        [
+          4.069999694824219,
+          4.0,
+          7.869999408721924
+        ]
+      ],
+      "dimensionsBlender": [
+        8.139999866485596,
+        9.099999904632568,
+        7.869999408721924
+      ],
+      "dimensionsUnity": [
+        8.139999866485596,
+        7.869999408721924,
+        9.099999904632568
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        8,
+        8
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_Cream",
+        "MAT_V44_Muted_Brick",
+        "MAT_Awning_Green",
+        "MAT_Roof_Brown",
+        "MAT_Wall_Yellow",
+        "MAT_Concrete_White",
+        "MAT_Wood_Dark"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_Cream": 748,
+        "MAT_V44_Muted_Brick": 96,
+        "MAT_Awning_Green": 70,
+        "MAT_Roof_Brown": 13,
+        "MAT_Wall_Yellow": 187,
+        "MAT_Concrete_White": 48,
+        "MAT_Wood_Dark": 18
+      },
+      "displayPosition": [
+        58.0,
+        542.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_COM_Pharmacy_01",
+      "category": "Commercial",
+      "fbx": "Models/Commercial/BLD_COM_Pharmacy_01.fbx",
+      "triangles": 1342,
+      "vertices": 673,
+      "boundsBlender": [
+        [
+          -4.070000171661377,
+          -5.099999904632568,
+          0.0
+        ],
+        [
+          4.069999694824219,
+          4.0,
+          7.549999237060547
+        ]
+      ],
+      "dimensionsBlender": [
+        8.139999866485596,
+        9.099999904632568,
+        7.549999237060547
+      ],
+      "dimensionsUnity": [
+        8.139999866485596,
+        7.549999237060547,
+        9.099999904632568
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        8,
+        8
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_White",
+        "MAT_Roof_Gray",
+        "MAT_Sign_Green",
+        "MAT_Awning_Green",
+        "MAT_Wall_Green",
+        "MAT_Glass_Blue",
+        "MAT_Text_Sign_Green",
+        "MAT_Sign_White"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_White": 875,
+        "MAT_Roof_Gray": 13,
+        "MAT_Sign_Green": 122,
+        "MAT_Awning_Green": 54,
+        "MAT_Wall_Green": 214,
+        "MAT_Glass_Blue": 40,
+        "MAT_Text_Sign_Green": 2,
+        "MAT_Sign_White": 22
+      },
+      "displayPosition": [
+        40.0,
+        524.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_COM_Repair_01",
+      "category": "Commercial",
+      "fbx": "Models/Commercial/BLD_COM_Repair_01.fbx",
+      "triangles": 1124,
+      "vertices": 564,
+      "boundsBlender": [
+        [
+          -4.070000171661377,
+          -5.165999889373779,
+          0.0
+        ],
+        [
+          4.069999694824219,
+          4.0,
+          7.822499752044678
+        ]
+      ],
+      "dimensionsBlender": [
+        8.139999866485596,
+        9.16599988937378,
+        7.822499752044678
+      ],
+      "dimensionsUnity": [
+        8.139999866485596,
+        7.822499752044678,
+        9.16599988937378
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        8,
+        8
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_Gray",
+        "MAT_Sign_Black",
+        "MAT_Roof_Gray",
+        "MAT_Metal_Dark",
+        "MAT_Metal_Silver",
+        "MAT_Glass_Blue",
+        "MAT_Text_Sign_Black"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_Gray": 983,
+        "MAT_Sign_Black": 35,
+        "MAT_Roof_Gray": 23,
+        "MAT_Metal_Dark": 26,
+        "MAT_Metal_Silver": 34,
+        "MAT_Glass_Blue": 20,
+        "MAT_Text_Sign_Black": 3
+      },
+      "displayPosition": [
+        40.0,
+        542.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_COM_Restaurant_01",
+      "category": "Commercial",
+      "fbx": "Models/Commercial/BLD_COM_Restaurant_01.fbx",
+      "triangles": 1120,
+      "vertices": 562,
+      "boundsBlender": [
+        [
+          -4.070000171661377,
+          -5.304999828338623,
+          0.0
+        ],
+        [
+          4.069999694824219,
+          4.0,
+          7.869999408721924
+        ]
+      ],
+      "dimensionsBlender": [
+        8.139999866485596,
+        9.304999828338623,
+        7.869999408721924
+      ],
+      "dimensionsUnity": [
+        8.139999866485596,
+        7.869999408721924,
+        9.304999828338623
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        8,
+        8
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_White",
+        "MAT_Roof_Gray",
+        "MAT_Wall_Yellow",
+        "MAT_Sign_Red",
+        "MAT_Awning_Red",
+        "MAT_Glass_Blue",
+        "MAT_Text_Sign_Red"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_White": 783,
+        "MAT_Roof_Gray": 12,
+        "MAT_Wall_Yellow": 207,
+        "MAT_Sign_Red": 35,
+        "MAT_Awning_Red": 38,
+        "MAT_Glass_Blue": 42,
+        "MAT_Text_Sign_Red": 3
+      },
+      "displayPosition": [
+        4.0,
+        524.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_GEN_Apartment_01",
+      "category": "General",
+      "fbx": "Models/General/BLD_GEN_Apartment_01.fbx",
+      "triangles": 2928,
+      "vertices": 1466,
+      "boundsBlender": [
+        [
+          -6.070000171661377,
+          -7.199999809265137,
+          0.0
+        ],
+        [
+          6.069999694824219,
+          6.0,
+          14.829998016357422
+        ]
+      ],
+      "dimensionsBlender": [
+        12.139999866485596,
+        13.199999809265137,
+        14.829998016357422
+      ],
+      "dimensionsUnity": [
+        12.139999866485596,
+        14.829998016357422,
+        13.199999809265137
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        12,
+        12
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_White",
+        "MAT_Concrete_DarkGray",
+        "MAT_Roof_Gray",
+        "MAT_Concrete_Cream",
+        "MAT_Glass_Blue",
+        "MAT_Wall_Brown",
+        "MAT_Wood_Dark"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_White": 2026,
+        "MAT_Concrete_DarkGray": 94,
+        "MAT_Roof_Gray": 27,
+        "MAT_Concrete_Cream": 453,
+        "MAT_Glass_Blue": 96,
+        "MAT_Wall_Brown": 230,
+        "MAT_Wood_Dark": 2
+      },
+      "displayPosition": [
+        6.0,
+        272.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_GEN_Cafe_01",
+      "category": "General",
+      "fbx": "Models/General/BLD_GEN_Cafe_01.fbx",
+      "triangles": 656,
+      "vertices": 330,
+      "boundsBlender": [
+        [
+          -4.070000171661377,
+          -5.165999889373779,
+          0.0
+        ],
+        [
+          4.069999694824219,
+          4.579999923706055,
+          4.929999828338623
+        ]
+      ],
+      "dimensionsBlender": [
+        8.139999866485596,
+        9.745999813079834,
+        4.929999828338623
+      ],
+      "dimensionsUnity": [
+        8.139999866485596,
+        4.929999828338623,
+        9.745999813079834
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        8,
+        8
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Metal_Dark",
+        "MAT_Sign_Brown",
+        "MAT_Roof_Gray",
+        "MAT_Wood_Dark",
+        "MAT_Glass_Gray",
+        "MAT_Concrete_LightGray",
+        "MAT_Concrete_Cream",
+        "MAT_Text_Sign_Brown",
+        "MAT_Roof_Brown"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Metal_Dark": 429,
+        "MAT_Sign_Brown": 30,
+        "MAT_Roof_Gray": 21,
+        "MAT_Wood_Dark": 101,
+        "MAT_Glass_Gray": 14,
+        "MAT_Concrete_LightGray": 24,
+        "MAT_Concrete_Cream": 32,
+        "MAT_Text_Sign_Brown": 3,
+        "MAT_Roof_Brown": 2
+      },
+      "displayPosition": [
+        80.0,
+        232.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_GEN_Condo_01",
+      "category": "General",
+      "fbx": "Models/General/BLD_GEN_Condo_01.fbx",
+      "triangles": 5878,
+      "vertices": 2941,
+      "boundsBlender": [
+        [
+          -8.069999694824219,
+          -7.165999889373779,
+          0.0
+        ],
+        [
+          8.069999694824219,
+          6.0,
+          22.3799991607666
+        ]
+      ],
+      "dimensionsBlender": [
+        16.139999389648438,
+        13.16599988937378,
+        22.3799991607666
+      ],
+      "dimensionsUnity": [
+        16.139999389648438,
+        22.3799991607666,
+        13.16599988937378
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        16,
+        12
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_Gray",
+        "MAT_Concrete_White",
+        "MAT_Glass_Blue",
+        "MAT_Wall_Brown",
+        "MAT_Roof_Gray",
+        "MAT_Concrete_LightGray",
+        "MAT_Concrete_DarkGray"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_Gray": 3712,
+        "MAT_Concrete_White": 1397,
+        "MAT_Glass_Blue": 340,
+        "MAT_Wall_Brown": 390,
+        "MAT_Roof_Gray": 21,
+        "MAT_Concrete_LightGray": 10,
+        "MAT_Concrete_DarkGray": 8
+      },
+      "displayPosition": [
+        46.0,
+        272.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_GEN_Convenience_01",
+      "category": "General",
+      "fbx": "Models/General/BLD_GEN_Convenience_01.fbx",
+      "triangles": 746,
+      "vertices": 375,
+      "boundsBlender": [
+        [
+          -6.070000171661377,
+          -5.440999984741211,
+          0.0
+        ],
+        [
+          6.320000648498535,
+          4.249999046325684,
+          4.549999713897705
+        ]
+      ],
+      "dimensionsBlender": [
+        12.390000820159912,
+        9.690999031066895,
+        4.549999713897705
+      ],
+      "dimensionsUnity": [
+        12.390000820159912,
+        4.549999713897705,
+        9.690999031066895
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        12,
+        8
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_White",
+        "MAT_Awning_Red",
+        "MAT_Awning_White",
+        "MAT_Roof_Gray",
+        "MAT_Awning_Green",
+        "MAT_Sign_Green",
+        "MAT_Glass_Blue",
+        "MAT_Awning_Orange",
+        "MAT_Text_Sign_Green",
+        "MAT_Concrete_LightGray",
+        "MAT_Metal_Silver",
+        "MAT_Metal_Dark"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_White": 534,
+        "MAT_Awning_Red": 16,
+        "MAT_Awning_White": 59,
+        "MAT_Roof_Gray": 13,
+        "MAT_Awning_Green": 12,
+        "MAT_Sign_Green": 24,
+        "MAT_Glass_Blue": 22,
+        "MAT_Awning_Orange": 16,
+        "MAT_Text_Sign_Green": 2,
+        "MAT_Concrete_LightGray": 38,
+        "MAT_Metal_Silver": 8,
+        "MAT_Metal_Dark": 2
+      },
+      "displayPosition": [
+        6.0,
+        232.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_GEN_Garage_01",
+      "category": "General",
+      "fbx": "Models/General/BLD_GEN_Garage_01.fbx",
+      "triangles": 736,
+      "vertices": 370,
+      "boundsBlender": [
+        [
+          -6.070000171661377,
+          -7.715000152587891,
+          0.0
+        ],
+        [
+          6.069999694824219,
+          6.0,
+          5.402500152587891
+        ]
+      ],
+      "dimensionsBlender": [
+        12.139999866485596,
+        13.71500015258789,
+        5.402500152587891
+      ],
+      "dimensionsUnity": [
+        12.139999866485596,
+        5.402500152587891,
+        13.71500015258789
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        12,
+        12
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_Gray",
+        "MAT_Metal_Silver",
+        "MAT_Awning_Blue",
+        "MAT_Sign_Blue",
+        "MAT_Metal_Dark",
+        "MAT_Roof_Gray",
+        "MAT_Text_Sign_Blue"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_Gray": 488,
+        "MAT_Metal_Silver": 65,
+        "MAT_Awning_Blue": 80,
+        "MAT_Sign_Blue": 27,
+        "MAT_Metal_Dark": 42,
+        "MAT_Roof_Gray": 32,
+        "MAT_Text_Sign_Blue": 2
+      },
+      "displayPosition": [
+        120.0,
+        234.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_GEN_GlassTower_01",
+      "category": "General",
+      "fbx": "Models/General/BLD_GEN_GlassTower_01.fbx",
+      "triangles": 6546,
+      "vertices": 3275,
+      "boundsBlender": [
+        [
+          -6.070000171661377,
+          -7.649999618530273,
+          0.0
+        ],
+        [
+          6.069999694824219,
+          6.0,
+          30.260000228881836
+        ]
+      ],
+      "dimensionsBlender": [
+        12.139999866485596,
+        13.649999618530273,
+        30.260000228881836
+      ],
+      "dimensionsUnity": [
+        12.139999866485596,
+        30.260000228881836,
+        13.649999618530273
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        12,
+        12
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_White",
+        "MAT_Concrete_DarkGray",
+        "MAT_Roof_Gray",
+        "MAT_Glass_Teal"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_White": 5983,
+        "MAT_Concrete_DarkGray": 254,
+        "MAT_Roof_Gray": 43,
+        "MAT_Glass_Teal": 266
+      },
+      "displayPosition": [
+        120.0,
+        272.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_GEN_Grocery_01",
+      "category": "General",
+      "fbx": "Models/General/BLD_GEN_Grocery_01.fbx",
+      "triangles": 462,
+      "vertices": 233,
+      "boundsBlender": [
+        [
+          -2.138472080230713,
+          -5.715000152587891,
+          0.0
+        ],
+        [
+          2.1300716400146484,
+          4.0,
+          5.102499961853027
+        ]
+      ],
+      "dimensionsBlender": [
+        4.268543720245361,
+        9.71500015258789,
+        5.102499961853027
+      ],
+      "dimensionsUnity": [
+        4.268543720245361,
+        5.102499961853027,
+        9.71500015258789
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        4,
+        8
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_White",
+        "MAT_Roof_Gray",
+        "MAT_Sign_Brown",
+        "MAT_Awning_Green",
+        "MAT_Metal_Dark",
+        "MAT_Wall_Beige",
+        "MAT_V44_Muted_Brick",
+        "MAT_Text_Sign_Brown"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_White": 306,
+        "MAT_Roof_Gray": 23,
+        "MAT_Sign_Brown": 24,
+        "MAT_Awning_Green": 20,
+        "MAT_Metal_Dark": 20,
+        "MAT_Wall_Beige": 55,
+        "MAT_V44_Muted_Brick": 12,
+        "MAT_Text_Sign_Brown": 2
+      },
+      "displayPosition": [
+        40.0,
+        232.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_GEN_Hospital_01",
+      "category": "General",
+      "fbx": "Models/General/BLD_GEN_Hospital_01.fbx",
+      "triangles": 6086,
+      "vertices": 3045,
+      "boundsBlender": [
+        [
+          -14.069999694824219,
+          -10.364999771118164,
+          0.0
+        ],
+        [
+          14.069999694824219,
+          8.0,
+          13.319998741149902
+        ]
+      ],
+      "dimensionsBlender": [
+        28.139999389648438,
+        18.364999771118164,
+        13.319998741149902
+      ],
+      "dimensionsUnity": [
+        28.139999389648438,
+        13.319998741149902,
+        18.364999771118164
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        28,
+        16
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_White",
+        "MAT_Sign_Red",
+        "MAT_Hospital_Frames",
+        "MAT_Sign_Blue",
+        "MAT_Roof_Gray",
+        "MAT_Glass_Blue",
+        "MAT_Text_Sign_Blue"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_White": 4368,
+        "MAT_Sign_Red": 61,
+        "MAT_Hospital_Frames": 698,
+        "MAT_Sign_Blue": 24,
+        "MAT_Roof_Gray": 57,
+        "MAT_Glass_Blue": 876,
+        "MAT_Text_Sign_Blue": 2
+      },
+      "displayPosition": [
+        90.0,
+        312.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_GEN_Hotel_01",
+      "category": "General",
+      "fbx": "Models/General/BLD_GEN_Hotel_01.fbx",
+      "triangles": 5126,
+      "vertices": 2565,
+      "boundsBlender": [
+        [
+          -10.069999694824219,
+          -7.099999904632568,
+          0.0
+        ],
+        [
+          10.069999694824219,
+          6.0,
+          17.839996337890625
+        ]
+      ],
+      "dimensionsBlender": [
+        20.139999389648438,
+        13.099999904632568,
+        17.839996337890625
+      ],
+      "dimensionsUnity": [
+        20.139999389648438,
+        17.839996337890625,
+        13.099999904632568
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        20,
+        12
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_Cream",
+        "MAT_Wall_Beige",
+        "MAT_Sign_Brown",
+        "MAT_Roof_Gray",
+        "MAT_Wood_Dark",
+        "MAT_Glass_Blue",
+        "MAT_Text_Sign_Brown",
+        "MAT_Concrete_LightGray",
+        "MAT_Concrete_DarkGray"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_Cream": 3717,
+        "MAT_Wall_Beige": 874,
+        "MAT_Sign_Brown": 24,
+        "MAT_Roof_Gray": 35,
+        "MAT_Wood_Dark": 10,
+        "MAT_Glass_Blue": 226,
+        "MAT_Text_Sign_Brown": 2,
+        "MAT_Concrete_LightGray": 16,
+        "MAT_Concrete_DarkGray": 222
+      },
+      "displayPosition": [
+        48.0,
+        310.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_GEN_Mall_01",
+      "category": "General",
+      "fbx": "Models/General/BLD_GEN_Mall_01.fbx",
+      "triangles": 4224,
+      "vertices": 2114,
+      "boundsBlender": [
+        [
+          -14.069999694824219,
+          -11.649999618530273,
+          0.0
+        ],
+        [
+          14.069999694824219,
+          10.0,
+          12.989998817443848
+        ]
+      ],
+      "dimensionsBlender": [
+        28.139999389648438,
+        21.649999618530273,
+        12.989998817443848
+      ],
+      "dimensionsUnity": [
+        28.139999389648438,
+        12.989998817443848,
+        21.649999618530273
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        28,
+        20
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Sign_Purple",
+        "MAT_Concrete_White",
+        "MAT_Concrete_DarkGray",
+        "MAT_Wall_Beige",
+        "MAT_Roof_Gray",
+        "MAT_Concrete_LightGray",
+        "MAT_Glass_Blue",
+        "MAT_Wall_Pink",
+        "MAT_Wall_Yellow",
+        "MAT_Text_Sign_Purple",
+        "MAT_Metal_Dark"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Sign_Purple": 51,
+        "MAT_Concrete_White": 2744,
+        "MAT_Concrete_DarkGray": 134,
+        "MAT_Wall_Beige": 802,
+        "MAT_Roof_Gray": 33,
+        "MAT_Concrete_LightGray": 32,
+        "MAT_Glass_Blue": 144,
+        "MAT_Wall_Pink": 270,
+        "MAT_Wall_Yellow": 8,
+        "MAT_Text_Sign_Purple": 4,
+        "MAT_Metal_Dark": 2
+      },
+      "displayPosition": [
+        14.0,
+        314.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_GEN_Office_01",
+      "category": "General",
+      "fbx": "Models/General/BLD_GEN_Office_01.fbx",
+      "triangles": 4232,
+      "vertices": 2118,
+      "boundsBlender": [
+        [
+          -8.0,
+          -7.5,
+          0.0
+        ],
+        [
+          8.0,
+          6.0,
+          16.90999984741211
+        ]
+      ],
+      "dimensionsBlender": [
+        16.0,
+        13.5,
+        16.90999984741211
+      ],
+      "dimensionsUnity": [
+        16.0,
+        16.90999984741211,
+        13.5
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        16,
+        12
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_LightGray",
+        "MAT_Roof_Gray",
+        "MAT_Concrete_White",
+        "MAT_Glass_Blue",
+        "MAT_Concrete_DarkGray",
+        "MAT_Metal_Dark"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_LightGray": 1969,
+        "MAT_Roof_Gray": 72,
+        "MAT_Concrete_White": 1651,
+        "MAT_Glass_Blue": 346,
+        "MAT_Concrete_DarkGray": 2,
+        "MAT_Metal_Dark": 192
+      },
+      "displayPosition": [
+        84.0,
+        272.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_GEN_Shophouse_01",
+      "category": "General",
+      "fbx": "Models/General/BLD_GEN_Shophouse_01.fbx",
+      "triangles": 1756,
+      "vertices": 880,
+      "boundsBlender": [
+        [
+          -2.0,
+          -5.366477012634277,
+          0.0
+        ],
+        [
+          2.0,
+          4.0,
+          10.230000495910645
+        ]
+      ],
+      "dimensionsBlender": [
+        4.0,
+        9.366477012634277,
+        10.230000495910645
+      ],
+      "dimensionsUnity": [
+        4.0,
+        10.230000495910645,
+        9.366477012634277
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        4,
+        8
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_White",
+        "MAT_Wall_Yellow",
+        "MAT_Glass_Blue",
+        "MAT_Roof_Gray",
+        "MAT_Awning_Blue",
+        "MAT_Concrete_DarkGray",
+        "MAT_Wall_Pink",
+        "MAT_Metal_Dark"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_White": 1070,
+        "MAT_Wall_Yellow": 362,
+        "MAT_Glass_Blue": 136,
+        "MAT_Roof_Gray": 62,
+        "MAT_Awning_Blue": 10,
+        "MAT_Concrete_DarkGray": 22,
+        "MAT_Wall_Pink": 6,
+        "MAT_Metal_Dark": 88
+      },
+      "displayPosition": [
+        78.0,
+        194.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_GEN_ThaiHouse_01",
+      "category": "General",
+      "fbx": "Models/General/BLD_GEN_ThaiHouse_01.fbx",
+      "triangles": 742,
+      "vertices": 373,
+      "boundsBlender": [
+        [
+          -4.21999979019165,
+          -6.550000190734863,
+          0.0
+        ],
+        [
+          4.220000267028809,
+          4.319999694824219,
+          5.510000228881836
+        ]
+      ],
+      "dimensionsBlender": [
+        8.440000057220459,
+        10.869999885559082,
+        5.510000228881836
+      ],
+      "dimensionsUnity": [
+        8.440000057220459,
+        5.510000228881836,
+        10.869999885559082
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        8,
+        8
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_White",
+        "MAT_Concrete_Cream",
+        "MAT_Wood_Dark",
+        "MAT_Roof_Brown",
+        "MAT_Glass_Blue"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_White": 565,
+        "MAT_Concrete_Cream": 109,
+        "MAT_Wood_Dark": 34,
+        "MAT_Roof_Brown": 20,
+        "MAT_Glass_Blue": 14
+      },
+      "displayPosition": [
+        4.0,
+        194.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_GEN_ThaiRestaurant_01",
+      "category": "General",
+      "fbx": "Models/General/BLD_GEN_ThaiRestaurant_01.fbx",
+      "triangles": 1346,
+      "vertices": 675,
+      "boundsBlender": [
+        [
+          -8.4399995803833,
+          -7.710000038146973,
+          0.0
+        ],
+        [
+          8.440000534057617,
+          6.479999542236328,
+          6.869999408721924
+        ]
+      ],
+      "dimensionsBlender": [
+        16.880000114440918,
+        14.1899995803833,
+        6.869999408721924
+      ],
+      "dimensionsUnity": [
+        16.880000114440918,
+        6.869999408721924,
+        14.1899995803833
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        16,
+        12
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Wood_Dark",
+        "MAT_Concrete_White",
+        "MAT_Sign_Brown",
+        "MAT_Roof_Brown",
+        "MAT_Concrete_Cream",
+        "MAT_Glass_Blue",
+        "MAT_Text_Sign_Brown"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Wood_Dark": 931,
+        "MAT_Concrete_White": 129,
+        "MAT_Sign_Brown": 39,
+        "MAT_Roof_Brown": 37,
+        "MAT_Concrete_Cream": 178,
+        "MAT_Glass_Blue": 28,
+        "MAT_Text_Sign_Brown": 4
+      },
+      "displayPosition": [
+        122.0,
+        196.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_GEN_Townhouse_01",
+      "category": "General",
+      "fbx": "Models/General/BLD_GEN_Townhouse_01.fbx",
+      "triangles": 780,
+      "vertices": 392,
+      "boundsBlender": [
+        [
+          -2.069999933242798,
+          -5.39300012588501,
+          0.0
+        ],
+        [
+          2.070000171661377,
+          4.0,
+          8.539999008178711
+        ]
+      ],
+      "dimensionsBlender": [
+        4.140000104904175,
+        9.39300012588501,
+        8.539999008178711
+      ],
+      "dimensionsUnity": [
+        4.140000104904175,
+        8.539999008178711,
+        9.39300012588501
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        4,
+        8
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_DarkGray",
+        "MAT_Concrete_White",
+        "MAT_Wall_Beige",
+        "MAT_Glass_Blue",
+        "MAT_Roof_Brown",
+        "MAT_Awning_Green"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_DarkGray": 30,
+        "MAT_Concrete_White": 567,
+        "MAT_Wall_Beige": 120,
+        "MAT_Glass_Blue": 26,
+        "MAT_Roof_Brown": 19,
+        "MAT_Awning_Green": 18
+      },
+      "displayPosition": [
+        40.0,
+        194.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_GEN_Warehouse_01",
+      "category": "General",
+      "fbx": "Models/General/BLD_GEN_Warehouse_01.fbx",
+      "triangles": 716,
+      "vertices": 360,
+      "boundsBlender": [
+        [
+          -10.550000190734863,
+          -7.099999904632568,
+          0.0
+        ],
+        [
+          10.549999237060547,
+          6.479999542236328,
+          5.889999866485596
+        ]
+      ],
+      "dimensionsBlender": [
+        21.09999942779541,
+        13.579999446868896,
+        5.889999866485596
+      ],
+      "dimensionsUnity": [
+        21.09999942779541,
+        5.889999866485596,
+        13.579999446868896
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        20,
+        12
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_DarkGray",
+        "MAT_Wall_Beige",
+        "MAT_Metal_Silver",
+        "MAT_Metal_Dark",
+        "MAT_Roof_Gray",
+        "MAT_Concrete_Gray"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_DarkGray": 466,
+        "MAT_Wall_Beige": 132,
+        "MAT_Metal_Silver": 63,
+        "MAT_Metal_Dark": 30,
+        "MAT_Roof_Gray": 21,
+        "MAT_Concrete_Gray": 4
+      },
+      "displayPosition": [
+        124.0,
+        310.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_RES_CarportHouse_01",
+      "category": "Residential",
+      "fbx": "Models/Residential/BLD_RES_CarportHouse_01.fbx",
+      "triangles": 606,
+      "vertices": 305,
+      "boundsBlender": [
+        [
+          -6.329999923706055,
+          -6.0355000495910645,
+          0.0
+        ],
+        [
+          6.329999923706055,
+          4.319999694824219,
+          4.730000019073486
+        ]
+      ],
+      "dimensionsBlender": [
+        12.65999984741211,
+        10.355499744415283,
+        4.730000019073486
+      ],
+      "dimensionsUnity": [
+        12.65999984741211,
+        4.730000019073486,
+        10.355499744415283
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        12,
+        8
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Roof_Blue",
+        "MAT_Concrete_Cream",
+        "MAT_Concrete_White",
+        "MAT_Glass_Blue",
+        "MAT_Concrete_DarkGray",
+        "MAT_Wood_Dark"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Roof_Blue": 27,
+        "MAT_Concrete_Cream": 519,
+        "MAT_Concrete_White": 26,
+        "MAT_Glass_Blue": 16,
+        "MAT_Concrete_DarkGray": 16,
+        "MAT_Wood_Dark": 2
+      },
+      "displayPosition": [
+        32.0,
+        446.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_RES_ConcreteHouse_01",
+      "category": "Residential",
+      "fbx": "Models/Residential/BLD_RES_ConcreteHouse_01.fbx",
+      "triangles": 720,
+      "vertices": 362,
+      "boundsBlender": [
+        [
+          -4.21999979019165,
+          -5.165999889373779,
+          0.0
+        ],
+        [
+          4.220000267028809,
+          4.319999694824219,
+          4.610000133514404
+        ]
+      ],
+      "dimensionsBlender": [
+        8.440000057220459,
+        9.485999584197998,
+        4.610000133514404
+      ],
+      "dimensionsUnity": [
+        8.440000057220459,
+        4.610000133514404,
+        9.485999584197998
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        8,
+        8
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_Cream",
+        "MAT_Concrete_White",
+        "MAT_Roof_Red",
+        "MAT_Wood_Dark",
+        "MAT_Glass_Blue",
+        "MAT_Glass_DarkBlue"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_Cream": 128,
+        "MAT_Concrete_White": 526,
+        "MAT_Roof_Red": 34,
+        "MAT_Wood_Dark": 2,
+        "MAT_Glass_Blue": 14,
+        "MAT_Glass_DarkBlue": 16
+      },
+      "displayPosition": [
+        4.0,
+        394.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_RES_Corner_01",
+      "category": "Residential",
+      "fbx": "Models/Residential/BLD_RES_Corner_01.fbx",
+      "triangles": 1040,
+      "vertices": 522,
+      "boundsBlender": [
+        [
+          -4.070000171661377,
+          -5.480999946594238,
+          0.0
+        ],
+        [
+          5.100000381469727,
+          4.0,
+          7.549999237060547
+        ]
+      ],
+      "dimensionsBlender": [
+        9.170000553131104,
+        9.480999946594238,
+        7.549999237060547
+      ],
+      "dimensionsUnity": [
+        9.170000553131104,
+        7.549999237060547,
+        9.480999946594238
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        8,
+        8
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Wall_Brown",
+        "MAT_Concrete_Cream",
+        "MAT_Concrete_White",
+        "MAT_Awning_Orange",
+        "MAT_Roof_Gray",
+        "MAT_Glass_Blue",
+        "MAT_Awning_Yellow"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Wall_Brown": 683,
+        "MAT_Concrete_Cream": 180,
+        "MAT_Concrete_White": 84,
+        "MAT_Awning_Orange": 30,
+        "MAT_Roof_Gray": 11,
+        "MAT_Glass_Blue": 34,
+        "MAT_Awning_Yellow": 18
+      },
+      "displayPosition": [
+        4.0,
+        446.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_RES_Dormitory_01",
+      "category": "Residential",
+      "fbx": "Models/Residential/BLD_RES_Dormitory_01.fbx",
+      "triangles": 2690,
+      "vertices": 1347,
+      "boundsBlender": [
+        [
+          -8.069999694824219,
+          -5.0,
+          0.0
+        ],
+        [
+          12.220008850097656,
+          4.0,
+          11.689998626708984
+        ]
+      ],
+      "dimensionsBlender": [
+        20.290008544921875,
+        9.0,
+        11.689998626708984
+      ],
+      "dimensionsUnity": [
+        20.290008544921875,
+        11.689998626708984,
+        9.0
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        16,
+        8
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_LightGray",
+        "MAT_Roof_Gray",
+        "MAT_Concrete_White",
+        "MAT_Concrete_Cream",
+        "MAT_Concrete_Gray",
+        "MAT_Glass_Blue",
+        "MAT_Wood_Dark",
+        "MAT_Concrete_DarkGray",
+        "MAT_Glass_Gray"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_LightGray": 1875,
+        "MAT_Roof_Gray": 22,
+        "MAT_Concrete_White": 189,
+        "MAT_Concrete_Cream": 460,
+        "MAT_Concrete_Gray": 48,
+        "MAT_Glass_Blue": 64,
+        "MAT_Wood_Dark": 18,
+        "MAT_Concrete_DarkGray": 8,
+        "MAT_Glass_Gray": 6
+      },
+      "displayPosition": [
+        86.0,
+        420.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_RES_FamilyHouse_01",
+      "category": "Residential",
+      "fbx": "Models/Residential/BLD_RES_FamilyHouse_01.fbx",
+      "triangles": 1420,
+      "vertices": 712,
+      "boundsBlender": [
+        [
+          -4.0,
+          -4.736999988555908,
+          0.0
+        ],
+        [
+          4.0,
+          4.0,
+          7.800000190734863
+        ]
+      ],
+      "dimensionsBlender": [
+        8.0,
+        8.736999988555908,
+        7.800000190734863
+      ],
+      "dimensionsUnity": [
+        8.0,
+        7.800000190734863,
+        8.736999988555908
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        8,
+        8
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_Cream",
+        "MAT_Glass_Blue",
+        "MAT_Concrete_White",
+        "MAT_Roof_Red",
+        "MAT_Wood_Dark",
+        "MAT_Metal_Dark"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_Cream": 666,
+        "MAT_Glass_Blue": 104,
+        "MAT_Concrete_White": 541,
+        "MAT_Roof_Red": 21,
+        "MAT_Wood_Dark": 16,
+        "MAT_Metal_Dark": 72
+      },
+      "displayPosition": [
+        56.0,
+        394.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_RES_MixedUse_01",
+      "category": "Residential",
+      "fbx": "Models/Residential/BLD_RES_MixedUse_01.fbx",
+      "triangles": 1812,
+      "vertices": 908,
+      "boundsBlender": [
+        [
+          -4.070000171661377,
+          -6.800000190734863,
+          0.0
+        ],
+        [
+          4.069999694824219,
+          6.0,
+          11.69999885559082
+        ]
+      ],
+      "dimensionsBlender": [
+        8.139999866485596,
+        12.800000190734863,
+        11.69999885559082
+      ],
+      "dimensionsUnity": [
+        8.139999866485596,
+        11.69999885559082,
+        12.800000190734863
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        8,
+        12
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_White",
+        "MAT_Wall_Purple",
+        "MAT_Glass_Blue",
+        "MAT_Concrete_LightGray",
+        "MAT_Roof_Gray",
+        "MAT_Concrete_DarkGray"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_White": 1126,
+        "MAT_Wall_Purple": 510,
+        "MAT_Glass_Blue": 86,
+        "MAT_Concrete_LightGray": 16,
+        "MAT_Roof_Gray": 20,
+        "MAT_Concrete_DarkGray": 54
+      },
+      "displayPosition": [
+        82.0,
+        448.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_RES_ModernHouse_01",
+      "category": "Residential",
+      "fbx": "Models/Residential/BLD_RES_ModernHouse_01.fbx",
+      "triangles": 1688,
+      "vertices": 846,
+      "boundsBlender": [
+        [
+          -6.0,
+          -5.900000095367432,
+          0.0
+        ],
+        [
+          6.0,
+          4.0,
+          8.130000114440918
+        ]
+      ],
+      "dimensionsBlender": [
+        12.0,
+        9.900000095367432,
+        8.130000114440918
+      ],
+      "dimensionsUnity": [
+        12.0,
+        8.130000114440918,
+        9.900000095367432
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        12,
+        8
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Glass_Blue",
+        "MAT_Concrete_White",
+        "MAT_Concrete_DarkGray",
+        "MAT_Roof_Gray",
+        "MAT_Wood_Dark",
+        "MAT_Metal_Dark",
+        "MAT_Metal_Silver",
+        "MAT_Glass_DarkBlue"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Glass_Blue": 114,
+        "MAT_Concrete_White": 740,
+        "MAT_Concrete_DarkGray": 581,
+        "MAT_Roof_Gray": 74,
+        "MAT_Wood_Dark": 24,
+        "MAT_Metal_Dark": 86,
+        "MAT_Metal_Silver": 36,
+        "MAT_Glass_DarkBlue": 33
+      },
+      "displayPosition": [
+        84.0,
+        394.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_RES_RentalApartment_01",
+      "category": "Residential",
+      "fbx": "Models/Residential/BLD_RES_RentalApartment_01.fbx",
+      "triangles": 2784,
+      "vertices": 1394,
+      "boundsBlender": [
+        [
+          -6.159999847412109,
+          -7.649999618530273,
+          0.0
+        ],
+        [
+          6.159999847412109,
+          6.0,
+          14.839999198913574
+        ]
+      ],
+      "dimensionsBlender": [
+        12.319999694824219,
+        13.649999618530273,
+        14.839999198913574
+      ],
+      "dimensionsUnity": [
+        12.319999694824219,
+        14.839999198913574,
+        13.649999618530273
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        12,
+        12
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_Cream",
+        "MAT_Wall_Brown",
+        "MAT_Concrete_LightGray",
+        "MAT_Glass_Blue",
+        "MAT_Roof_Gray",
+        "MAT_Wood_Dark",
+        "MAT_Concrete_DarkGray"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_Cream": 2183,
+        "MAT_Wall_Brown": 362,
+        "MAT_Concrete_LightGray": 110,
+        "MAT_Glass_Blue": 96,
+        "MAT_Roof_Gray": 23,
+        "MAT_Wood_Dark": 2,
+        "MAT_Concrete_DarkGray": 8
+      },
+      "displayPosition": [
+        58.0,
+        422.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_RES_RowHouse_01",
+      "category": "Residential",
+      "fbx": "Models/Residential/BLD_RES_RowHouse_01.fbx",
+      "triangles": 1116,
+      "vertices": 560,
+      "boundsBlender": [
+        [
+          -6.329999923706055,
+          -5.047999858856201,
+          0.0
+        ],
+        [
+          6.329999923706055,
+          4.319999694824219,
+          7.729999542236328
+        ]
+      ],
+      "dimensionsBlender": [
+        12.65999984741211,
+        9.36799955368042,
+        7.729999542236328
+      ],
+      "dimensionsUnity": [
+        12.65999984741211,
+        7.729999542236328,
+        9.36799955368042
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        12,
+        8
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Roof_Gray",
+        "MAT_Awning_Orange",
+        "MAT_Concrete_White",
+        "MAT_Glass_Blue",
+        "MAT_Wood_Dark"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Roof_Gray": 19,
+        "MAT_Awning_Orange": 788,
+        "MAT_Concrete_White": 269,
+        "MAT_Glass_Blue": 34,
+        "MAT_Wood_Dark": 6
+      },
+      "displayPosition": [
+        32.0,
+        420.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_RES_ShopHouse_01",
+      "category": "Residential",
+      "fbx": "Models/Residential/BLD_RES_ShopHouse_01.fbx",
+      "triangles": 1018,
+      "vertices": 511,
+      "boundsBlender": [
+        [
+          -4.070000171661377,
+          -5.165999889373779,
+          0.0
+        ],
+        [
+          4.320000648498535,
+          4.249999046325684,
+          7.549999237060547
+        ]
+      ],
+      "dimensionsBlender": [
+        8.390000820159912,
+        9.415998935699463,
+        7.549999237060547
+      ],
+      "dimensionsUnity": [
+        8.390000820159912,
+        7.549999237060547,
+        9.415998935699463
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        8,
+        8
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_White",
+        "MAT_Awning_Green",
+        "MAT_Wall_Green",
+        "MAT_Awning_White",
+        "MAT_V44_Ceramic_Plinth",
+        "MAT_Roof_Brown",
+        "MAT_Glass_Blue",
+        "MAT_Concrete_LightGray",
+        "MAT_Metal_Silver",
+        "MAT_Metal_Dark"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_White": 689,
+        "MAT_Awning_Green": 51,
+        "MAT_Wall_Green": 162,
+        "MAT_Awning_White": 12,
+        "MAT_V44_Ceramic_Plinth": 28,
+        "MAT_Roof_Brown": 10,
+        "MAT_Glass_Blue": 32,
+        "MAT_Concrete_LightGray": 24,
+        "MAT_Metal_Silver": 8,
+        "MAT_Metal_Dark": 2
+      },
+      "displayPosition": [
+        56.0,
+        446.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_RES_TownhouseRow_01",
+      "category": "Residential",
+      "fbx": "Models/Residential/BLD_RES_TownhouseRow_01.fbx",
+      "triangles": 1244,
+      "vertices": 624,
+      "boundsBlender": [
+        [
+          -6.070000171661377,
+          -5.39300012588501,
+          0.0
+        ],
+        [
+          6.069999694824219,
+          4.0,
+          7.549999237060547
+        ]
+      ],
+      "dimensionsBlender": [
+        12.139999866485596,
+        9.39300012588501,
+        7.549999237060547
+      ],
+      "dimensionsUnity": [
+        12.139999866485596,
+        7.549999237060547,
+        9.39300012588501
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        12,
+        8
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_Cream",
+        "MAT_Awning_Blue",
+        "MAT_Concrete_White",
+        "MAT_Glass_Gray",
+        "MAT_Metal_Silver",
+        "MAT_Concrete_Gray",
+        "MAT_Awning_Yellow",
+        "MAT_Awning_Green",
+        "MAT_Roof_Gray"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_Cream": 1043,
+        "MAT_Awning_Blue": 10,
+        "MAT_Concrete_White": 92,
+        "MAT_Glass_Gray": 34,
+        "MAT_Metal_Silver": 12,
+        "MAT_Concrete_Gray": 12,
+        "MAT_Awning_Yellow": 18,
+        "MAT_Awning_Green": 10,
+        "MAT_Roof_Gray": 13
+      },
+      "displayPosition": [
+        6.0,
+        420.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_RES_WoodHouse_01",
+      "category": "Residential",
+      "fbx": "Models/Residential/BLD_RES_WoodHouse_01.fbx",
+      "triangles": 760,
+      "vertices": 382,
+      "boundsBlender": [
+        [
+          -4.21999979019165,
+          -7.109999656677246,
+          0.0
+        ],
+        [
+          4.220000267028809,
+          4.319999694824219,
+          5.809999465942383
+        ]
+      ],
+      "dimensionsBlender": [
+        8.440000057220459,
+        11.429999351501465,
+        5.809999465942383
+      ],
+      "dimensionsUnity": [
+        8.440000057220459,
+        5.809999465942383,
+        11.429999351501465
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        8,
+        8
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Wood_Dark",
+        "MAT_Roof_Gray",
+        "MAT_Concrete_White",
+        "MAT_Wood_Light",
+        "MAT_Concrete_Cream",
+        "MAT_Glass_Blue"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Wood_Dark": 518,
+        "MAT_Roof_Gray": 20,
+        "MAT_Concrete_White": 92,
+        "MAT_Wood_Light": 74,
+        "MAT_Concrete_Cream": 42,
+        "MAT_Glass_Blue": 14
+      },
+      "displayPosition": [
+        30.0,
+        394.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_URB_Commercial_01",
+      "category": "Urban",
+      "fbx": "Models/Urban/BLD_URB_Commercial_01.fbx",
+      "triangles": 1994,
+      "vertices": 999,
+      "boundsBlender": [
+        [
+          -6.070000171661377,
+          -7.264999866485596,
+          0.0
+        ],
+        [
+          6.069999694824219,
+          6.0,
+          11.640746116638184
+        ]
+      ],
+      "dimensionsBlender": [
+        12.139999866485596,
+        13.264999866485596,
+        11.640746116638184
+      ],
+      "dimensionsUnity": [
+        12.139999866485596,
+        11.640746116638184,
+        13.264999866485596
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        12,
+        12
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Wall_Brown",
+        "MAT_Concrete_Cream",
+        "MAT_V44_Muted_Brick",
+        "MAT_Wood_Dark",
+        "MAT_Glass_Blue",
+        "MAT_Roof_Gray",
+        "MAT_Concrete_LightGray",
+        "MAT_Concrete_DarkGray"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Wall_Brown": 294,
+        "MAT_Concrete_Cream": 1247,
+        "MAT_V44_Muted_Brick": 110,
+        "MAT_Wood_Dark": 182,
+        "MAT_Glass_Blue": 74,
+        "MAT_Roof_Gray": 23,
+        "MAT_Concrete_LightGray": 10,
+        "MAT_Concrete_DarkGray": 54
+      },
+      "displayPosition": [
+        138.0,
+        50.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_URB_Condo_01",
+      "category": "Urban",
+      "fbx": "Models/Urban/BLD_URB_Condo_01.fbx",
+      "triangles": 4208,
+      "vertices": 2106,
+      "boundsBlender": [
+        [
+          -4.070000171661377,
+          -7.099999904632568,
+          0.0
+        ],
+        [
+          4.069999694824219,
+          6.0,
+          20.68000030517578
+        ]
+      ],
+      "dimensionsBlender": [
+        8.139999866485596,
+        13.099999904632568,
+        20.68000030517578
+      ],
+      "dimensionsUnity": [
+        8.139999866485596,
+        20.68000030517578,
+        13.099999904632568
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        8,
+        12
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_DarkGray",
+        "MAT_Concrete_White",
+        "MAT_Glass_Blue",
+        "MAT_Roof_Gray"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_DarkGray": 3063,
+        "MAT_Concrete_White": 898,
+        "MAT_Glass_Blue": 222,
+        "MAT_Roof_Gray": 25
+      },
+      "displayPosition": [
+        92.0,
+        6.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_URB_GlassTower_01",
+      "category": "Urban",
+      "fbx": "Models/Urban/BLD_URB_GlassTower_01.fbx",
+      "triangles": 7208,
+      "vertices": 3606,
+      "boundsBlender": [
+        [
+          -8.069999694824219,
+          -7.650000095367432,
+          0.0
+        ],
+        [
+          8.069999694824219,
+          6.0,
+          26.830001831054688
+        ]
+      ],
+      "dimensionsBlender": [
+        16.139999389648438,
+        13.650000095367432,
+        26.830001831054688
+      ],
+      "dimensionsUnity": [
+        16.139999389648438,
+        26.830001831054688,
+        13.650000095367432
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        16,
+        12
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_White",
+        "MAT_Roof_Gray",
+        "MAT_Concrete_LightGray",
+        "MAT_Concrete_DarkGray",
+        "MAT_Glass_Blue",
+        "MAT_Glass_Gray"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_White": 6273,
+        "MAT_Roof_Gray": 23,
+        "MAT_Concrete_LightGray": 352,
+        "MAT_Concrete_DarkGray": 278,
+        "MAT_Glass_Blue": 262,
+        "MAT_Glass_Gray": 20
+      },
+      "displayPosition": [
+        8.0,
+        94.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_URB_Government_01",
+      "category": "Urban",
+      "fbx": "Models/Urban/BLD_URB_Government_01.fbx",
+      "triangles": 3004,
+      "vertices": 1504,
+      "boundsBlender": [
+        [
+          -12.069999694824219,
+          -7.650000095367432,
+          0.0
+        ],
+        [
+          12.069999694824219,
+          6.0,
+          11.529997825622559
+        ]
+      ],
+      "dimensionsBlender": [
+        24.139999389648438,
+        13.650000095367432,
+        11.529997825622559
+      ],
+      "dimensionsUnity": [
+        24.139999389648438,
+        11.529997825622559,
+        13.650000095367432
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        24,
+        12
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_Cream",
+        "MAT_Concrete_DarkGray",
+        "MAT_Concrete_White",
+        "MAT_Roof_Gray",
+        "MAT_Sign_Brown",
+        "MAT_Glass_Blue",
+        "MAT_Text_Sign_Brown"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_Cream": 2558,
+        "MAT_Concrete_DarkGray": 118,
+        "MAT_Concrete_White": 145,
+        "MAT_Roof_Gray": 47,
+        "MAT_Sign_Brown": 24,
+        "MAT_Glass_Blue": 110,
+        "MAT_Text_Sign_Brown": 2
+      },
+      "displayPosition": [
+        56.0,
+        94.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_URB_Headquarters_01",
+      "category": "Urban",
+      "fbx": "Models/Urban/BLD_URB_Headquarters_01.fbx",
+      "triangles": 7532,
+      "vertices": 3768,
+      "boundsBlender": [
+        [
+          -12.069999694824219,
+          -9.649999618530273,
+          0.0
+        ],
+        [
+          12.069999694824219,
+          8.0,
+          20.68000030517578
+        ]
+      ],
+      "dimensionsBlender": [
+        24.139999389648438,
+        17.649999618530273,
+        20.68000030517578
+      ],
+      "dimensionsUnity": [
+        24.139999389648438,
+        20.68000030517578,
+        17.649999618530273
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        24,
+        16
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_White",
+        "MAT_Concrete_DarkGray",
+        "MAT_Roof_Gray",
+        "MAT_Glass_Blue"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_White": 6388,
+        "MAT_Concrete_DarkGray": 790,
+        "MAT_Roof_Gray": 32,
+        "MAT_Glass_Blue": 322
+      },
+      "displayPosition": [
+        144.0,
+        96.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_URB_Hospital_01",
+      "category": "Urban",
+      "fbx": "Models/Urban/BLD_URB_Hospital_01.fbx",
+      "triangles": 4690,
+      "vertices": 2347,
+      "boundsBlender": [
+        [
+          -12.069999694824219,
+          -9.649999618530273,
+          0.0
+        ],
+        [
+          12.069999694824219,
+          8.0,
+          13.809998512268066
+        ]
+      ],
+      "dimensionsBlender": [
+        24.139999389648438,
+        17.649999618530273,
+        13.809998512268066
+      ],
+      "dimensionsUnity": [
+        24.139999389648438,
+        13.809998512268066,
+        17.649999618530273
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        24,
+        16
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_White",
+        "MAT_Roof_Gray",
+        "MAT_Glass_Blue",
+        "MAT_Sign_Blue",
+        "MAT_Sign_Red",
+        "MAT_Text_Sign_Blue"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_White": 4340,
+        "MAT_Roof_Gray": 51,
+        "MAT_Glass_Blue": 158,
+        "MAT_Sign_Blue": 24,
+        "MAT_Sign_Red": 115,
+        "MAT_Text_Sign_Blue": 2
+      },
+      "displayPosition": [
+        12.0,
+        52.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_URB_Hotel_01",
+      "category": "Urban",
+      "fbx": "Models/Urban/BLD_URB_Hotel_01.fbx",
+      "triangles": 4620,
+      "vertices": 2312,
+      "boundsBlender": [
+        [
+          -8.069999694824219,
+          -7.099999904632568,
+          0.0
+        ],
+        [
+          8.069999694824219,
+          6.0,
+          17.68999671936035
+        ]
+      ],
+      "dimensionsBlender": [
+        16.139999389648438,
+        13.099999904632568,
+        17.68999671936035
+      ],
+      "dimensionsUnity": [
+        16.139999389648438,
+        17.68999671936035,
+        13.099999904632568
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        16,
+        12
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_Cream",
+        "MAT_Wall_Brown",
+        "MAT_Sign_Brown",
+        "MAT_Wall_Beige",
+        "MAT_Concrete_White",
+        "MAT_Roof_Gray",
+        "MAT_Glass_Blue",
+        "MAT_Text_Sign_Brown",
+        "MAT_Concrete_LightGray",
+        "MAT_Concrete_DarkGray"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_Cream": 2774,
+        "MAT_Wall_Brown": 492,
+        "MAT_Sign_Brown": 24,
+        "MAT_Wall_Beige": 810,
+        "MAT_Concrete_White": 84,
+        "MAT_Roof_Gray": 38,
+        "MAT_Glass_Blue": 198,
+        "MAT_Text_Sign_Brown": 2,
+        "MAT_Concrete_LightGray": 16,
+        "MAT_Concrete_DarkGray": 182
+      },
+      "displayPosition": [
+        140.0,
+        6.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_URB_Mall_01",
+      "category": "Urban",
+      "fbx": "Models/Urban/BLD_URB_Mall_01.fbx",
+      "triangles": 2626,
+      "vertices": 1315,
+      "boundsBlender": [
+        [
+          -16.0,
+          -13.5,
+          0.0
+        ],
+        [
+          16.0,
+          12.0,
+          12.730000495910645
+        ]
+      ],
+      "dimensionsBlender": [
+        32.0,
+        25.5,
+        12.730000495910645
+      ],
+      "dimensionsUnity": [
+        32.0,
+        12.730000495910645,
+        25.5
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        32,
+        24
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_LightGray",
+        "MAT_Glass_Blue",
+        "MAT_Concrete_Cream",
+        "MAT_Roof_Gray",
+        "MAT_Sign_Purple",
+        "MAT_Concrete_Cream_WallPattern",
+        "MAT_Text_Sign_Purple",
+        "MAT_Concrete_DarkGray",
+        "MAT_Wall_Yellow",
+        "MAT_Concrete_White",
+        "MAT_Metal_Dark"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_LightGray": 1816,
+        "MAT_Glass_Blue": 240,
+        "MAT_Concrete_Cream": 316,
+        "MAT_Roof_Gray": 76,
+        "MAT_Sign_Purple": 26,
+        "MAT_Concrete_Cream_WallPattern": 8,
+        "MAT_Text_Sign_Purple": 2,
+        "MAT_Concrete_DarkGray": 2,
+        "MAT_Wall_Yellow": 4,
+        "MAT_Concrete_White": 24,
+        "MAT_Metal_Dark": 112
+      },
+      "displayPosition": [
+        60.0,
+        12.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_URB_MixedOffice_01",
+      "category": "Urban",
+      "fbx": "Models/Urban/BLD_URB_MixedOffice_01.fbx",
+      "triangles": 2600,
+      "vertices": 1302,
+      "boundsBlender": [
+        [
+          -6.070000171661377,
+          -7.440999984741211,
+          0.0
+        ],
+        [
+          6.069999694824219,
+          6.0,
+          13.549999237060547
+        ]
+      ],
+      "dimensionsBlender": [
+        12.139999866485596,
+        13.440999984741211,
+        13.549999237060547
+      ],
+      "dimensionsUnity": [
+        12.139999866485596,
+        13.549999237060547,
+        13.440999984741211
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        12,
+        12
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_DarkGray",
+        "MAT_Awning_Orange",
+        "MAT_Concrete_White",
+        "MAT_Roof_Gray",
+        "MAT_Glass_Blue"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_DarkGray": 578,
+        "MAT_Awning_Orange": 376,
+        "MAT_Concrete_White": 1535,
+        "MAT_Roof_Gray": 13,
+        "MAT_Glass_Blue": 98
+      },
+      "displayPosition": [
+        94.0,
+        50.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_URB_MixedResidential_01",
+      "category": "Urban",
+      "fbx": "Models/Urban/BLD_URB_MixedResidential_01.fbx",
+      "triangles": 2850,
+      "vertices": 1427,
+      "boundsBlender": [
+        [
+          -6.070000171661377,
+          -7.099999904632568,
+          0.0
+        ],
+        [
+          6.069999694824219,
+          6.0,
+          13.869998931884766
+        ]
+      ],
+      "dimensionsBlender": [
+        12.139999866485596,
+        13.099999904632568,
+        13.869998931884766
+      ],
+      "dimensionsUnity": [
+        12.139999866485596,
+        13.869998931884766,
+        13.099999904632568
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        12,
+        12
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_Gray",
+        "MAT_Concrete_White",
+        "MAT_Roof_Gray",
+        "MAT_Awning_Green",
+        "MAT_Awning_Red",
+        "MAT_Glass_Blue",
+        "MAT_Awning_Yellow"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_Gray": 1983,
+        "MAT_Concrete_White": 724,
+        "MAT_Roof_Gray": 15,
+        "MAT_Awning_Green": 10,
+        "MAT_Awning_Red": 10,
+        "MAT_Glass_Blue": 98,
+        "MAT_Awning_Yellow": 10
+      },
+      "displayPosition": [
+        94.0,
+        94.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_URB_Office_01",
+      "category": "Urban",
+      "fbx": "Models/Urban/BLD_URB_Office_01.fbx",
+      "triangles": 6348,
+      "vertices": 3176,
+      "boundsBlender": [
+        [
+          -6.0,
+          -7.5,
+          0.0
+        ],
+        [
+          6.0,
+          6.0,
+          16.90999984741211
+        ]
+      ],
+      "dimensionsBlender": [
+        12.0,
+        13.5,
+        16.90999984741211
+      ],
+      "dimensionsUnity": [
+        12.0,
+        16.90999984741211,
+        13.5
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        12,
+        12
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_White",
+        "MAT_Glass_Blue",
+        "MAT_Roof_Gray",
+        "MAT_Metal_Dark",
+        "MAT_Concrete_DarkGray"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_White": 5696,
+        "MAT_Glass_Blue": 332,
+        "MAT_Roof_Gray": 126,
+        "MAT_Metal_Dark": 192,
+        "MAT_Concrete_DarkGray": 2
+      },
+      "displayPosition": [
+        6.0,
+        6.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "BLD_URB_Parking_01",
+      "category": "Urban",
+      "fbx": "Models/Urban/BLD_URB_Parking_01.fbx",
+      "triangles": 3826,
+      "vertices": 1915,
+      "boundsBlender": [
+        [
+          -10.069999694824219,
+          -9.440999984741211,
+          0.0
+        ],
+        [
+          10.069999694824219,
+          8.0,
+          13.539998054504395
+        ]
+      ],
+      "dimensionsBlender": [
+        20.139999389648438,
+        17.44099998474121,
+        13.539998054504395
+      ],
+      "dimensionsUnity": [
+        20.139999389648438,
+        13.539998054504395,
+        17.44099998474121
+      ],
+      "pivot": "bottom center of nominal footprint",
+      "nominalFootprint": [
+        20,
+        16
+      ],
+      "moduleHeight": 0.0,
+      "snapGrid": 0.0,
+      "materials": [
+        "MAT_Concrete_Gray",
+        "MAT_Concrete_LightGray",
+        "MAT_Concrete_White",
+        "MAT_Metal_Dark",
+        "MAT_Awning_Yellow",
+        "MAT_Concrete_DarkGray",
+        "MAT_Roof_Gray",
+        "MAT_Sign_Blue",
+        "MAT_Text_Sign_Blue"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_Gray": 2761,
+        "MAT_Concrete_LightGray": 648,
+        "MAT_Concrete_White": 30,
+        "MAT_Metal_Dark": 234,
+        "MAT_Awning_Yellow": 81,
+        "MAT_Concrete_DarkGray": 8,
+        "MAT_Roof_Gray": 38,
+        "MAT_Sign_Blue": 24,
+        "MAT_Text_Sign_Blue": 2
+      },
+      "displayPosition": [
+        54.0,
+        52.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "MOD_ApartmentMiddleFloor",
+      "category": "Modular",
+      "fbx": "Models/Modular/MOD_ApartmentMiddleFloor.fbx",
+      "triangles": 410,
+      "vertices": 207,
+      "boundsBlender": [
+        [
+          0.0,
+          -0.800000011920929,
+          0.0
+        ],
+        [
+          8.0,
+          8.0,
+          3.0
+        ]
+      ],
+      "dimensionsBlender": [
+        8.0,
+        8.800000011920929,
+        3.0
+      ],
+      "dimensionsUnity": [
+        8.0,
+        3.0,
+        8.800000011920929
+      ],
+      "pivot": "original modular snap origin",
+      "nominalFootprint": [
+        8,
+        8
+      ],
+      "moduleHeight": 3.0,
+      "snapGrid": 4.0,
+      "materials": [
+        "MAT_Concrete_White",
+        "MAT_Concrete_Cream",
+        "MAT_Glass_Blue"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_White": 321,
+        "MAT_Concrete_Cream": 73,
+        "MAT_Glass_Blue": 16
+      },
+      "displayPosition": [
+        32.0,
+        690.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "MOD_BalconyFloor",
+      "category": "Modular",
+      "fbx": "Models/Modular/MOD_BalconyFloor.fbx",
+      "triangles": 288,
+      "vertices": 146,
+      "boundsBlender": [
+        [
+          0.0,
+          -0.800000011920929,
+          0.0
+        ],
+        [
+          4.0,
+          8.0,
+          3.0
+        ]
+      ],
+      "dimensionsBlender": [
+        4.0,
+        8.800000011920929,
+        3.0
+      ],
+      "dimensionsUnity": [
+        4.0,
+        3.0,
+        8.800000011920929
+      ],
+      "pivot": "original modular snap origin",
+      "nominalFootprint": [
+        4,
+        8
+      ],
+      "moduleHeight": 3.0,
+      "snapGrid": 4.0,
+      "materials": [
+        "MAT_Concrete_White",
+        "MAT_Concrete_Cream",
+        "MAT_Glass_Blue"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_White": 214,
+        "MAT_Concrete_Cream": 56,
+        "MAT_Glass_Blue": 18
+      },
+      "displayPosition": [
+        64.0,
+        650.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "MOD_CondoMiddleFloor",
+      "category": "Modular",
+      "fbx": "Models/Modular/MOD_CondoMiddleFloor.fbx",
+      "triangles": 396,
+      "vertices": 200,
+      "boundsBlender": [
+        [
+          0.0,
+          -0.800000011920929,
+          0.0
+        ],
+        [
+          8.0,
+          8.0,
+          3.0
+        ]
+      ],
+      "dimensionsBlender": [
+        8.0,
+        8.800000011920929,
+        3.0
+      ],
+      "dimensionsUnity": [
+        8.0,
+        3.0,
+        8.800000011920929
+      ],
+      "pivot": "original modular snap origin",
+      "nominalFootprint": [
+        8,
+        8
+      ],
+      "moduleHeight": 3.0,
+      "snapGrid": 4.0,
+      "materials": [
+        "MAT_Concrete_White",
+        "MAT_Glass_Blue"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_White": 368,
+        "MAT_Glass_Blue": 28
+      },
+      "displayPosition": [
+        16.0,
+        690.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "MOD_CornerBay",
+      "category": "Modular",
+      "fbx": "Models/Modular/MOD_CornerBay.fbx",
+      "triangles": 266,
+      "vertices": 135,
+      "boundsBlender": [
+        [
+          0.0,
+          -1.100000023841858,
+          0.0
+        ],
+        [
+          4.0,
+          8.0,
+          4.0
+        ]
+      ],
+      "dimensionsBlender": [
+        4.0,
+        9.100000023841858,
+        4.0
+      ],
+      "dimensionsUnity": [
+        4.0,
+        4.0,
+        9.100000023841858
+      ],
+      "pivot": "original modular snap origin",
+      "nominalFootprint": [
+        4,
+        8
+      ],
+      "moduleHeight": 4.0,
+      "snapGrid": 4.0,
+      "materials": [
+        "MAT_Concrete_White",
+        "MAT_Concrete_Cream",
+        "MAT_Glass_Blue",
+        "MAT_Awning_Yellow"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_White": 181,
+        "MAT_Concrete_Cream": 63,
+        "MAT_Glass_Blue": 12,
+        "MAT_Awning_Yellow": 10
+      },
+      "displayPosition": [
+        32.0,
+        670.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "MOD_DormitoryMiddleFloor",
+      "category": "Modular",
+      "fbx": "Models/Modular/MOD_DormitoryMiddleFloor.fbx",
+      "triangles": 494,
+      "vertices": 249,
+      "boundsBlender": [
+        [
+          0.0,
+          -0.800000011920929,
+          0.0
+        ],
+        [
+          8.0,
+          8.0,
+          3.0
+        ]
+      ],
+      "dimensionsBlender": [
+        8.0,
+        8.800000011920929,
+        3.0
+      ],
+      "dimensionsUnity": [
+        8.0,
+        3.0,
+        8.800000011920929
+      ],
+      "pivot": "original modular snap origin",
+      "nominalFootprint": [
+        8,
+        8
+      ],
+      "moduleHeight": 3.0,
+      "snapGrid": 4.0,
+      "materials": [
+        "MAT_Concrete_Gray",
+        "MAT_Concrete_White",
+        "MAT_Concrete_Cream",
+        "MAT_Glass_Blue",
+        "MAT_Wood_Dark"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_Gray": 12,
+        "MAT_Concrete_White": 370,
+        "MAT_Concrete_Cream": 92,
+        "MAT_Glass_Blue": 16,
+        "MAT_Wood_Dark": 4
+      },
+      "displayPosition": [
+        48.0,
+        690.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "MOD_GlassFloor",
+      "category": "Modular",
+      "fbx": "Models/Modular/MOD_GlassFloor.fbx",
+      "triangles": 238,
+      "vertices": 121,
+      "boundsBlender": [
+        [
+          0.0,
+          -0.07000000029802322,
+          0.0
+        ],
+        [
+          4.0,
+          8.0,
+          3.0
+        ]
+      ],
+      "dimensionsBlender": [
+        4.0,
+        8.070000000298023,
+        3.0
+      ],
+      "dimensionsUnity": [
+        4.0,
+        3.0,
+        8.070000000298023
+      ],
+      "pivot": "original modular snap origin",
+      "nominalFootprint": [
+        4,
+        8
+      ],
+      "moduleHeight": 3.0,
+      "snapGrid": 4.0,
+      "materials": [
+        "MAT_Concrete_White",
+        "MAT_Glass_Teal"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_White": 226,
+        "MAT_Glass_Teal": 12
+      },
+      "displayPosition": [
+        48.0,
+        650.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "MOD_GlassTowerMiddleFloor",
+      "category": "Modular",
+      "fbx": "Models/Modular/MOD_GlassTowerMiddleFloor.fbx",
+      "triangles": 344,
+      "vertices": 174,
+      "boundsBlender": [
+        [
+          0.0,
+          -0.07000000029802322,
+          0.0
+        ],
+        [
+          8.0,
+          8.0,
+          3.0
+        ]
+      ],
+      "dimensionsBlender": [
+        8.0,
+        8.070000000298023,
+        3.0
+      ],
+      "dimensionsUnity": [
+        8.0,
+        3.0,
+        8.070000000298023
+      ],
+      "pivot": "original modular snap origin",
+      "nominalFootprint": [
+        8,
+        8
+      ],
+      "moduleHeight": 3.0,
+      "snapGrid": 4.0,
+      "materials": [
+        "MAT_Concrete_White",
+        "MAT_Concrete_LightGray",
+        "MAT_Glass_Blue",
+        "MAT_Glass_Gray"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_White": 297,
+        "MAT_Concrete_LightGray": 31,
+        "MAT_Glass_Blue": 14,
+        "MAT_Glass_Gray": 2
+      },
+      "displayPosition": [
+        0.0,
+        690.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "MOD_GroundFloor",
+      "category": "Modular",
+      "fbx": "Models/Modular/MOD_GroundFloor.fbx",
+      "triangles": 262,
+      "vertices": 133,
+      "boundsBlender": [
+        [
+          0.0,
+          -1.0999999046325684,
+          0.0
+        ],
+        [
+          4.0,
+          8.0,
+          4.0
+        ]
+      ],
+      "dimensionsBlender": [
+        4.0,
+        9.099999904632568,
+        4.0
+      ],
+      "dimensionsUnity": [
+        4.0,
+        4.0,
+        9.099999904632568
+      ],
+      "pivot": "original modular snap origin",
+      "nominalFootprint": [
+        4,
+        8
+      ],
+      "moduleHeight": 4.0,
+      "snapGrid": 4.0,
+      "materials": [
+        "MAT_Concrete_White",
+        "MAT_Concrete_Cream",
+        "MAT_Glass_Blue"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_White": 188,
+        "MAT_Concrete_Cream": 62,
+        "MAT_Glass_Blue": 12
+      },
+      "displayPosition": [
+        0.0,
+        650.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "MOD_MiddleFloor",
+      "category": "Modular",
+      "fbx": "Models/Modular/MOD_MiddleFloor.fbx",
+      "triangles": 248,
+      "vertices": 126,
+      "boundsBlender": [
+        [
+          0.0,
+          -0.07000000029802322,
+          0.0
+        ],
+        [
+          4.0,
+          8.0,
+          3.0
+        ]
+      ],
+      "dimensionsBlender": [
+        4.0,
+        8.070000000298023,
+        3.0
+      ],
+      "dimensionsUnity": [
+        4.0,
+        3.0,
+        8.070000000298023
+      ],
+      "pivot": "original modular snap origin",
+      "nominalFootprint": [
+        4,
+        8
+      ],
+      "moduleHeight": 3.0,
+      "snapGrid": 4.0,
+      "materials": [
+        "MAT_Concrete_White",
+        "MAT_Concrete_Cream",
+        "MAT_Glass_Blue"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_White": 180,
+        "MAT_Concrete_Cream": 56,
+        "MAT_Glass_Blue": 12
+      },
+      "displayPosition": [
+        32.0,
+        650.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "MOD_OfficeMiddleFloor",
+      "category": "Modular",
+      "fbx": "Models/Modular/MOD_OfficeMiddleFloor.fbx",
+      "triangles": 388,
+      "vertices": 196,
+      "boundsBlender": [
+        [
+          0.0,
+          -0.12999999523162842,
+          0.0
+        ],
+        [
+          4.0,
+          8.0,
+          3.0
+        ]
+      ],
+      "dimensionsBlender": [
+        4.0,
+        8.129999995231628,
+        3.0
+      ],
+      "dimensionsUnity": [
+        4.0,
+        3.0,
+        8.129999995231628
+      ],
+      "pivot": "original modular snap origin",
+      "nominalFootprint": [
+        4,
+        8
+      ],
+      "moduleHeight": 3.0,
+      "snapGrid": 4.0,
+      "materials": [
+        "MAT_Concrete_White",
+        "MAT_Glass_Blue"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_White": 376,
+        "MAT_Glass_Blue": 12
+      },
+      "displayPosition": [
+        80.0,
+        670.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "MOD_ParkingFloor",
+      "category": "Modular",
+      "fbx": "Models/Modular/MOD_ParkingFloor.fbx",
+      "triangles": 248,
+      "vertices": 126,
+      "boundsBlender": [
+        [
+          0.0,
+          -0.07000000029802322,
+          0.0
+        ],
+        [
+          4.0,
+          8.0,
+          3.0
+        ]
+      ],
+      "dimensionsBlender": [
+        4.0,
+        8.070000000298023,
+        3.0
+      ],
+      "dimensionsUnity": [
+        4.0,
+        3.0,
+        8.070000000298023
+      ],
+      "pivot": "original modular snap origin",
+      "nominalFootprint": [
+        4,
+        8
+      ],
+      "moduleHeight": 3.0,
+      "snapGrid": 4.0,
+      "materials": [
+        "MAT_Concrete_White",
+        "MAT_Concrete_LightGray",
+        "MAT_Metal_Dark"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_White": 180,
+        "MAT_Concrete_LightGray": 56,
+        "MAT_Metal_Dark": 12
+      },
+      "displayPosition": [
+        80.0,
+        650.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "MOD_PlainWall",
+      "category": "Modular",
+      "fbx": "Models/Modular/MOD_PlainWall.fbx",
+      "triangles": 36,
+      "vertices": 20,
+      "boundsBlender": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          4.0,
+          0.20000000298023224,
+          3.0
+        ]
+      ],
+      "dimensionsBlender": [
+        4.0,
+        0.20000000298023224,
+        3.0
+      ],
+      "dimensionsUnity": [
+        4.0,
+        3.0,
+        0.20000000298023224
+      ],
+      "pivot": "original modular snap origin",
+      "nominalFootprint": [
+        4.0,
+        0.2
+      ],
+      "moduleHeight": 3.0,
+      "snapGrid": 4.0,
+      "materials": [
+        "MAT_Roof_Gray",
+        "MAT_Concrete_White",
+        "MAT_Concrete_Cream"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Roof_Gray": 12,
+        "MAT_Concrete_White": 12,
+        "MAT_Concrete_Cream": 12
+      },
+      "displayPosition": [
+        64.0,
+        670.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "MOD_RoofCap",
+      "category": "Modular",
+      "fbx": "Models/Modular/MOD_RoofCap.fbx",
+      "triangles": 28,
+      "vertices": 16,
+      "boundsBlender": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          4.0,
+          8.0,
+          0.30000001192092896
+        ]
+      ],
+      "dimensionsBlender": [
+        4.0,
+        8.0,
+        0.30000001192092896
+      ],
+      "dimensionsUnity": [
+        4.0,
+        0.30000001192092896,
+        8.0
+      ],
+      "pivot": "original modular snap origin",
+      "nominalFootprint": [
+        4,
+        8
+      ],
+      "moduleHeight": 0.3,
+      "snapGrid": 4.0,
+      "materials": [
+        "MAT_Concrete_White",
+        "MAT_Roof_Gray"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_White": 26,
+        "MAT_Roof_Gray": 2
+      },
+      "displayPosition": [
+        0.0,
+        670.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "MOD_RowHouseBay",
+      "category": "Modular",
+      "fbx": "Models/Modular/MOD_RowHouseBay.fbx",
+      "triangles": 526,
+      "vertices": 265,
+      "boundsBlender": [
+        [
+          0.0,
+          -0.800000011920929,
+          0.0
+        ],
+        [
+          4.0,
+          8.0,
+          6.0
+        ]
+      ],
+      "dimensionsBlender": [
+        4.0,
+        8.800000011920929,
+        6.0
+      ],
+      "dimensionsUnity": [
+        4.0,
+        6.0,
+        8.800000011920929
+      ],
+      "pivot": "original modular snap origin",
+      "nominalFootprint": [
+        4,
+        8
+      ],
+      "moduleHeight": 6.0,
+      "snapGrid": 4.0,
+      "materials": [
+        "MAT_Awning_Orange",
+        "MAT_Concrete_White",
+        "MAT_Glass_Blue",
+        "MAT_Wood_Dark"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Awning_Orange": 366,
+        "MAT_Concrete_White": 136,
+        "MAT_Glass_Blue": 22,
+        "MAT_Wood_Dark": 2
+      },
+      "displayPosition": [
+        64.0,
+        690.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "MOD_ShopfrontFloor",
+      "category": "Modular",
+      "fbx": "Models/Modular/MOD_ShopfrontFloor.fbx",
+      "triangles": 266,
+      "vertices": 135,
+      "boundsBlender": [
+        [
+          0.0,
+          -1.100000023841858,
+          0.0
+        ],
+        [
+          4.0,
+          8.0,
+          4.0
+        ]
+      ],
+      "dimensionsBlender": [
+        4.0,
+        9.100000023841858,
+        4.0
+      ],
+      "dimensionsUnity": [
+        4.0,
+        4.0,
+        9.100000023841858
+      ],
+      "pivot": "original modular snap origin",
+      "nominalFootprint": [
+        4,
+        8
+      ],
+      "moduleHeight": 4.0,
+      "snapGrid": 4.0,
+      "materials": [
+        "MAT_Concrete_White",
+        "MAT_Concrete_Cream",
+        "MAT_Glass_Blue"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_White": 181,
+        "MAT_Concrete_Cream": 73,
+        "MAT_Glass_Blue": 12
+      },
+      "displayPosition": [
+        16.0,
+        650.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "MOD_SingleBay",
+      "category": "Modular",
+      "fbx": "Models/Modular/MOD_SingleBay.fbx",
+      "triangles": 542,
+      "vertices": 273,
+      "boundsBlender": [
+        [
+          0.0,
+          -1.100000023841858,
+          0.0
+        ],
+        [
+          4.0,
+          8.0,
+          6.999999523162842
+        ]
+      ],
+      "dimensionsBlender": [
+        4.0,
+        9.100000023841858,
+        6.999999523162842
+      ],
+      "dimensionsUnity": [
+        4.0,
+        6.999999523162842,
+        9.100000023841858
+      ],
+      "pivot": "original modular snap origin",
+      "nominalFootprint": [
+        4,
+        8
+      ],
+      "moduleHeight": 7.0,
+      "snapGrid": 4.0,
+      "materials": [
+        "MAT_Concrete_White",
+        "MAT_Concrete_Cream",
+        "MAT_Glass_Blue",
+        "MAT_Awning_Green"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Concrete_White": 386,
+        "MAT_Concrete_Cream": 122,
+        "MAT_Glass_Blue": 24,
+        "MAT_Awning_Green": 10
+      },
+      "displayPosition": [
+        16.0,
+        670.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    },
+    {
+      "name": "MOD_WindowWall",
+      "category": "Modular",
+      "fbx": "Models/Modular/MOD_WindowWall.fbx",
+      "triangles": 230,
+      "vertices": 117,
+      "boundsBlender": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          4.0,
+          0.20000000298023224,
+          3.0
+        ]
+      ],
+      "dimensionsBlender": [
+        4.0,
+        0.20000000298023224,
+        3.0
+      ],
+      "dimensionsUnity": [
+        4.0,
+        3.0,
+        0.20000000298023224
+      ],
+      "pivot": "original modular snap origin",
+      "nominalFootprint": [
+        4.0,
+        0.2
+      ],
+      "moduleHeight": 3.0,
+      "snapGrid": 4.0,
+      "materials": [
+        "MAT_Roof_Gray",
+        "MAT_Concrete_Cream",
+        "MAT_Concrete_White",
+        "MAT_Glass_Blue",
+        "MAT_Metal_Dark"
+      ],
+      "materialTriangleCounts": {
+        "MAT_Roof_Gray": 12,
+        "MAT_Concrete_Cream": 162,
+        "MAT_Concrete_White": 20,
+        "MAT_Glass_Blue": 20,
+        "MAT_Metal_Dark": 16
+      },
+      "displayPosition": [
+        48.0,
+        670.0,
+        0.0
+      ],
+      "collider": "none: select passage-safe boxes manually; optional static mesh collider available"
+    }
+  ]
+}

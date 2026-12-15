@@ -1,0 +1,1116 @@
+{
+  "source": "© OpenStreetMap contributors",
+  "sourceUrl": "https://www.openstreetmap.org/copyright",
+  "license": "ODbL 1.0",
+  "snapshot": "2026-11-16",
+  "bbox": [
+    100.5262,
+    13.7432,
+    100.5321,
+    13.7487
+  ],
+  "crs": "EPSG:32647",
+  "originNode": "2050552551",
+  "latitude": 13.7462824,
+  "longitude": 100.5308259,
+  "easting": 665512.4237941804,
+  "northing": 1520192.184922856,
+  "notes": "Geometry clipped to local preview. Widths are provisional. Only the validated westbound straight route is connected for GPS; AI runs west of the intersection. Visual branches convey road geometry only.",
+  "routeWays": [
+    "33058658",
+    "1025100202",
+    "1168486128",
+    "1168486126",
+    "464032552",
+    "1168486132",
+    "389866317",
+    "1151342333",
+    "156976854",
+    "677212477"
+  ],
+  "roads": [
+    {
+      "osmWay": "33058658",
+      "version": 38,
+      "name": "Rama I Road",
+      "oneway": "yes",
+      "lanes": 3,
+      "widthMeters": 9.149999999999999,
+      "widthProvisional": true,
+      "points": [
+        [
+          214.046,
+          -44.353
+        ],
+        [
+          208.782,
+          -44.862
+        ],
+        [
+          189.184,
+          -46.248
+        ],
+        [
+          175.001,
+          -43.783
+        ],
+        [
+          147.75,
+          -39.044
+        ],
+        [
+          121.235,
+          -34.433
+        ],
+        [
+          95.067,
+          -29.875
+        ],
+        [
+          59.506,
+          -24.371
+        ],
+        [
+          57.666,
+          -24.072
+        ]
+      ]
+    },
+    {
+      "osmWay": "33069215",
+      "version": 30,
+      "name": "Phaya Thai Road",
+      "oneway": "yes",
+      "lanes": 3,
+      "widthMeters": 9.149999999999999,
+      "widthProvisional": true,
+      "points": [
+        [
+          11.452,
+          126.072
+        ],
+        [
+          13.725,
+          98.65
+        ]
+      ]
+    },
+    {
+      "osmWay": "33069264",
+      "version": 25,
+      "name": "Phaya Thai Road",
+      "oneway": "no",
+      "lanes": 7,
+      "widthMeters": 21.349999999999998,
+      "widthProvisional": true,
+      "points": [
+        [
+          11.452,
+          126.072
+        ],
+        [
+          13.554,
+          140.899
+        ]
+      ]
+    },
+    {
+      "osmWay": "156976849",
+      "version": 43,
+      "name": "Rama I Road",
+      "oneway": "yes",
+      "lanes": 2,
+      "widthMeters": 6.1,
+      "widthProvisional": true,
+      "points": [
+        [
+          -270,
+          45.858
+        ],
+        [
+          -224.832,
+          38.312
+        ]
+      ]
+    },
+    {
+      "osmWay": "156976850",
+      "version": 17,
+      "name": "Phaya Thai Road",
+      "oneway": "unspecified",
+      "lanes": null,
+      "widthMeters": 6.1,
+      "widthProvisional": true,
+      "points": [
+        [
+          -16.087,
+          -12.703
+        ],
+        [
+          -14.037,
+          -0.089
+        ]
+      ]
+    },
+    {
+      "osmWay": "156976853",
+      "version": 27,
+      "name": "Phaya Thai Road",
+      "oneway": "unspecified",
+      "lanes": 4,
+      "widthMeters": 12.2,
+      "widthProvisional": true,
+      "points": [
+        [
+          -13.664,
+          2.535
+        ],
+        [
+          -11.802,
+          20.879
+        ]
+      ]
+    },
+    {
+      "osmWay": "156976854",
+      "version": 22,
+      "name": "Rama I Road",
+      "oneway": "yes",
+      "lanes": 3,
+      "widthMeters": 9.149999999999999,
+      "widthProvisional": true,
+      "points": [
+        [
+          -109.354,
+          4.406
+        ],
+        [
+          -245.13,
+          27.895
+        ],
+        [
+          -270,
+          32.109
+        ]
+      ]
+    },
+    {
+      "osmWay": "194547822",
+      "version": 16,
+      "name": "Rama I Road",
+      "oneway": "no",
+      "lanes": 3,
+      "widthMeters": 9.149999999999999,
+      "widthProvisional": true,
+      "points": [
+        [
+          18.359,
+          -2.716
+        ],
+        [
+          55.911,
+          -8.396
+        ]
+      ]
+    },
+    {
+      "osmWay": "194553554",
+      "version": 12,
+      "name": "Phaya Thai Road",
+      "oneway": "yes",
+      "lanes": 3,
+      "widthMeters": 9.149999999999999,
+      "widthProvisional": true,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -2.695,
+          -14.93
+        ]
+      ]
+    },
+    {
+      "osmWay": "194553555",
+      "version": 15,
+      "name": "Rama I Road",
+      "oneway": "no",
+      "lanes": 2,
+      "widthMeters": 6.1,
+      "widthProvisional": true,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -10.655,
+          2.112
+        ]
+      ]
+    },
+    {
+      "osmWay": "300803471",
+      "version": 12,
+      "name": "Phaya Thai Road",
+      "oneway": "yes",
+      "lanes": 4,
+      "widthMeters": 12.2,
+      "widthProvisional": true,
+      "points": [
+        [
+          -21.257,
+          -44.974
+        ],
+        [
+          -18.471,
+          -27.366
+        ]
+      ]
+    },
+    {
+      "osmWay": "300803473",
+      "version": 11,
+      "name": "Phaya Thai Road",
+      "oneway": "yes",
+      "lanes": 4,
+      "widthMeters": 12.2,
+      "widthProvisional": true,
+      "points": [
+        [
+          -10.554,
+          -73.405
+        ],
+        [
+          -11.06,
+          -77.192
+        ],
+        [
+          -13.259,
+          -93.712
+        ],
+        [
+          -22.892,
+          -155.451
+        ],
+        [
+          -33.131,
+          -229.065
+        ],
+        [
+          -34.714,
+          -240
+        ]
+      ]
+    },
+    {
+      "osmWay": "300835621",
+      "version": 14,
+      "name": "Phaya Thai Road",
+      "oneway": "yes",
+      "lanes": 3,
+      "widthMeters": 9.149999999999999,
+      "widthProvisional": true,
+      "points": [
+        [
+          6.387,
+          51.85
+        ],
+        [
+          2.283,
+          18.568
+        ]
+      ]
+    },
+    {
+      "osmWay": "300835623",
+      "version": 12,
+      "name": "Rama I Road",
+      "oneway": "no",
+      "lanes": 3,
+      "widthMeters": 9.149999999999999,
+      "widthProvisional": true,
+      "points": [
+        [
+          55.911,
+          -8.396
+        ],
+        [
+          61.878,
+          -9.619
+        ],
+        [
+          71.892,
+          -11.315
+        ]
+      ]
+    },
+    {
+      "osmWay": "380617696",
+      "version": 9,
+      "name": "Phaya Thai Road",
+      "oneway": "yes",
+      "lanes": 4,
+      "widthMeters": 12.2,
+      "widthProvisional": true,
+      "points": [
+        [
+          -24.417,
+          -70.23
+        ],
+        [
+          -21.257,
+          -44.974
+        ]
+      ]
+    },
+    {
+      "osmWay": "389866317",
+      "version": 15,
+      "name": "Rama I Road",
+      "oneway": "yes",
+      "lanes": 3,
+      "widthMeters": 9.149999999999999,
+      "widthProvisional": true,
+      "points": [
+        [
+          -33.196,
+          -9.349
+        ],
+        [
+          -74.211,
+          -1.677
+        ]
+      ]
+    },
+    {
+      "osmWay": "464032551",
+      "version": 10,
+      "name": "Phaya Thai Road",
+      "oneway": "yes",
+      "lanes": 3,
+      "widthMeters": 9.149999999999999,
+      "widthProvisional": true,
+      "points": [
+        [
+          -4.964,
+          -30.655
+        ],
+        [
+          -7.075,
+          -45.614
+        ]
+      ]
+    },
+    {
+      "osmWay": "464032552",
+      "version": 10,
+      "name": "Rama I Road",
+      "oneway": "yes",
+      "lanes": 3,
+      "widthMeters": 9.149999999999999,
+      "widthProvisional": true,
+      "points": [
+        [
+          -2.695,
+          -14.93
+        ],
+        [
+          -16.087,
+          -12.703
+        ]
+      ]
+    },
+    {
+      "osmWay": "464032554",
+      "version": 18,
+      "name": "Rama I Road",
+      "oneway": "yes",
+      "lanes": 2,
+      "widthMeters": 6.1,
+      "widthProvisional": true,
+      "points": [
+        [
+          -41.26,
+          7.073
+        ],
+        [
+          -25.433,
+          4.585
+        ]
+      ]
+    },
+    {
+      "osmWay": "464032556",
+      "version": 13,
+      "name": "Phaya Thai Road",
+      "oneway": "unspecified",
+      "lanes": 4,
+      "widthMeters": 12.2,
+      "widthProvisional": true,
+      "points": [
+        [
+          -11.242,
+          26.436
+        ],
+        [
+          -6.429,
+          60.409
+        ],
+        [
+          -4.746,
+          71.25
+        ],
+        [
+          0.772,
+          96.41
+        ],
+        [
+          11.452,
+          126.072
+        ]
+      ]
+    },
+    {
+      "osmWay": "608866490",
+      "version": 13,
+      "name": "Rama I Road",
+      "oneway": "yes",
+      "lanes": 2,
+      "widthMeters": 6.1,
+      "widthProvisional": true,
+      "points": [
+        [
+          -147.195,
+          25.009
+        ],
+        [
+          -113.797,
+          19.49
+        ]
+      ]
+    },
+    {
+      "osmWay": "751762804",
+      "version": 14,
+      "name": "Rama I Road",
+      "oneway": "yes",
+      "lanes": 2,
+      "widthMeters": 6.1,
+      "widthProvisional": true,
+      "points": [
+        [
+          -104.389,
+          17.912
+        ],
+        [
+          -72.765,
+          12.438
+        ],
+        [
+          -41.26,
+          7.073
+        ]
+      ]
+    },
+    {
+      "osmWay": "751762805",
+      "version": 11,
+      "name": "Rama I Road",
+      "oneway": "yes",
+      "lanes": 2,
+      "widthMeters": 6.1,
+      "widthProvisional": true,
+      "points": [
+        [
+          -113.797,
+          19.49
+        ],
+        [
+          -104.389,
+          17.912
+        ]
+      ]
+    },
+    {
+      "osmWay": "783233267",
+      "version": 9,
+      "name": "Rama I Road",
+      "oneway": "no",
+      "lanes": 3,
+      "widthMeters": 9.149999999999999,
+      "widthProvisional": true,
+      "points": [
+        [
+          71.892,
+          -11.315
+        ],
+        [
+          120.72,
+          -19.767
+        ],
+        [
+          191.278,
+          -31.974
+        ],
+        [
+          214.046,
+          -44.353
+        ]
+      ]
+    },
+    {
+      "osmWay": "941201110",
+      "version": 13,
+      "name": "Phaya Thai Road",
+      "oneway": "no",
+      "lanes": 8,
+      "widthMeters": 22,
+      "widthProvisional": true,
+      "points": [
+        [
+          13.554,
+          140.899
+        ],
+        [
+          16.596,
+          160.711
+        ],
+        [
+          20.12,
+          184.884
+        ],
+        [
+          21.044,
+          190.908
+        ],
+        [
+          28.262,
+          237.884
+        ],
+        [
+          28.565,
+          240
+        ]
+      ]
+    },
+    {
+      "osmWay": "941201111",
+      "version": 10,
+      "name": "Phaya Thai Road",
+      "oneway": "yes",
+      "lanes": 3,
+      "widthMeters": 9.149999999999999,
+      "widthProvisional": true,
+      "points": [
+        [
+          13.725,
+          98.65
+        ],
+        [
+          7.405,
+          58.35
+        ],
+        [
+          6.387,
+          51.85
+        ]
+      ]
+    },
+    {
+      "osmWay": "1025100201",
+      "version": 9,
+      "name": "Phaya Thai Road",
+      "oneway": "yes",
+      "lanes": 4,
+      "widthMeters": 12.2,
+      "widthProvisional": true,
+      "points": [
+        [
+          -7.075,
+          -45.614
+        ],
+        [
+          -10.554,
+          -73.405
+        ]
+      ]
+    },
+    {
+      "osmWay": "1025100202",
+      "version": 14,
+      "name": "Rama I Road",
+      "oneway": "yes",
+      "lanes": 3,
+      "widthMeters": 9.149999999999999,
+      "widthProvisional": true,
+      "points": [
+        [
+          57.666,
+          -24.072
+        ],
+        [
+          16.974,
+          -18.003
+        ]
+      ]
+    },
+    {
+      "osmWay": "1151342333",
+      "version": 6,
+      "name": "Rama I Road",
+      "oneway": "yes",
+      "lanes": 3,
+      "widthMeters": 9.149999999999999,
+      "widthProvisional": true,
+      "points": [
+        [
+          -74.211,
+          -1.677
+        ],
+        [
+          -75.282,
+          -1.496
+        ],
+        [
+          -84.745,
+          0.148
+        ],
+        [
+          -109.354,
+          4.406
+        ]
+      ]
+    },
+    {
+      "osmWay": "1168486112",
+      "version": 12,
+      "name": "Phaya Thai Road",
+      "oneway": "yes",
+      "lanes": 3,
+      "widthMeters": 9.149999999999999,
+      "widthProvisional": true,
+      "points": [
+        [
+          2.283,
+          18.568
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "osmWay": "1168486114",
+      "version": 11,
+      "name": "Phaya Thai Road",
+      "oneway": "unspecified",
+      "lanes": 4,
+      "widthMeters": 12.2,
+      "widthProvisional": true,
+      "points": [
+        [
+          -11.802,
+          20.879
+        ],
+        [
+          -11.242,
+          26.436
+        ]
+      ]
+    },
+    {
+      "osmWay": "1168486115",
+      "version": 12,
+      "name": "Rama I Road",
+      "oneway": "no",
+      "lanes": 2,
+      "widthMeters": 6.1,
+      "widthProvisional": true,
+      "points": [
+        [
+          -10.655,
+          2.112
+        ],
+        [
+          -13.664,
+          2.535
+        ]
+      ]
+    },
+    {
+      "osmWay": "1168486116",
+      "version": 12,
+      "name": "Rama I Road",
+      "oneway": "no",
+      "lanes": 3,
+      "widthMeters": 9.149999999999999,
+      "widthProvisional": true,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1.386,
+          -0.312
+        ]
+      ]
+    },
+    {
+      "osmWay": "1168486118",
+      "version": 8,
+      "name": "Phaya Thai Road",
+      "oneway": "unspecified",
+      "lanes": null,
+      "widthMeters": 6.1,
+      "widthProvisional": true,
+      "points": [
+        [
+          -14.037,
+          -0.089
+        ],
+        [
+          -13.664,
+          2.535
+        ]
+      ]
+    },
+    {
+      "osmWay": "1168486120",
+      "version": 8,
+      "name": "Rama I Road",
+      "oneway": "no",
+      "lanes": 3,
+      "widthMeters": 9.149999999999999,
+      "widthProvisional": true,
+      "points": [
+        [
+          1.386,
+          -0.312
+        ],
+        [
+          18.359,
+          -2.716
+        ]
+      ]
+    },
+    {
+      "osmWay": "1168486122",
+      "version": 9,
+      "name": "Phaya Thai Road",
+      "oneway": "yes",
+      "lanes": 4,
+      "widthMeters": 12.2,
+      "widthProvisional": true,
+      "points": [
+        [
+          -18.471,
+          -27.366
+        ],
+        [
+          -16.087,
+          -12.703
+        ]
+      ]
+    },
+    {
+      "osmWay": "1168486124",
+      "version": 9,
+      "name": "Phaya Thai Road",
+      "oneway": "yes",
+      "lanes": 3,
+      "widthMeters": 9.149999999999999,
+      "widthProvisional": true,
+      "points": [
+        [
+          -2.695,
+          -14.93
+        ],
+        [
+          -3.248,
+          -18.153
+        ]
+      ]
+    },
+    {
+      "osmWay": "1168486126",
+      "version": 7,
+      "name": "Rama I Road",
+      "oneway": "yes",
+      "lanes": 3,
+      "widthMeters": 9.149999999999999,
+      "widthProvisional": true,
+      "points": [
+        [
+          1.159,
+          -15.603
+        ],
+        [
+          -2.695,
+          -14.93
+        ]
+      ]
+    },
+    {
+      "osmWay": "1168486128",
+      "version": 8,
+      "name": "Rama I Road",
+      "oneway": "yes",
+      "lanes": 3,
+      "widthMeters": 9.149999999999999,
+      "widthProvisional": true,
+      "points": [
+        [
+          16.974,
+          -18.003
+        ],
+        [
+          1.159,
+          -15.603
+        ]
+      ]
+    },
+    {
+      "osmWay": "1168486130",
+      "version": 5,
+      "name": "Phaya Thai Road",
+      "oneway": "yes",
+      "lanes": 3,
+      "widthMeters": 9.149999999999999,
+      "widthProvisional": true,
+      "points": [
+        [
+          -3.248,
+          -18.153
+        ],
+        [
+          -4.964,
+          -30.655
+        ]
+      ]
+    },
+    {
+      "osmWay": "1168486132",
+      "version": 7,
+      "name": "Rama I Road",
+      "oneway": "yes",
+      "lanes": 3,
+      "widthMeters": 9.149999999999999,
+      "widthProvisional": true,
+      "points": [
+        [
+          -16.087,
+          -12.703
+        ],
+        [
+          -33.196,
+          -9.349
+        ]
+      ]
+    },
+    {
+      "osmWay": "1292979509",
+      "version": 6,
+      "name": "Rama I Road",
+      "oneway": "yes",
+      "lanes": 2,
+      "widthMeters": 6.1,
+      "widthProvisional": true,
+      "points": [
+        [
+          -25.433,
+          4.585
+        ],
+        [
+          -13.664,
+          2.535
+        ]
+      ]
+    },
+    {
+      "osmWay": "1396731680",
+      "version": 3,
+      "name": "Phaya Thai Road",
+      "oneway": "yes",
+      "lanes": 3,
+      "widthMeters": 9.149999999999999,
+      "widthProvisional": true,
+      "points": [
+        [
+          -45.237,
+          -240
+        ],
+        [
+          -37.293,
+          -185.115
+        ],
+        [
+          -27.779,
+          -114.803
+        ]
+      ]
+    },
+    {
+      "osmWay": "1396731681",
+      "version": 3,
+      "name": "Phaya Thai Road",
+      "oneway": "yes",
+      "lanes": 4,
+      "widthMeters": 12.2,
+      "widthProvisional": true,
+      "points": [
+        [
+          -27.779,
+          -114.803
+        ],
+        [
+          -23.048,
+          -79.835
+        ],
+        [
+          -24.417,
+          -70.23
+        ]
+      ]
+    },
+    {
+      "osmWay": "1414803057",
+      "version": 6,
+      "name": "Rama I Road",
+      "oneway": "yes",
+      "lanes": 2,
+      "widthMeters": 6.1,
+      "widthProvisional": true,
+      "points": [
+        [
+          -224.832,
+          38.312
+        ],
+        [
+          -211.028,
+          35.988
+        ],
+        [
+          -147.195,
+          25.009
+        ]
+      ]
+    }
+  ],
+  "route": [
+    [
+      214.046,
+      -44.353
+    ],
+    [
+      208.782,
+      -44.862
+    ],
+    [
+      189.184,
+      -46.248
+    ],
+    [
+      175.001,
+      -43.783
+    ],
+    [
+      147.75,
+      -39.044
+    ],
+    [
+      121.235,
+      -34.433
+    ],
+    [
+      95.067,
+      -29.875
+    ],
+    [
+      59.506,
+      -24.371
+    ],
+    [
+      57.666,
+      -24.072
+    ],
+    [
+      16.974,
+      -18.003
+    ],
+    [
+      1.159,
+      -15.603
+    ],
+    [
+      -2.695,
+      -14.93
+    ],
+    [
+      -16.087,
+      -12.703
+    ],
+    [
+      -33.196,
+      -9.349
+    ],
+    [
+      -74.211,
+      -1.677
+    ],
+    [
+      -75.282,
+      -1.496
+    ],
+    [
+      -84.745,
+      0.148
+    ],
+    [
+      -109.354,
+      4.406
+    ],
+    [
+      -245.13,
+      27.895
+    ],
+    [
+      -248,
+      28.381
+    ]
+  ],
+  "traffic": [
+    [
+      -68,
+      -2.839
+    ],
+    [
+      -74.211,
+      -1.677
+    ],
+    [
+      -75.282,
+      -1.496
+    ],
+    [
+      -84.745,
+      0.148
+    ],
+    [
+      -109.354,
+      4.406
+    ],
+    [
+      -245.13,
+      27.895
+    ],
+    [
+      -258,
+      30.076
+    ]
+  ]
+}

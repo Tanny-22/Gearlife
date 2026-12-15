@@ -1,0 +1,1604 @@
+{
+  "version": "4.6",
+  "colors": "Blender values are linear; Unity color properties use provided sRGB values.",
+  "materials": [
+    {
+      "name": "MAT_Awning_Blue",
+      "role": "SOLID",
+      "baseColorLinear": [
+        0.0666259378194809,
+        0.16826939582824707,
+        0.30946892499923706,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.28627450804466026,
+        0.4470588181072997,
+        0.5921568646460975,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8299999833106995,
+      "smoothness": 0.17000001668930054,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "",
+      "textureOperation": "constant",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Awning_Green",
+      "role": "SOLID",
+      "baseColorLinear": [
+        0.08865558356046677,
+        0.20863686501979828,
+        0.10702310502529144,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.3294117597821478,
+        0.49411764143805453,
+        0.36078431703910646,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8299999833106995,
+      "smoothness": 0.17000001668930054,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "",
+      "textureOperation": "constant",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Awning_Orange",
+      "role": "SOLID",
+      "baseColorLinear": [
+        0.5457244515419006,
+        0.19120168685913086,
+        0.061246052384376526,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.7647058762018639,
+        0.4745098086737521,
+        0.27450979978059403,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8299999833106995,
+      "smoothness": 0.17000001668930054,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "",
+      "textureOperation": "constant",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Awning_Red",
+      "role": "SOLID",
+      "baseColorLinear": [
+        0.38132601976394653,
+        0.0666259378194809,
+        0.04666508734226227,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.6509803985837963,
+        0.28627450804466026,
+        0.23921568891566358,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8299999833106995,
+      "smoothness": 0.17000001668930054,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "",
+      "textureOperation": "constant",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Awning_White",
+      "role": "SOLID",
+      "baseColorLinear": [
+        0.715693473815918,
+        0.68668532371521,
+        0.5711248517036438,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.8627450837784943,
+        0.8470588297034736,
+        0.7803921704164768,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8299999833106995,
+      "smoothness": 0.17000001668930054,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "",
+      "textureOperation": "constant",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Awning_Yellow",
+      "role": "SOLID",
+      "baseColorLinear": [
+        0.6172065734863281,
+        0.43965718150138855,
+        0.10224173218011856,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.8078431437011544,
+        0.6941176524973346,
+        0.3529411749610793,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8299999833106995,
+      "smoothness": 0.17000001668930054,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "",
+      "textureOperation": "constant",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Concrete_Cream",
+      "role": "SOLID",
+      "baseColorLinear": [
+        0.7011018991470337,
+        0.6307571530342102,
+        0.4507857859134674,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.8549019646853679,
+        0.8156862841081017,
+        0.7019607864653749,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8299999833106995,
+      "smoothness": 0.17000001668930054,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "",
+      "textureOperation": "constant",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Concrete_Cream_WallPattern",
+      "role": "WALL_PATTERN",
+      "baseColorLinear": [
+        0.7011018991470337,
+        0.6307571530342102,
+        0.4507857859134674,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.8549019646853679,
+        0.8156862841081017,
+        0.7019607864653749,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8299999833106995,
+      "smoothness": 0.17000001668930054,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "Textures/Walls/T_V44_Concrete_256.png",
+      "textureOperation": "multiply_base_color",
+      "roughnessFromTextureAlpha": true,
+      "uvSet": "UVMap",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Concrete_DarkGray",
+      "role": "SOLID",
+      "baseColorLinear": [
+        0.052860647439956665,
+        0.07227185368537903,
+        0.07818742096424103,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.25490196180239805,
+        0.29803922179860404,
+        0.3098039199337729,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8299999833106995,
+      "smoothness": 0.17000001668930054,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "",
+      "textureOperation": "constant",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Concrete_Gray",
+      "role": "SOLID",
+      "baseColorLinear": [
+        0.2581828534603119,
+        0.30054378509521484,
+        0.2917706370353699,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.5450980397374134,
+        0.5843137172291107,
+        0.5764705767086006,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8299999833106995,
+      "smoothness": 0.17000001668930054,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "",
+      "textureOperation": "constant",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Concrete_LightGray",
+      "role": "SOLID",
+      "baseColorLinear": [
+        0.46207699179649353,
+        0.5028864741325378,
+        0.4793201684951782,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.7098039161494702,
+        0.7372549125291734,
+        0.7215686175912797,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8299999833106995,
+      "smoothness": 0.17000001668930054,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "",
+      "textureOperation": "constant",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Concrete_White",
+      "role": "SOLID",
+      "baseColorLinear": [
+        0.7011018991470337,
+        0.7011018991470337,
+        0.6239603757858276,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.8549019646853679,
+        0.8549019646853679,
+        0.811764696685562,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8299999833106995,
+      "smoothness": 0.17000001668930054,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "",
+      "textureOperation": "constant",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Glass_Blue",
+      "role": "SOLID",
+      "baseColorLinear": [
+        0.052860647439956665,
+        0.1384316086769104,
+        0.2158605009317398,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.25490196180239805,
+        0.4078431284008949,
+        0.5019607851929684,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.3400000035762787,
+      "smoothness": 0.6599999964237213,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "",
+      "textureOperation": "constant",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Glass_DarkBlue",
+      "role": "SOLID",
+      "baseColorLinear": [
+        0.022173885256052017,
+        0.05612849071621895,
+        0.09084171056747437,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.16078431560149153,
+        0.2627450996116114,
+        0.33333333223624445,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.3400000035762787,
+      "smoothness": 0.6599999964237213,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "",
+      "textureOperation": "constant",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Glass_Gray",
+      "role": "SOLID",
+      "baseColorLinear": [
+        0.09989872574806213,
+        0.17464740574359894,
+        0.19806931912899017,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.34901960363193113,
+        0.45490196332438965,
+        0.48235294068931595,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.3400000035762787,
+      "smoothness": 0.6599999964237213,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "",
+      "textureOperation": "constant",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Glass_Teal",
+      "role": "SOLID",
+      "baseColorLinear": [
+        0.052860647439956665,
+        0.16513219475746155,
+        0.18116424977779388,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.25490196180239805,
+        0.4431372552234721,
+        0.4627451046217797,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.3400000035762787,
+      "smoothness": 0.6599999964237213,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "",
+      "textureOperation": "constant",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Hospital_Frames",
+      "role": "SOLID",
+      "baseColorLinear": [
+        0.23999999463558197,
+        0.3199999928474426,
+        0.3700000047683716,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.5271127874042686,
+        0.601243396864941,
+        0.642166505276692,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.6000000238418579,
+      "smoothness": 0.3999999761581421,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "",
+      "textureOperation": "constant",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Metal_Dark",
+      "role": "SOLID",
+      "baseColorLinear": [
+        0.039546236395835876,
+        0.052860647439956665,
+        0.05448027700185776,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.21960784637517866,
+        0.25490196180239805,
+        0.2588235307544349,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8299999833106995,
+      "smoothness": 0.17000001668930054,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "",
+      "textureOperation": "constant",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Metal_Silver",
+      "role": "SOLID",
+      "baseColorLinear": [
+        0.3277781009674072,
+        0.3613067865371704,
+        0.3613067865371704,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.6078431397075864,
+        0.6352941230233906,
+        0.6352941230233906,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.8299999833106995,
+      "smoothness": 0.17000001668930054,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "",
+      "textureOperation": "constant",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Roof_Blue",
+      "role": "SOLID",
+      "baseColorLinear": [
+        0.04970656707882881,
+        0.12213877588510513,
+        0.20507873594760895,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.24705882630121417,
+        0.3843137309686392,
+        0.49019607794098646,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8299999833106995,
+      "smoothness": 0.17000001668930054,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "",
+      "textureOperation": "constant",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Roof_Brown",
+      "role": "SOLID",
+      "baseColorLinear": [
+        0.17464740574359894,
+        0.07227185368537903,
+        0.04666508734226227,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.45490196332438965,
+        0.29803922179860404,
+        0.23921568891566358,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8299999833106995,
+      "smoothness": 0.17000001668930054,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "",
+      "textureOperation": "constant",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Roof_Gray",
+      "role": "SOLID",
+      "baseColorLinear": [
+        0.10224173218011856,
+        0.13286831974983215,
+        0.14702726900577545,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.3529411749610793,
+        0.3999999974259806,
+        0.4196078465107848,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8299999833106995,
+      "smoothness": 0.17000001668930054,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "",
+      "textureOperation": "constant",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Roof_Red",
+      "role": "SOLID",
+      "baseColorLinear": [
+        0.2746773064136505,
+        0.05448027700185776,
+        0.03560131415724754,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.5607843084508609,
+        0.2588235307544349,
+        0.2078431350468649,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8299999833106995,
+      "smoothness": 0.17000001668930054,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "",
+      "textureOperation": "constant",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Sign_Black",
+      "role": "SOLID",
+      "baseColorLinear": [
+        0.03310476616024971,
+        0.04666508734226227,
+        0.04970656707882881,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.19999999868206275,
+        0.23921568891566358,
+        0.24705882630121417,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8299999833106995,
+      "smoothness": 0.17000001668930054,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "",
+      "textureOperation": "constant",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Sign_Blue",
+      "role": "SOLID",
+      "baseColorLinear": [
+        0.03189603239297867,
+        0.09084171056747437,
+        0.19120168685913086,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.19607842914210472,
+        0.33333333223624445,
+        0.4745098086737521,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8299999833106995,
+      "smoothness": 0.17000001668930054,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "",
+      "textureOperation": "constant",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Sign_Brown",
+      "role": "SOLID",
+      "baseColorLinear": [
+        0.12477181851863861,
+        0.061246052384376526,
+        0.03560131415724754,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.38823529553517194,
+        0.27450979978059403,
+        0.2078431350468649,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8299999833106995,
+      "smoothness": 0.17000001668930054,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "",
+      "textureOperation": "constant",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Sign_Green",
+      "role": "SOLID",
+      "baseColorLinear": [
+        0.03688944876194,
+        0.11443537473678589,
+        0.05780543014407158,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.21176470094338395,
+        0.37254902102417853,
+        0.2666666665577025,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8299999833106995,
+      "smoothness": 0.17000001668930054,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "",
+      "textureOperation": "constant",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Sign_Purple",
+      "role": "SOLID",
+      "baseColorLinear": [
+        0.15592646598815918,
+        0.07421357184648514,
+        0.20863686501979828,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.43137255198332003,
+        0.30196079126071335,
+        0.49411764143805453,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8299999833106995,
+      "smoothness": 0.17000001668930054,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "",
+      "textureOperation": "constant",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Sign_Red",
+      "role": "SOLID",
+      "baseColorLinear": [
+        0.21952620148658752,
+        0.03560131415724754,
+        0.02955683507025242,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.5058823548119645,
+        0.2078431350468649,
+        0.188235296286246,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8299999833106995,
+      "smoothness": 0.17000001668930054,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "",
+      "textureOperation": "constant",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Sign_White",
+      "role": "SOLID",
+      "baseColorLinear": [
+        0.7230551242828369,
+        0.68668532371521,
+        0.5583403706550598,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.8666666642027389,
+        0.8470588297034736,
+        0.7725490078869277,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8299999833106995,
+      "smoothness": 0.17000001668930054,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "",
+      "textureOperation": "constant",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Text_Sign_Black",
+      "role": "SIGNAGE",
+      "baseColorLinear": [
+        0.03310476616024971,
+        0.04666508734226227,
+        0.04970656707882881,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.19999999868206275,
+        0.23921568891566358,
+        0.24705882630121417,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.800000011920929,
+      "smoothness": 0.19999998807907104,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "Textures/Signage/T_Bangkok_TextOnly.png",
+      "textureOperation": "alpha_mask_white_letters_over_background",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "UVMap",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Text_Sign_Blue",
+      "role": "SIGNAGE",
+      "baseColorLinear": [
+        0.03189603239297867,
+        0.09084171056747437,
+        0.19120168685913086,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.19607842914210472,
+        0.33333333223624445,
+        0.4745098086737521,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.800000011920929,
+      "smoothness": 0.19999998807907104,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "Textures/Signage/T_Bangkok_TextOnly.png",
+      "textureOperation": "alpha_mask_white_letters_over_background",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "UVMap",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Text_Sign_Brown",
+      "role": "SIGNAGE",
+      "baseColorLinear": [
+        0.12477181851863861,
+        0.061246052384376526,
+        0.03560131415724754,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.38823529553517194,
+        0.27450979978059403,
+        0.2078431350468649,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.800000011920929,
+      "smoothness": 0.19999998807907104,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "Textures/Signage/T_Bangkok_TextOnly.png",
+      "textureOperation": "alpha_mask_white_letters_over_background",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "UVMap",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Text_Sign_Green",
+      "role": "SIGNAGE",
+      "baseColorLinear": [
+        0.03688944876194,
+        0.11443537473678589,
+        0.05780543014407158,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.21176470094338395,
+        0.37254902102417853,
+        0.2666666665577025,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.800000011920929,
+      "smoothness": 0.19999998807907104,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "Textures/Signage/T_Bangkok_TextOnly.png",
+      "textureOperation": "alpha_mask_white_letters_over_background",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "UVMap",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Text_Sign_Purple",
+      "role": "SIGNAGE",
+      "baseColorLinear": [
+        0.15592646598815918,
+        0.07421357184648514,
+        0.20863686501979828,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.43137255198332003,
+        0.30196079126071335,
+        0.49411764143805453,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.800000011920929,
+      "smoothness": 0.19999998807907104,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "Textures/Signage/T_Bangkok_TextOnly.png",
+      "textureOperation": "alpha_mask_white_letters_over_background",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "UVMap",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Text_Sign_Red",
+      "role": "SIGNAGE",
+      "baseColorLinear": [
+        0.21952620148658752,
+        0.03560131415724754,
+        0.02955683507025242,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.5058823548119645,
+        0.2078431350468649,
+        0.188235296286246,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.800000011920929,
+      "smoothness": 0.19999998807907104,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "Textures/Signage/T_Bangkok_TextOnly.png",
+      "textureOperation": "alpha_mask_white_letters_over_background",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "UVMap",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Text_Wall_Yellow",
+      "role": "SIGNAGE",
+      "baseColorLinear": [
+        0.6795424818992615,
+        0.5457244515419006,
+        0.25015828013420105,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.8431372616569359,
+        0.7647058762018639,
+        0.5372548974272265,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.800000011920929,
+      "smoothness": 0.19999998807907104,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "Textures/Signage/T_Bangkok_TextOnly.png",
+      "textureOperation": "alpha_mask_white_letters_over_background",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "UVMap",
+      "opaque": true
+    },
+    {
+      "name": "MAT_V44_Ceramic_Plinth",
+      "role": "SOLID",
+      "baseColorLinear": [
+        0.47999998927116394,
+        0.5299999713897705,
+        0.5,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.7220273482492262,
+        0.7547806511167856,
+        0.7353569830524495,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.800000011920929,
+      "smoothness": 0.19999998807907104,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "",
+      "textureOperation": "constant",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "",
+      "opaque": true
+    },
+    {
+      "name": "MAT_V44_Muted_Brick",
+      "role": "SOLID",
+      "baseColorLinear": [
+        0.27000001072883606,
+        0.13500000536441803,
+        0.08500000089406967,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.5563933376209205,
+        0.4030274822563398,
+        0.3227261167942259,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.800000011920929,
+      "smoothness": 0.19999998807907104,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "",
+      "textureOperation": "constant",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Wall_Beige",
+      "role": "SOLID",
+      "baseColorLinear": [
+        0.520995557308197,
+        0.423267662525177,
+        0.28314873576164246,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.7490195976216635,
+        0.6823529357609528,
+        0.5686274466962614,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8299999833106995,
+      "smoothness": 0.17000001668930054,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "",
+      "textureOperation": "constant",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Wall_Brown",
+      "role": "SOLID",
+      "baseColorLinear": [
+        0.28314873576164246,
+        0.15896083414554596,
+        0.09305896610021591,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.5686274466962614,
+        0.43529411647071276,
+        0.3372549076749593,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8299999833106995,
+      "smoothness": 0.17000001668930054,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "",
+      "textureOperation": "constant",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Wall_Green",
+      "role": "SOLID",
+      "baseColorLinear": [
+        0.30054378509521484,
+        0.43965718150138855,
+        0.31854677200317383,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.5843137172291107,
+        0.6941176524973346,
+        0.5999999947550138,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8299999833106995,
+      "smoothness": 0.17000001668930054,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "",
+      "textureOperation": "constant",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Wall_Pink",
+      "role": "SOLID",
+      "baseColorLinear": [
+        0.5394794940948486,
+        0.34191441535949707,
+        0.30054378509521484,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.7607843169279758,
+        0.6196078352869221,
+        0.5843137172291107,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8299999833106995,
+      "smoothness": 0.17000001668930054,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "",
+      "textureOperation": "constant",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Wall_Purple",
+      "role": "SOLID",
+      "baseColorLinear": [
+        0.3613067865371704,
+        0.2961382567882538,
+        0.42869049310684204,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.6352941230233906,
+        0.5803921443377865,
+        0.6862745072771398,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8299999833106995,
+      "smoothness": 0.17000001668930054,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "",
+      "textureOperation": "constant",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Wall_Yellow",
+      "role": "SOLID",
+      "baseColorLinear": [
+        0.6795424818992615,
+        0.5457244515419006,
+        0.25015828013420105,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.8431372616569359,
+        0.7647058762018639,
+        0.5372548974272265,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8299999833106995,
+      "smoothness": 0.17000001668930054,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "",
+      "textureOperation": "constant",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Wood_Dark",
+      "role": "SOLID",
+      "baseColorLinear": [
+        0.109461709856987,
+        0.05612849071621895,
+        0.03071344457566738,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.3647058808810406,
+        0.2627450996116114,
+        0.19215686557057898,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8299999833106995,
+      "smoothness": 0.17000001668930054,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "",
+      "textureOperation": "constant",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "",
+      "opaque": true
+    },
+    {
+      "name": "MAT_Wood_Light",
+      "role": "SOLID",
+      "baseColorLinear": [
+        0.31854677200317383,
+        0.16513219475746155,
+        0.07618538290262222,
+        1.0
+      ],
+      "baseColorSRGB": [
+        0.5999999947550138,
+        0.4431372552234721,
+        0.30588235574643513,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8299999833106995,
+      "smoothness": 0.17000001668930054,
+      "alpha": 1.0,
+      "ior": 1.5,
+      "transmission": 0.0,
+      "emissionLinear": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissionStrength": 0.0,
+      "texture": "",
+      "textureOperation": "constant",
+      "roughnessFromTextureAlpha": false,
+      "uvSet": "",
+      "opaque": true
+    }
+  ]
+}

@@ -1,0 +1,434 @@
+[
+  {
+    "name": "Head.001",
+    "type": "Mesh",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": -9143450767860132912,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Character_BaseAvatar",
+    "type": "Avatar",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": 9000000,
+    "valid": true,
+    "human": true
+  },
+  {
+    "name": "Body.001",
+    "type": "Mesh",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": -3014937882001165872,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Character_Base",
+    "type": "Transform",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": -8679921383154817045,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Body.001",
+    "type": "Transform",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": 7570456002536969217,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Character_Base",
+    "type": "Transform",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": -2588131801773817248,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Head.001",
+    "type": "Transform",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": -8841236708769559061,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Character_Base",
+    "type": "GameObject",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": 919132149155446097,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Head.001",
+    "type": "GameObject",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": 8330938450325433214,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Character_Base",
+    "type": "GameObject",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": -1405339042841501191,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Character_Base",
+    "type": "Animator",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": 5866666021909216657,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Character_Skeleton",
+    "type": "Transform",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": 3917246872163409154,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Body.001",
+    "type": "GameObject",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": 4101161180453605438,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Character_Skeleton",
+    "type": "GameObject",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": -2504839525500318830,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Head.001",
+    "type": "SkinnedMeshRenderer",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": -2641288237696090860,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Body.001",
+    "type": "SkinnedMeshRenderer",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": -8017449571587430431,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Hips",
+    "type": "Transform",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": 308189443342605116,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Hips",
+    "type": "GameObject",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": 3900422452051383234,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Thigh.L",
+    "type": "Transform",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": 3500366317331362773,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Thigh.R",
+    "type": "Transform",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": -6519062934346888298,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Spine",
+    "type": "Transform",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": 1587952490824751314,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Spine",
+    "type": "GameObject",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": -911351426470897696,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Shin.R",
+    "type": "Transform",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": -932936216626810989,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Chest",
+    "type": "Transform",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": 7377664841443802418,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Thigh.R",
+    "type": "GameObject",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": -1488478095088984315,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Shin.L",
+    "type": "Transform",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": 6728260408625237063,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Thigh.L",
+    "type": "GameObject",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": -2773554479140033253,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Shoulder.R",
+    "type": "Transform",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": -236303673774574685,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Shin.L",
+    "type": "GameObject",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": 7926063248260153107,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Shoulder.L",
+    "type": "Transform",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": -5613864852115559921,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Chest",
+    "type": "GameObject",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": -4807886758041022564,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Foot.R",
+    "type": "Transform",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": 4209146176515697119,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Neck",
+    "type": "Transform",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": 2433857092872956805,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Foot.L",
+    "type": "Transform",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": 52695511201121165,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Shin.R",
+    "type": "GameObject",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": -8100422718260288338,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Head",
+    "type": "Transform",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": 8642760123118657759,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "UpperArm.L",
+    "type": "Transform",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": 8981048875576465630,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Shoulder.R",
+    "type": "GameObject",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": 6474564883412136903,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Shoulder.L",
+    "type": "GameObject",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": 5501106109562588220,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "UpperArm.R",
+    "type": "Transform",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": -4839076535667162729,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Neck",
+    "type": "GameObject",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": -5073863751588664262,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Foot.L",
+    "type": "GameObject",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": 2476372583209583941,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Foot.R",
+    "type": "GameObject",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": -5936614901490762182,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Forearm.L",
+    "type": "Transform",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": -1196396322035554681,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "UpperArm.L",
+    "type": "GameObject",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": -1538480484344062417,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "UpperArm.R",
+    "type": "GameObject",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": 4941761278289110780,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Forearm.R",
+    "type": "Transform",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": 3901891423370881669,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Head",
+    "type": "GameObject",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": 1419757618976966890,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Forearm.R",
+    "type": "GameObject",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": -171494567409081656,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Hand.L",
+    "type": "Transform",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": 7682719557965735224,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Forearm.L",
+    "type": "GameObject",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": 5657002445039308832,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Hand.R",
+    "type": "Transform",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": 1537413991920317972,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Hand.R",
+    "type": "GameObject",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": 4480858272109455681,
+    "valid": false,
+    "human": false
+  },
+  {
+    "name": "Hand.L",
+    "type": "GameObject",
+    "guid": "6a5c450ecd2aefa418d77e3c83468df6",
+    "id": -6051093054496526931,
+    "valid": false,
+    "human": false
+  }
+]

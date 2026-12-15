@@ -1,0 +1,7 @@
+{
+  "assetsCompared": 69,
+  "maxWorldVertexDifferenceM": 4.76837158203125e-07,
+  "all17ModularPivotsAndGeometryIdentical": true,
+  "errors": [],
+  "method": "Compare matrix derived from stored transform channels, including unlinked library objects, with float64 world coordinates."
+}

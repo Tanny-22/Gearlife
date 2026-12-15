@@ -1,0 +1,10 @@
+{
+  "scene": "Assets/_DivingInBangkok/Scenes/PathumWan_Prototype.unity",
+  "camera": "(-29.100, 1.258, 2.300)",
+  "traffic": 16,
+  "pedestrians": 12,
+  "rb": 29,
+  "wheelColliders": 4,
+  "meshColliders": 408,
+  "hasDiagnostics": true
+}

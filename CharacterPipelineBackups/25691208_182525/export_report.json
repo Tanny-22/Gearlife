@@ -1,0 +1,50 @@
+{
+  "files": [
+    {
+      "file": "C:/Users/ADMIN/AppData/Local/Temp/CharacterPipeline/output/Character_Base.fbx",
+      "bytes": 494908
+    },
+    {
+      "file": "C:/Users/ADMIN/AppData/Local/Temp/CharacterPipeline/output/Character_Base@Walk_Loop.fbx",
+      "bytes": 170140
+    },
+    {
+      "file": "C:/Users/ADMIN/AppData/Local/Temp/CharacterPipeline/output/Character_Base@Idle.fbx",
+      "bytes": 240108
+    }
+  ],
+  "bones": [
+    "Hips",
+    "Spine",
+    "Chest",
+    "Neck",
+    "Head",
+    "Shoulder.L",
+    "UpperArm.L",
+    "Forearm.L",
+    "Hand.L",
+    "Shoulder.R",
+    "UpperArm.R",
+    "Forearm.R",
+    "Hand.R",
+    "Thigh.L",
+    "Shin.L",
+    "Foot.L",
+    "Thigh.R",
+    "Shin.R",
+    "Foot.R"
+  ],
+  "uniform_scale": 0.15545108234144397,
+  "source_ground": -6.969682693481445,
+  "source_height": 11.257560729980469,
+  "unity_height": 1.75,
+  "walk_reference_speed": 0.5063263824835603,
+  "max_bake_matrix_error": 5.662441253662109e-07,
+  "walk_loop_matrix_error": 0.0,
+  "walk_frames": [
+    1,
+    25
+  ],
+  "fps": 24,
+  "source": "C:\\Users\\ADMIN\\AppData\\Local\\Temp\\CharacterPipeline\\output\\Source_Before_Unity_Integration.blend"
+}

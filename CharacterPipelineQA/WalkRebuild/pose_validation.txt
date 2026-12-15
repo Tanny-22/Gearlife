@@ -1,0 +1,1 @@
+Unity Walk loop: position error=0 rotation error=0 degrees; foot surface min/max=0.001855254,0.002233386 metres; visual root drift=0; skin remap=True; quality=Unlimited

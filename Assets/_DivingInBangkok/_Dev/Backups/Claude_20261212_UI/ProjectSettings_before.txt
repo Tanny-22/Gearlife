@@ -1,0 +1,2 @@
+productName=Diving in bangkok
+company=DefaultCompany

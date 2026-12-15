@@ -1,0 +1,4943 @@
+[
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00217416137,
+    "speed": 0.6994635,
+    "rate": 1.11713541,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 28.68679
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00194870681,
+    "speed": 0.7005424,
+    "rate": 1.11885846,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 26.6100922
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00193332881,
+    "speed": 0.7003379,
+    "rate": 1.118532,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 31.0306
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00197782367,
+    "speed": 0.699610233,
+    "rate": 1.11736977,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 28.82909
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.002191417,
+    "speed": 0.700576663,
+    "rate": 1.11891329,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 26.7526073
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00216599554,
+    "speed": 0.7007183,
+    "rate": 1.11913943,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 31.17309
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00193277746,
+    "speed": 0.6995121,
+    "rate": 1.117213,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 28.969492
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00191600248,
+    "speed": 0.7004956,
+    "rate": 1.11878383,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 26.8932228
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00200437754,
+    "speed": 0.7004983,
+    "rate": 1.118788,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 31.3136921
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00200666487,
+    "speed": 0.699483454,
+    "rate": 1.11716723,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 29.1207981
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00184646249,
+    "speed": 0.7002664,
+    "rate": 1.11841774,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 27.04475
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00191351026,
+    "speed": 0.7004666,
+    "rate": 1.11873746,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 31.4651814
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00212022662,
+    "speed": 0.6993211,
+    "rate": 1.116908,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 29.27664
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.002212666,
+    "speed": 0.7004064,
+    "rate": 1.11864126,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 27.2008247
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.002002649,
+    "speed": 0.700361669,
+    "rate": 1.11856985,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 31.6212177
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00184584409,
+    "speed": 0.699627638,
+    "rate": 1.11739755,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 29.43425
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00197127834,
+    "speed": 0.7006531,
+    "rate": 1.11903524,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 27.3586731
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00210633129,
+    "speed": 0.700456,
+    "rate": 1.11872053,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 31.7790337
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00189201534,
+    "speed": 0.6995362,
+    "rate": 1.11725152,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 29.58181
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00193025172,
+    "speed": 0.700419068,
+    "rate": 1.11866152,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 27.506464
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00185094029,
+    "speed": 0.700542033,
+    "rate": 1.118858,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 31.926796
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00220163167,
+    "speed": 0.6995,
+    "rate": 1.1171937,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 29.724865
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00206287578,
+    "speed": 0.7006793,
+    "rate": 1.11907721,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 27.6497211
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00172505528,
+    "speed": 0.7002925,
+    "rate": 1.11845946,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 32.07003
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00188270211,
+    "speed": 0.699377239,
+    "rate": 1.1169976,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 29.8781013
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00205760077,
+    "speed": 0.70047617,
+    "rate": 1.11875272,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 27.80319
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00219393522,
+    "speed": 0.70046854,
+    "rate": 1.11874056,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 32.2234573
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00186794251,
+    "speed": 0.699440539,
+    "rate": 1.11709869,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 30.0395031
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.0019136779,
+    "speed": 0.7006288,
+    "rate": 1.1189965,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 27.9648247
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00194504112,
+    "speed": 0.7003253,
+    "rate": 1.1185118,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 32.38508
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00217223167,
+    "speed": 0.6994131,
+    "rate": 1.11705494,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 30.1864376
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00201299042,
+    "speed": 0.7005404,
+    "rate": 1.11885536,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 28.1119938
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.0019230321,
+    "speed": 0.7005628,
+    "rate": 1.11889112,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 32.53219
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00202192366,
+    "speed": 0.699637055,
+    "rate": 1.11741257,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 30.3335571
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00225641578,
+    "speed": 0.700173,
+    "rate": 1.11826861,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 28.2593536
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.002150461,
+    "speed": 0.700369835,
+    "rate": 1.118583,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 32.6795235
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00194291025,
+    "speed": 0.699784756,
+    "rate": 1.11764848,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 30.49078
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00196652859,
+    "speed": 0.7004399,
+    "rate": 1.11869478,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 28.4167881
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00199625641,
+    "speed": 0.440513551,
+    "rate": 0.7035582,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 32.83532
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00207653642,
+    "speed": 0.7003557,
+    "rate": 1.11856031,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 30.6477222
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00173185021,
+    "speed": 0.700566053,
+    "rate": 1.11889625,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 28.57384
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 1",
+    "gap": 0.0018645972,
+    "speed": 0.6994442,
+    "rate": 1.11710453,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 31.925
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00206057727,
+    "speed": 0.700403452,
+    "rate": 1.11863661,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 30.8051014
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.0022268407,
+    "speed": 0.7005422,
+    "rate": 1.11885822,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 28.73127
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 1",
+    "gap": 0.00190573931,
+    "speed": 0.6997881,
+    "rate": 1.11765385,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 32.0822144
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00193616748,
+    "speed": 0.7000675,
+    "rate": 1.1181,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 30.9495144
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00186970085,
+    "speed": 0.700545,
+    "rate": 1.11886275,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 28.8757439
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 1",
+    "gap": 0.00221025944,
+    "speed": 0.7001634,
+    "rate": 1.11825323,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 32.2265625
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00202839822,
+    "speed": 0.7003772,
+    "rate": 1.11859477,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 31.1130943
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00186850131,
+    "speed": 0.7002507,
+    "rate": 1.11839259,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 29.03939
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 1",
+    "gap": 0.001959756,
+    "speed": 0.7001894,
+    "rate": 1.11829472,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 32.3901176
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00224113464,
+    "speed": 0.7003539,
+    "rate": 1.11855745,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 31.2665672
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.0022142902,
+    "speed": 0.7007298,
+    "rate": 1.11915779,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 29.192894
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 1",
+    "gap": 0.00184831023,
+    "speed": 0.700147152,
+    "rate": 1.11822724,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 32.5435638
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00193792582,
+    "speed": 0.7002987,
+    "rate": 1.11846936,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 31.4187546
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00192677975,
+    "speed": 0.7004317,
+    "rate": 1.11868167,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 29.3451653
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 1",
+    "gap": 0.00221848488,
+    "speed": 0.700129569,
+    "rate": 1.11819923,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 32.6957436
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00173386931,
+    "speed": 0.700331569,
+    "rate": 1.11852181,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 31.5741177
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00194883347,
+    "speed": 0.700669169,
+    "rate": 1.119061,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 29.5005741
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 1",
+    "gap": 0.001926586,
+    "speed": 0.7002524,
+    "rate": 1.11839533,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 32.85108
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00223091245,
+    "speed": 0.7001263,
+    "rate": 1.118194,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 31.7359543
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00215418637,
+    "speed": 0.7004756,
+    "rate": 1.11875176,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 29.6624527
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00218775123,
+    "speed": 0.5597228,
+    "rate": 0.893951058,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 33.2460861
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00187318772,
+    "speed": 0.700036764,
+    "rate": 1.11805093,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 31.9037762
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00198734179,
+    "speed": 0.700676,
+    "rate": 1.119072,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 29.8303318
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00187734514,
+    "speed": 0.68392235,
+    "rate": 1.09231412,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 33.397934
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00177931041,
+    "speed": 0.7002637,
+    "rate": 1.11841333,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 32.0641556
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00187636539,
+    "speed": 0.700706542,
+    "rate": 1.11912072,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 29.9907665
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00192733854,
+    "speed": 0.6979139,
+    "rate": 1.11466038,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 33.5563545
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.002217725,
+    "speed": 0.7003124,
+    "rate": 1.11849117,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 32.20574
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00207499042,
+    "speed": 0.7002609,
+    "rate": 1.11840892,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 30.1324043
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00221399218,
+    "speed": 0.699717939,
+    "rate": 1.11754179,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 33.6976662
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00194488466,
+    "speed": 0.700222731,
+    "rate": 1.118348,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 32.35535
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.0021068342,
+    "speed": 0.7004677,
+    "rate": 1.11873925,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 30.2820473
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00192306191,
+    "speed": 0.7000034,
+    "rate": 1.11799765,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 33.8471756
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00194849074,
+    "speed": 0.7002365,
+    "rate": 1.11836994,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 32.5007057
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00184728578,
+    "speed": 0.7007195,
+    "rate": 1.11914134,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 30.427454
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.001882948,
+    "speed": 0.699891865,
+    "rate": 1.11781955,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 33.9924622
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.0021956265,
+    "speed": 0.700175464,
+    "rate": 1.11827242,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 32.64068
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00174116716,
+    "speed": 0.7005496,
+    "rate": 1.11887,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 30.5674667
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00207375735,
+    "speed": 0.7002635,
+    "rate": 1.11841309,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 34.13236
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00209274888,
+    "speed": 0.700433254,
+    "rate": 1.11868417,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 32.78836
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00221690536,
+    "speed": 0.7004873,
+    "rate": 1.1187706,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 30.71523
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00210700184,
+    "speed": 0.700064361,
+    "rate": 1.118095,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 34.2800026
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": -0.118079245,
+    "speed": 0.7003851,
+    "rate": 1.11860728,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 32.9536552
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00190175325,
+    "speed": 0.7006575,
+    "rate": 1.11904228,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 30.8805618
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.001955755,
+    "speed": 0.699902952,
+    "rate": 1.11783719,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 34.4452248
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": -0.118257105,
+    "speed": 0.700172663,
+    "rate": 1.118268,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 33.1048927
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00192458928,
+    "speed": 0.700428545,
+    "rate": 1.11867666,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 31.031847
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00163674355,
+    "speed": 0.700092,
+    "rate": 1.11813915,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 34.59637
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00226084888,
+    "speed": 0.700095654,
+    "rate": 1.118145,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 33.26104
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00218132883,
+    "speed": 0.700608,
+    "rate": 1.11896336,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 31.18803
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.0021891892,
+    "speed": 0.6999129,
+    "rate": 1.11785316,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 34.75246
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00188092887,
+    "speed": 0.7004218,
+    "rate": 1.11866593,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 33.4057961
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.0020186007,
+    "speed": 0.700686,
+    "rate": 1.11908782,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 31.3328533
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.0018819496,
+    "speed": 0.7000358,
+    "rate": 1.11804938,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 34.8971558
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.0017234534,
+    "speed": 0.7003564,
+    "rate": 1.11856151,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 33.57176
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.001953043,
+    "speed": 0.700335,
+    "rate": 1.11852729,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 31.4988651
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00179564208,
+    "speed": 0.7000999,
+    "rate": 1.11815178,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 35.06304
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.002231285,
+    "speed": 0.7004495,
+    "rate": 1.11871016,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 33.7349548
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00214903429,
+    "speed": 0.7006588,
+    "rate": 1.11904442,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 31.6621056
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00220838934,
+    "speed": 0.699981,
+    "rate": 1.11796188,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 35.22616
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00193159282,
+    "speed": 0.700097442,
+    "rate": 1.11814785,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 33.8837547
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00202439725,
+    "speed": 0.700235,
+    "rate": 1.11836755,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 31.8109779
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.0018659085,
+    "speed": 0.7000489,
+    "rate": 1.11807036,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 35.3749046
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00193607807,
+    "speed": 0.23833175,
+    "rate": 0.3806472,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 33.9988365
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00192838907,
+    "speed": 0.700422049,
+    "rate": 1.11866629,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 31.9512768
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00191477686,
+    "speed": 0.69994545,
+    "rate": 1.11790514,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 35.5151138
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00203929842,
+    "speed": 0.7008445,
+    "rate": 1.119341,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 32.1137238
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00215066969,
+    "speed": 0.7002212,
+    "rate": 1.1183455,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 35.6774864
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 1",
+    "gap": 0.00191056728,
+    "speed": 0.700269341,
+    "rate": 1.11842239,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 35.4630241
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.0021173954,
+    "speed": 0.700610638,
+    "rate": 1.11896753,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 32.2768745
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.0019460544,
+    "speed": 0.7005268,
+    "rate": 1.11883354,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 35.8406029
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 1",
+    "gap": 0.00199379027,
+    "speed": 0.700175762,
+    "rate": 1.1182729,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 35.6261
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00183950737,
+    "speed": 0.700688243,
+    "rate": 1.11909151,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 32.43262
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00191028416,
+    "speed": 0.7003391,
+    "rate": 1.11853385,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 35.996357
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 1",
+    "gap": 0.00210662186,
+    "speed": 0.7000527,
+    "rate": 1.11807632,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 35.7817841
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.0019191429,
+    "speed": 0.7004948,
+    "rate": 1.11878252,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 32.58256
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00209066272,
+    "speed": 0.7005517,
+    "rate": 1.11887336,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 36.1462669
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 1",
+    "gap": 0.00183837116,
+    "speed": 0.7002381,
+    "rate": 1.11837256,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 35.93164
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00206328183,
+    "speed": 0.5281801,
+    "rate": 0.8435733,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 15.7973166
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00221905485,
+    "speed": 0.7008684,
+    "rate": 1.11937928,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 32.741127
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00205978,
+    "speed": 0.700450242,
+    "rate": 1.11871135,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 36.30482
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00184110925,
+    "speed": 0.676432669,
+    "rate": 1.08035207,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 15.9330864
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00188850611,
+    "speed": 0.7004892,
+    "rate": 1.11877358,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 32.89616
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.001908496,
+    "speed": 0.7002431,
+    "rate": 1.11838055,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 36.4598465
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00188722461,
+    "speed": 0.696370959,
+    "rate": 1.11219621,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 16.0848484
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00186958909,
+    "speed": 0.700486839,
+    "rate": 1.11876976,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 33.05074
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.002051644,
+    "speed": 0.7006084,
+    "rate": 1.11896384,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 36.614418
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00195880234,
+    "speed": 0.62777853,
+    "rate": 1.002645,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 34.4156876
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.002231501,
+    "speed": 0.699181557,
+    "rate": 1.116685,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 16.23501
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00221252441,
+    "speed": 0.700568736,
+    "rate": 1.11890054,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 33.20145
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00176426768,
+    "speed": 0.6904647,
+    "rate": 1.102763,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 34.565258
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00192558393,
+    "speed": 0.699507236,
+    "rate": 1.11720526,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 16.3924
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00197567418,
+    "speed": 0.7003791,
+    "rate": 1.11859763,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 33.359108
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00218993425,
+    "speed": 0.6986799,
+    "rate": 1.115884,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 34.72287
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.001872804,
+    "speed": 0.6995195,
+    "rate": 1.11722481,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 16.5510349
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00191627443,
+    "speed": 0.7007675,
+    "rate": 1.11921811,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 33.5179443
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.001968339,
+    "speed": 0.6996681,
+    "rate": 1.11746216,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 34.8875427
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.002215311,
+    "speed": 0.699674845,
+    "rate": 1.11747289,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 16.7158031
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00215724856,
+    "speed": 0.7006818,
+    "rate": 1.11908114,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 33.68294
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00184699893,
+    "speed": 0.6997253,
+    "rate": 1.11755347,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 35.044075
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.0018626973,
+    "speed": 0.699684143,
+    "rate": 1.11748779,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 16.8723011
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.001952514,
+    "speed": 0.700554,
+    "rate": 1.118877,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 33.8396645
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": -0.11779438,
+    "speed": 0.700089037,
+    "rate": 1.1181345,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 35.19173
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.000143315643,
+    "speed": 0.6994809,
+    "rate": 1.11716318,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 17.0199318
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.001871191,
+    "speed": 0.70078063,
+    "rate": 1.119239,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 33.9874725
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": -0.118043184,
+    "speed": 0.699755669,
+    "rate": 1.117602,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 35.339077
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.002225332,
+    "speed": 0.699652433,
+    "rate": 1.11743712,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 17.1672325
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.001953721,
+    "speed": 0.629284263,
+    "rate": 1.00505,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 18.4975
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00192159414,
+    "speed": 0.699967861,
+    "rate": 1.1179409,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 35.4809532
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.0020388253,
+    "speed": 0.6996229,
+    "rate": 1.11739,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 17.3090534
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00205975026,
+    "speed": 0.6887781,
+    "rate": 1.1000694,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 18.6316185
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.0020018518,
+    "speed": 0.699847162,
+    "rate": 1.11774814,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 35.6273041
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00191575289,
+    "speed": 0.69959867,
+    "rate": 1.11735129,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 17.45534
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00211822242,
+    "speed": 0.6985057,
+    "rate": 1.11560559,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 18.7767448
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00210473686,
+    "speed": 0.70006156,
+    "rate": 1.11809051,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 35.7833939
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00200583786,
+    "speed": 0.699694455,
+    "rate": 1.11750424,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 17.6113834
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00184013322,
+    "speed": 0.699904144,
+    "rate": 1.1178391,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 18.9327126
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00184739381,
+    "speed": 0.699776649,
+    "rate": 1.11763549,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 35.9273872
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00222633034,
+    "speed": 0.69954,
+    "rate": 1.1172576,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 17.7553329
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.001764264,
+    "speed": 0.69999665,
+    "rate": 1.11798692,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 19.076746
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00192797184,
+    "speed": 0.700014,
+    "rate": 1.11801457,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 36.0827942
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00191383436,
+    "speed": 0.6996347,
+    "rate": 1.11740875,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 17.9106846
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00222879648,
+    "speed": 0.7001047,
+    "rate": 1.11815953,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 19.2322063
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00222878158,
+    "speed": 0.6998513,
+    "rate": 1.1177547,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 36.2325134
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00184470415,
+    "speed": 0.6996151,
+    "rate": 1.11737752,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 18.0603428
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00191476941,
+    "speed": 0.700229466,
+    "rate": 1.11835873,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 19.3819771
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00188024342,
+    "speed": 0.699900448,
+    "rate": 1.11783326,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 36.3973427
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00220389664,
+    "speed": 0.69966,
+    "rate": 1.11744916,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 18.2251263
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00184701756,
+    "speed": 0.699934959,
+    "rate": 1.11788833,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 19.546875
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00185538083,
+    "speed": 0.6997626,
+    "rate": 1.11761308,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 36.5489655
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.0018742308,
+    "speed": 0.699718356,
+    "rate": 1.11754239,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 18.3767033
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00221287459,
+    "speed": 0.700121641,
+    "rate": 1.11818647,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 19.6985664
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00221824646,
+    "speed": 0.6998459,
+    "rate": 1.11774611,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 36.7070045
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00190464407,
+    "speed": 0.6996808,
+    "rate": 1.11748242,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 18.53467
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.0019534193,
+    "speed": 0.7001568,
+    "rate": 1.11824262,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 19.8566475
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.0019274503,
+    "speed": 0.699869156,
+    "rate": 1.11778331,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 36.8514748
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00214997679,
+    "speed": 0.699666262,
+    "rate": 1.11745918,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 18.67911
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.0007239133,
+    "speed": 0.7000814,
+    "rate": 1.11812222,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 20.0011978
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00192964077,
+    "speed": 0.699781835,
+    "rate": 1.11764383,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 36.99825
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00196174532,
+    "speed": 0.6995879,
+    "rate": 1.117334,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 18.8258286
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00207374245,
+    "speed": 0.700135767,
+    "rate": 1.11820912,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 20.1480236
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00207073987,
+    "speed": 0.6999709,
+    "rate": 1.11794579,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 37.14835
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00192331523,
+    "speed": 0.6996398,
+    "rate": 1.117417,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 18.9758835
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00206126273,
+    "speed": 0.7002179,
+    "rate": 1.11834025,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 20.2981777
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.002060108,
+    "speed": 0.6997971,
+    "rate": 1.11766815,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 37.3049
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.002074834,
+    "speed": 0.699715436,
+    "rate": 1.11753774,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 19.1323738
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00191687793,
+    "speed": 0.700070143,
+    "rate": 1.11810422,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 20.4547977
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00191170722,
+    "speed": 0.699617445,
+    "rate": 1.11738122,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 37.4572372
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.002102688,
+    "speed": 0.6995917,
+    "rate": 1.11734009,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 19.2846661
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00181977451,
+    "speed": 0.700020432,
+    "rate": 1.11802483,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 20.6071854
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00208356231,
+    "speed": 0.699933946,
+    "rate": 1.11788678,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 37.6164055
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.0019495748,
+    "speed": 0.699563265,
+    "rate": 1.11729467,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 19.4437866
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.0022422,
+    "speed": 0.700254261,
+    "rate": 1.11839831,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 20.7664185
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00225959718,
+    "speed": 0.699838758,
+    "rate": 1.11773467,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 37.76259
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00172591209,
+    "speed": 0.6996139,
+    "rate": 1.11737561,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 19.58992
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00193078816,
+    "speed": 0.700199068,
+    "rate": 1.11831021,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 20.9126682
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00188747048,
+    "speed": 0.6999944,
+    "rate": 1.11798322,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 37.90693
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00223126262,
+    "speed": 0.699543357,
+    "rate": 1.117263,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 19.7342033
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.0019117482,
+    "speed": 0.700023,
+    "rate": 1.118029,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 21.0570641
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00172892213,
+    "speed": 0.69980365,
+    "rate": 1.11767864,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 38.0691261
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.0018870607,
+    "speed": 0.6995078,
+    "rate": 1.1172061,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 19.8963528
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00220285356,
+    "speed": 0.7001688,
+    "rate": 1.11826181,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 21.219326
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.002188176,
+    "speed": 0.699640334,
+    "rate": 1.11741781,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 38.2226
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00186120719,
+    "speed": 0.699689,
+    "rate": 1.11749554,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 20.04976
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00186208636,
+    "speed": 0.700353742,
+    "rate": 1.11855721,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 21.3728485
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.001908645,
+    "speed": 0.6998801,
+    "rate": 1.11780083,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 38.36562
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00221299,
+    "speed": 0.6996636,
+    "rate": 1.11745489,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 20.1927414
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00191470608,
+    "speed": 0.700047135,
+    "rate": 1.1180675,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 21.5159321
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00192049891,
+    "speed": 0.7000159,
+    "rate": 1.11801767,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 38.5099068
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00197675079,
+    "speed": 0.699637651,
+    "rate": 1.11741352,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 20.3369789
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.0021206215,
+    "speed": 0.700074136,
+    "rate": 1.11811066,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 21.660284
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00208167732,
+    "speed": 0.6998534,
+    "rate": 1.11775815,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 38.65686
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00192510337,
+    "speed": 0.699523,
+    "rate": 1.11723042,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 20.4838829
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00205016881,
+    "speed": 0.700067639,
+    "rate": 1.11810029,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 21.8072929
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.002056621,
+    "speed": 0.6998767,
+    "rate": 1.11779535,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 38.8019638
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.0020185858,
+    "speed": 0.6996222,
+    "rate": 1.11738884,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 20.6289368
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00192471594,
+    "speed": 0.7000779,
+    "rate": 1.11811662,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 21.9524632
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00192371011,
+    "speed": 0.700121,
+    "rate": 1.11818552,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 38.95281
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00210710987,
+    "speed": 0.6995884,
+    "rate": 1.11733484,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 20.7797356
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00170318782,
+    "speed": 0.700166941,
+    "rate": 1.11825883,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 22.103363
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00164290518,
+    "speed": 0.6998985,
+    "rate": 1.11783016,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 39.0951462
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00189537928,
+    "speed": 0.6996742,
+    "rate": 1.11747193,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 20.9220123
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00219075754,
+    "speed": 0.7002329,
+    "rate": 1.11836421,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 22.2457485
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00219906867,
+    "speed": 0.699734569,
+    "rate": 1.11756825,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 39.2446556
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00172316283,
+    "speed": 0.6997089,
+    "rate": 1.11752725,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 21.07148
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.001894623,
+    "speed": 0.700123549,
+    "rate": 1.11818957,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 22.39533
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00194975734,
+    "speed": 0.6999717,
+    "rate": 1.117947,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 39.3856125
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00222022831,
+    "speed": 0.699592948,
+    "rate": 1.11734211,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 21.2123985
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00189070776,
+    "speed": 0.7002835,
+    "rate": 1.118445,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 22.5363426
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00184516609,
+    "speed": 0.699571,
+    "rate": 1.11730707,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 39.5450554
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00186322629,
+    "speed": 0.6996515,
+    "rate": 1.11743557,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 21.3717747
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00221773982,
+    "speed": 0.7000308,
+    "rate": 1.1180414,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 22.69584
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00221224874,
+    "speed": 0.6997852,
+    "rate": 1.11764908,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 39.6989861
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00193851069,
+    "speed": 0.699642062,
+    "rate": 1.11742055,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 21.5256557
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00192401558,
+    "speed": 0.70006907,
+    "rate": 1.11810255,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 22.8498325
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00192321837,
+    "speed": 0.699868,
+    "rate": 1.1177814,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 39.8489151
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.0021549724,
+    "speed": 0.699629068,
+    "rate": 1.11739981,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 21.6755371
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00194791332,
+    "speed": 0.7000956,
+    "rate": 1.11814487,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 22.9998169
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": -0.0007093325,
+    "speed": 0.6998128,
+    "rate": 1.11769331,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 40.00295
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.001981333,
+    "speed": 0.699746549,
+    "rate": 1.11758745,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 21.8295231
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00206187367,
+    "speed": 0.7001036,
+    "rate": 1.11815763,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 23.15391
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00209881365,
+    "speed": 0.6997604,
+    "rate": 1.1176095,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 40.15853
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00187408552,
+    "speed": 0.6996943,
+    "rate": 1.117504,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 21.985054
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00203453,
+    "speed": 0.7001707,
+    "rate": 1.11826491,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 23.3095551
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00203372538,
+    "speed": 0.700215936,
+    "rate": 1.11833715,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 40.30973
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00216498226,
+    "speed": 0.699764252,
+    "rate": 1.1176157,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 22.1361446
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00190845877,
+    "speed": 0.70015043,
+    "rate": 1.11823249,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 23.4607639
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.0019277893,
+    "speed": 0.700354934,
+    "rate": 1.11855912,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 40.45149
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.002104506,
+    "speed": 0.699745834,
+    "rate": 1.11758626,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 22.27778
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00168524683,
+    "speed": 0.7000614,
+    "rate": 1.11809027,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 23.6024952
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00165373459,
+    "speed": 0.7003409,
+    "rate": 1.11853671,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 40.59397
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.001918871,
+    "speed": 0.699627936,
+    "rate": 1.117398,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 22.4201431
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00219664723,
+    "speed": 0.700158656,
+    "rate": 1.1182456,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 23.7449684
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.0022287555,
+    "speed": 0.7001693,
+    "rate": 1.11826265,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 40.7378044
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00178428739,
+    "speed": 0.699614048,
+    "rate": 1.11737585,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 22.5638313
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00197978318,
+    "speed": 0.700108469,
+    "rate": 1.11816549,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 23.8887672
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00189407915,
+    "speed": 0.700340331,
+    "rate": 1.11853576,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 40.8954
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00219255313,
+    "speed": 0.6995905,
+    "rate": 1.11733818,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 22.72129
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00184590742,
+    "speed": 0.699905157,
+    "rate": 1.11784077,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 24.0463333
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00185389817,
+    "speed": 0.700279,
+    "rate": 1.11843789,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 41.0419273
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.001885049,
+    "speed": 0.6995551,
+    "rate": 1.11728168,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 22.8676586
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00221324712,
+    "speed": 0.7001024,
+    "rate": 1.11815572,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 24.1928062
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00215955079,
+    "speed": 0.700413167,
+    "rate": 1.11865211,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 41.18373
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": -0.00276331976,
+    "speed": 0.6996297,
+    "rate": 1.11740088,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 23.0093231
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00200624764,
+    "speed": 0.7001857,
+    "rate": 1.11828887,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 24.3345871
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.001963865,
+    "speed": 0.306969941,
+    "rate": 0.490271449,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 41.3211479
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00212875754,
+    "speed": 0.699499547,
+    "rate": 1.117193,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 23.1608028
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.0019300878,
+    "speed": 0.7000311,
+    "rate": 1.11804187,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 24.48617
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00205742568,
+    "speed": 0.699694157,
+    "rate": 1.11750376,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 23.3062725
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00206184015,
+    "speed": 0.700015545,
+    "rate": 1.11801708,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 24.6317425
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00210712478,
+    "speed": 0.700334251,
+    "rate": 1.1185261,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 40.2819252
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00194492191,
+    "speed": 0.6996016,
+    "rate": 1.117356,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 23.4475117
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00216923654,
+    "speed": 0.7000971,
+    "rate": 1.11814725,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 24.77309
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00188054144,
+    "speed": 0.7003361,
+    "rate": 1.11852908,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 40.4233437
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00201139972,
+    "speed": 0.69963336,
+    "rate": 1.11740661,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 23.6118889
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.001869671,
+    "speed": 0.7001214,
+    "rate": 1.11818612,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 24.9375839
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00178023428,
+    "speed": 0.700641155,
+    "rate": 1.11901629,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 40.5879135
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.0022434853,
+    "speed": 0.6997439,
+    "rate": 1.11758327,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 23.766264
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00168067962,
+    "speed": 0.700155,
+    "rate": 1.11823988,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 25.0920677
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00221276283,
+    "speed": 0.7003269,
+    "rate": 1.11851442,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 40.7424927
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00192769989,
+    "speed": 0.6997097,
+    "rate": 1.11752856,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 23.9122524
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00222830847,
+    "speed": 0.7001421,
+    "rate": 1.11821914,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 25.2381668
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.001980126,
+    "speed": 0.700560033,
+    "rate": 1.11888671,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 40.8886757
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.001650814,
+    "speed": 0.699670255,
+    "rate": 1.11746562,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 24.094265
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00191668421,
+    "speed": 0.699956536,
+    "rate": 1.11792278,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 25.4203186
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.0017231144,
+    "speed": 0.700685143,
+    "rate": 1.1190865,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 41.0709
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00223080069,
+    "speed": 0.6995918,
+    "rate": 1.11734033,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 24.2362156
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00180764869,
+    "speed": 0.699989,
+    "rate": 1.11797476,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 25.5623569
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00222032145,
+    "speed": 0.700459659,
+    "rate": 1.11872637,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 41.2130356
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00193005055,
+    "speed": 0.6994787,
+    "rate": 1.11715961,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 24.38361
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00222089887,
+    "speed": 0.7001444,
+    "rate": 1.11822283,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 25.7098522
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.0019932203,
+    "speed": 0.7008916,
+    "rate": 1.11941624,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 41.36062
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00193810835,
+    "speed": 0.699569941,
+    "rate": 1.1173054,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 24.5298824
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00195036083,
+    "speed": 0.700121343,
+    "rate": 1.118186,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 25.8562431
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00192841142,
+    "speed": 0.700470567,
+    "rate": 1.11874378,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 41.5070877
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.002150368,
+    "speed": 0.6995018,
+    "rate": 1.11719656,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 24.6776772
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": -0.0014494583,
+    "speed": 0.7002643,
+    "rate": 1.11841428,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 26.0041389
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00206857547,
+    "speed": 0.700305045,
+    "rate": 1.11847949,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 41.65506
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00194636732,
+    "speed": 0.6996037,
+    "rate": 1.11735928,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 24.85563
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.002155006,
+    "speed": 0.7000959,
+    "rate": 1.11814535,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 26.1822262
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00202512741,
+    "speed": 0.700636566,
+    "rate": 1.1190089,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 41.83324
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": -0.002016265,
+    "speed": 0.6994986,
+    "rate": 1.11719143,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 25.0053387
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.002007138,
+    "speed": 0.7000889,
+    "rate": 1.11813426,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 26.3320465
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00187981874,
+    "speed": 0.7002411,
+    "rate": 1.11837733,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 41.98315
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00211642683,
+    "speed": 0.6997191,
+    "rate": 1.11754358,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 25.1599426
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00193125382,
+    "speed": 0.700201035,
+    "rate": 1.11831331,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 26.48676
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.002216611,
+    "speed": 0.700475752,
+    "rate": 1.11875212,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 42.1379433
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.002050154,
+    "speed": 0.699617147,
+    "rate": 1.11738074,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 25.30738
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.0021174103,
+    "speed": 0.700199366,
+    "rate": 1.11831069,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 26.63431
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00210120529,
+    "speed": 0.700604558,
+    "rate": 1.11895776,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 42.2855568
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00191383064,
+    "speed": 0.699587345,
+    "rate": 1.11733317,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 25.465126
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00207958743,
+    "speed": 0.7002337,
+    "rate": 1.11836553,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 26.7921734
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00194492936,
+    "speed": 0.700571656,
+    "rate": 1.11890531,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 42.443512
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.0018408075,
+    "speed": 0.6996584,
+    "rate": 1.11744666,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 25.6077232
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00184888765,
+    "speed": 0.7002563,
+    "rate": 1.11840153,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 26.9348736
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00183308125,
+    "speed": 0.700368643,
+    "rate": 1.118581,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 42.5862961
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.002154164,
+    "speed": 0.6996662,
+    "rate": 1.11745918,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 25.7494373
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.0017638281,
+    "speed": 0.700059831,
+    "rate": 1.11808777,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 27.0766926
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00221801549,
+    "speed": 0.7005493,
+    "rate": 1.11886954,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 42.72818
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00188943,
+    "speed": 0.6995577,
+    "rate": 1.11728585,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 25.89598
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00219326466,
+    "speed": 0.7002786,
+    "rate": 1.11843717,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 27.223341
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00186649337,
+    "speed": 0.7005218,
+    "rate": 1.11882567,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 42.87492
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00194060057,
+    "speed": 0.6997513,
+    "rate": 1.11759508,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 26.0553417
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00192210078,
+    "speed": 0.700185657,
+    "rate": 1.11828876,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 27.382803
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00190564618,
+    "speed": 0.700263143,
+    "rate": 1.11841249,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 43.03449
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.0022184737,
+    "speed": 0.699475467,
+    "rate": 1.11715448,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 26.2066212
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00190723687,
+    "speed": 0.7003198,
+    "rate": 1.11850309,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 27.5341873
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.002169516,
+    "speed": 0.7006383,
+    "rate": 1.11901164,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 43.1859245
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00197510049,
+    "speed": 0.6995217,
+    "rate": 1.11722839,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 26.3590736
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00217417628,
+    "speed": 0.7006878,
+    "rate": 1.1190908,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 27.6868343
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00196054578,
+    "speed": 0.700383067,
+    "rate": 1.11860406,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 43.33858
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00192246586,
+    "speed": 0.6996418,
+    "rate": 1.1174202,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 26.509201
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00197417662,
+    "speed": 0.700839937,
+    "rate": 1.11933374,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 27.8372116
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.001938004,
+    "speed": 0.700317264,
+    "rate": 1.11849892,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 43.4888954
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00206548721,
+    "speed": 0.6997323,
+    "rate": 1.11756468,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 26.654604
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.0018809922,
+    "speed": 0.700856149,
+    "rate": 1.11935961,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 27.9828548
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00212178379,
+    "speed": 0.700418949,
+    "rate": 1.1186614,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 43.63448
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.001960978,
+    "speed": 0.6995878,
+    "rate": 1.11733389,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 26.8230228
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.0020583272,
+    "speed": 0.7007448,
+    "rate": 1.11918175,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 28.1515656
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.002057422,
+    "speed": 0.700503945,
+    "rate": 1.11879706,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 43.80311
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00191291422,
+    "speed": 0.6997136,
+    "rate": 1.11753476,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 26.9645615
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00207482651,
+    "speed": 0.7008221,
+    "rate": 1.11930525,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 28.2933674
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.001957897,
+    "speed": 0.700673759,
+    "rate": 1.11906826,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 43.944828
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00202645,
+    "speed": 0.6996549,
+    "rate": 1.117441,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 27.1193027
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00194071978,
+    "speed": 0.7005983,
+    "rate": 1.11894774,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 28.4483624
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00164773315,
+    "speed": 0.7006983,
+    "rate": 1.11910748,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 44.09977
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00223716348,
+    "speed": 0.6997757,
+    "rate": 1.11763394,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 27.2670956
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00163638592,
+    "speed": 0.7008731,
+    "rate": 1.11938667,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 28.5964012
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.002172824,
+    "speed": 0.7004766,
+    "rate": 1.11875343,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 44.2477531
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00187775493,
+    "speed": 0.699620962,
+    "rate": 1.11738682,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 27.4235954
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00219912082,
+    "speed": 0.700681269,
+    "rate": 1.11908031,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 28.7531681
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.001874987,
+    "speed": 0.7004151,
+    "rate": 1.1186552,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 44.4044533
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.001856327,
+    "speed": 0.6997101,
+    "rate": 1.11752915,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 27.5807152
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.0019126609,
+    "speed": 0.7010577,
+    "rate": 1.11968148,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 28.910553
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.0018176809,
+    "speed": 0.700526237,
+    "rate": 1.11883271,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 44.5617828
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.002211541,
+    "speed": 0.699573755,
+    "rate": 1.11731148,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 27.72685
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.001914382,
+    "speed": 0.7008207,
+    "rate": 1.119303,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 29.05694
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00221981853,
+    "speed": 0.7002904,
+    "rate": 1.118456,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 44.7081032
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00193244219,
+    "speed": 0.6996796,
+    "rate": 1.11748052,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 27.89193
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00218620151,
+    "speed": 0.700754642,
+    "rate": 1.11919749,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 29.2223034
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00186270848,
+    "speed": 0.7007846,
+    "rate": 1.11924541,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 44.8733826
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00188634545,
+    "speed": 0.6996562,
+    "rate": 1.11744308,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 28.0368824
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00188620389,
+    "speed": 0.7007114,
+    "rate": 1.11912847,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 29.3674965
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": -0.000387981534,
+    "speed": 0.700255454,
+    "rate": 1.11840022,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 45.01852
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.0022021234,
+    "speed": 0.6996986,
+    "rate": 1.11751091,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 28.1912251
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00192511454,
+    "speed": 0.701080859,
+    "rate": 1.11971855,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 29.52211
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00216599926,
+    "speed": 0.7006622,
+    "rate": 1.11904991,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 45.1730461
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00194270164,
+    "speed": 0.699583769,
+    "rate": 1.11732745,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 28.3410988
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00217143074,
+    "speed": 0.7006843,
+    "rate": 1.11908519,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 29.6722374
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.001959525,
+    "speed": 0.7006211,
+    "rate": 1.11898422,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 45.32312
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00192723423,
+    "speed": 0.6996221,
+    "rate": 1.11738873,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 28.50728
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.0019595027,
+    "speed": 0.7008018,
+    "rate": 1.11927283,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 29.8387012
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00193960965,
+    "speed": 0.700812,
+    "rate": 1.119289,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 45.48949
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00205868855,
+    "speed": 0.6996172,
+    "rate": 1.11738086,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 28.6511879
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00188075006,
+    "speed": 0.7009217,
+    "rate": 1.11946428,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 29.98286
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00209973752,
+    "speed": 0.700894058,
+    "rate": 1.11942017,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 45.63358
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00208126381,
+    "speed": 0.699582,
+    "rate": 1.11732459,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 28.7915668
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00198999047,
+    "speed": 0.701049,
+    "rate": 1.11966753,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 30.12349
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00215475634,
+    "speed": 0.700342834,
+    "rate": 1.11853981,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 45.77418
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00195756927,
+    "speed": 0.699537635,
+    "rate": 1.11725378,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 28.9448223
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.002115082,
+    "speed": 0.7007198,
+    "rate": 1.11914182,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 30.2770138
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00184644759,
+    "speed": 0.70042336,
+    "rate": 1.11866844,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 45.9276123
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.0019550994,
+    "speed": 0.6996502,
+    "rate": 1.11743355,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 29.11022
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00193303451,
+    "speed": 0.700827956,
+    "rate": 1.11931455,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 30.4427032
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00166325644,
+    "speed": 0.700474441,
+    "rate": 1.11875,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 46.09323
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00223945826,
+    "speed": 0.6996863,
+    "rate": 1.11749125,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 29.2566414
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00173910707,
+    "speed": 0.700927258,
+    "rate": 1.11947322,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 30.58937
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00222380459,
+    "speed": 0.7002186,
+    "rate": 1.11834145,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 46.2398338
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00190306827,
+    "speed": 0.69963,
+    "rate": 1.11740136,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 29.4093113
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00221342221,
+    "speed": 0.7008448,
+    "rate": 1.11934149,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 30.7423038
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00192184374,
+    "speed": 0.7006289,
+    "rate": 1.11899662,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 46.3926926
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.0018103011,
+    "speed": 0.6995749,
+    "rate": 1.11731327,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 29.5622234
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00189330056,
+    "speed": 0.700942,
+    "rate": 1.1194967,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 30.8954678
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00184541568,
+    "speed": 0.700735867,
+    "rate": 1.11916757,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 46.54579
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00220117345,
+    "speed": 0.699669063,
+    "rate": 1.11746371,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 29.7197666
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00190172344,
+    "speed": 0.7006947,
+    "rate": 1.11910176,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 31.0532761
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00221450254,
+    "speed": 0.700425148,
+    "rate": 1.1186713,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 46.703537
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00186724216,
+    "speed": 0.6995982,
+    "rate": 1.11735046,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 29.8751373
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00222031027,
+    "speed": 0.7004814,
+    "rate": 1.11876106,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 31.2089233
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00197513029,
+    "speed": 0.700636,
+    "rate": 1.11900806,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 46.8591042
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.0007833205,
+    "speed": 0.6996268,
+    "rate": 1.11739624,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 30.0217457
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.001946371,
+    "speed": 0.7001258,
+    "rate": 1.11819315,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 31.3556843
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": -0.00222066045,
+    "speed": 0.7005383,
+    "rate": 1.1188519,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 47.0058937
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.0021500513,
+    "speed": 0.699516535,
+    "rate": 1.11722,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 30.1792755
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00191521645,
+    "speed": 0.7003721,
+    "rate": 1.11858654,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 31.5133381
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00217401236,
+    "speed": 0.7007256,
+    "rate": 1.11915112,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 47.1636162
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00195955485,
+    "speed": 0.6995746,
+    "rate": 1.11731279,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 30.32387
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.002092693,
+    "speed": 0.7002643,
+    "rate": 1.11841428,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 31.6580524
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00205721334,
+    "speed": 0.6110281,
+    "rate": 0.975892365,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 47.3005867
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00192561,
+    "speed": 0.69961834,
+    "rate": 1.11738265,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 30.4842014
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.0019745864,
+    "speed": 0.7001177,
+    "rate": 1.11818027,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 31.8185043
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00192944333,
+    "speed": 0.6893737,
+    "rate": 1.10102057,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 47.4511032
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00224279985,
+    "speed": 0.699664533,
+    "rate": 1.11745644,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 30.6388035
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.001944568,
+    "speed": 0.700408041,
+    "rate": 1.11864388,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 31.9732285
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00173717737,
+    "speed": 0.6990883,
+    "rate": 1.11653614,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 47.6047058
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00210711733,
+    "speed": 0.6997623,
+    "rate": 1.1176126,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 30.78055
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.002066195,
+    "speed": 0.70010525,
+    "rate": 1.11816037,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 32.1151
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.002184853,
+    "speed": 0.7003852,
+    "rate": 1.11860752,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 47.74646
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00184756145,
+    "speed": 0.699641943,
+    "rate": 1.11742032,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 30.9344826
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00221769139,
+    "speed": 0.7001273,
+    "rate": 1.11819553,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 32.2691536
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00187086314,
+    "speed": 0.700315654,
+    "rate": 1.11849642,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 47.9005623
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00184237584,
+    "speed": 0.6996615,
+    "rate": 1.11745155,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 31.0802383
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00195302814,
+    "speed": 0.700119,
+    "rate": 1.1181823,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 32.41503
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.001846429,
+    "speed": 0.700625241,
+    "rate": 1.11899078,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 48.04648
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00223179162,
+    "speed": 0.6996377,
+    "rate": 1.11741364,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 31.2349548
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00172536075,
+    "speed": 0.7004381,
+    "rate": 1.11869192,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 32.5698433
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00221279636,
+    "speed": 0.7001949,
+    "rate": 1.11830354,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 48.2013969
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00187647715,
+    "speed": 0.699589,
+    "rate": 1.1173358,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 31.398201
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00223007426,
+    "speed": 0.7000303,
+    "rate": 1.11804068,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 32.73323
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00192034245,
+    "speed": 0.7004428,
+    "rate": 1.11869943,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 48.3648453
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00187757611,
+    "speed": 0.6996767,
+    "rate": 1.11747587,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 31.5381184
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00186289474,
+    "speed": 0.7000642,
+    "rate": 1.1180948,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 32.8732567
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00193513185,
+    "speed": 0.7006017,
+    "rate": 1.11895323,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 48.5049324
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.0021500513,
+    "speed": 0.699525237,
+    "rate": 1.117234,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 31.6784077
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": -0.00208322331,
+    "speed": 0.7001062,
+    "rate": 1.11816192,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 33.0136642
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00210270286,
+    "speed": 0.7003558,
+    "rate": 1.11856055,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 48.6453972
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00197481364,
+    "speed": 0.699669957,
+    "rate": 1.11746514,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 31.8184757
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00206248835,
+    "speed": 0.7002019,
+    "rate": 1.11831474,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 33.1538429
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00210051984,
+    "speed": 0.700424254,
+    "rate": 1.11866987,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 48.78564
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00191061944,
+    "speed": 0.699671865,
+    "rate": 1.11746812,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 31.963501
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00205897167,
+    "speed": 0.700005,
+    "rate": 1.11800027,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 33.2989845
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.001838211,
+    "speed": 0.700737238,
+    "rate": 1.11916971,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 48.9308548
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00207543,
+    "speed": 0.699595869,
+    "rate": 1.11734676,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 32.1167755
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00192443281,
+    "speed": 0.7001461,
+    "rate": 1.11822557,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 33.4523964
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00190755725,
+    "speed": 0.700394869,
+    "rate": 1.1186229,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 49.0843277
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00226029754,
+    "speed": 0.699712038,
+    "rate": 1.11753237,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 32.26231
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00163654611,
+    "speed": 0.700169146,
+    "rate": 1.11826241,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 33.5980453
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.002223894,
+    "speed": 0.700406551,
+    "rate": 1.1186415,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 49.2300453
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00193185359,
+    "speed": 0.699524343,
+    "rate": 1.11723256,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 32.4191971
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.002222851,
+    "speed": 0.699979365,
+    "rate": 1.11795926,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 33.75507
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.001964666,
+    "speed": 0.7003151,
+    "rate": 1.11849546,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 49.387104
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00172623992,
+    "speed": 0.699552655,
+    "rate": 1.11727774,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 32.569725
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00188045949,
+    "speed": 0.700141132,
+    "rate": 1.11821759,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 33.90571
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00187978148,
+    "speed": 0.7002973,
+    "rate": 1.11846709,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 49.5378227
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00222027674,
+    "speed": 0.699625969,
+    "rate": 1.1173948,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 32.71263
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00185379386,
+    "speed": 0.7000583,
+    "rate": 1.11808527,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 34.0487251
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00215188414,
+    "speed": 0.7004941,
+    "rate": 1.11878145,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 49.6808968
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00193407759,
+    "speed": 0.6996843,
+    "rate": 1.117488,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 32.853302
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00218999013,
+    "speed": 0.700119,
+    "rate": 1.1181823,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 34.18951
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00196270645,
+    "speed": 0.7002595,
+    "rate": 1.11840665,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 49.8217354
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00194463879,
+    "speed": 0.6095279,
+    "rate": 0.9734964,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 32.99959
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00193227455,
+    "speed": 0.7000633,
+    "rate": 1.11809337,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 34.34321
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.001926139,
+    "speed": 0.7005684,
+    "rate": 1.11890006,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 49.9754944
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.002182044,
+    "speed": 0.6868793,
+    "rate": 1.09703672,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 33.1411972
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00195195153,
+    "speed": 0.7002379,
+    "rate": 1.1183722,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 34.4946938
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00200022757,
+    "speed": 0.700381458,
+    "rate": 1.11860144,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 50.12706
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00206118822,
+    "speed": 0.698058069,
+    "rate": 1.11489069,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 33.2981033
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00205997,
+    "speed": 0.7002062,
+    "rate": 1.11832166,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 34.65307
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00210054964,
+    "speed": 0.7004936,
+    "rate": 1.11878049,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 50.28553
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00191472471,
+    "speed": 0.6994397,
+    "rate": 1.11709738,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 33.45568
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00202451274,
+    "speed": 0.7002926,
+    "rate": 1.11845958,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 34.8109474
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00194403529,
+    "speed": 0.7005041,
+    "rate": 1.11879742,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 50.4434547
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00198402256,
+    "speed": 0.6997098,
+    "rate": 1.11752868,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 33.61077
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00191745162,
+    "speed": 0.7003831,
+    "rate": 1.11860418,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 34.96615
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00163955986,
+    "speed": 0.7004588,
+    "rate": 1.11872506,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 50.5987434
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00222964957,
+    "speed": 0.6997892,
+    "rate": 1.11765563,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 33.7679253
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.001990296,
+    "speed": 0.700274944,
+    "rate": 1.11843133,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 35.1234131
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": -0.137765586,
+    "speed": 0.700306654,
+    "rate": 1.118482,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 50.7560844
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.001950115,
+    "speed": 0.699726641,
+    "rate": 1.11755562,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 33.9178848
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00216461346,
+    "speed": 0.700314343,
+    "rate": 1.11849427,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 35.27347
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00188334286,
+    "speed": 0.7003326,
+    "rate": 1.11852336,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 50.9061966
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00184824318,
+    "speed": 0.699729145,
+    "rate": 1.11755967,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 34.0804672
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00185805932,
+    "speed": 0.700469553,
+    "rate": 1.11874223,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 35.4361725
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.001729846,
+    "speed": 0.700726867,
+    "rate": 1.11915314,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 51.06895
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00222588331,
+    "speed": 0.6996543,
+    "rate": 1.1174401,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 34.23077
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.0018234849,
+    "speed": 0.7001674,
+    "rate": 1.11825967,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 35.58657
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.002202496,
+    "speed": 0.7004582,
+    "rate": 1.11872411,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 51.2194138
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.001862511,
+    "speed": 0.6997353,
+    "rate": 1.11756945,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 34.3725052
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.002218105,
+    "speed": 0.700143754,
+    "rate": 1.11822188,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 35.72839
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.0019941628,
+    "speed": 0.7003624,
+    "rate": 1.118571,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 51.3613052
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00192980468,
+    "speed": 0.699743867,
+    "rate": 1.11758316,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 34.5234528
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00189295411,
+    "speed": 0.7003018,
+    "rate": 1.11847425,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 35.8794479
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.001917243,
+    "speed": 0.7001881,
+    "rate": 1.11829269,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 51.5124245
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00215832144,
+    "speed": 0.6996524,
+    "rate": 1.117437,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 34.6745377
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00193304569,
+    "speed": 0.700038254,
+    "rate": 1.11805332,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 36.03063
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.002175197,
+    "speed": 0.7005081,
+    "rate": 1.11880374,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 51.66366
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.002014108,
+    "speed": 0.699694037,
+    "rate": 1.11750352,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 34.834095
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00219542533,
+    "speed": 0.7002778,
+    "rate": 1.118436,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 36.19029
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00196054578,
+    "speed": 0.700383365,
+    "rate": 1.11860454,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 51.8233833
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00187768787,
+    "speed": 0.699703634,
+    "rate": 1.1175189,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 34.9837265
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00194909424,
+    "speed": 0.700207233,
+    "rate": 1.11832321,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 36.3400345
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00194612145,
+    "speed": 0.7006436,
+    "rate": 1.1190201,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 51.9731827
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00207296014,
+    "speed": 0.6997422,
+    "rate": 1.11758053,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 35.13228
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00193710625,
+    "speed": 0.700424969,
+    "rate": 1.118671,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 36.48867
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00199702382,
+    "speed": 0.7004864,
+    "rate": 1.11876917,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 52.1219
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00213950127,
+    "speed": 0.699749053,
+    "rate": 1.1175915,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 35.275238
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00206207484,
+    "speed": 0.70005697,
+    "rate": 1.11808324,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 36.6317329
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00225187838,
+    "speed": 0.70049876,
+    "rate": 1.11878884,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 52.265
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00186354667,
+    "speed": 0.6995941,
+    "rate": 1.1173439,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 35.4251
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.0021068193,
+    "speed": 0.700144768,
+    "rate": 1.11822343,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 36.7816734
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00195249915,
+    "speed": 0.700464249,
+    "rate": 1.11873376,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 52.41502
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.141725779,
+    "speed": 0.699741662,
+    "rate": 1.11757958,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 35.5726929
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.001839824,
+    "speed": 0.700056732,
+    "rate": 1.11808288,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 36.9293861
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00180120766,
+    "speed": 0.7006972,
+    "rate": 1.1191057,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 52.56277
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.0022212863,
+    "speed": 0.6996861,
+    "rate": 1.11749089,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 35.72921
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00172261894,
+    "speed": 0.6667996,
+    "rate": 1.0649668,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 37.0714645
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00220245123,
+    "speed": 0.7005148,
+    "rate": 1.11881447,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 52.7194672
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00195430219,
+    "speed": 0.699682653,
+    "rate": 1.1174854,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 35.886055
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.0022008568,
+    "speed": 0.695402265,
+    "rate": 1.110649,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 37.2246933
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00187341869,
+    "speed": 0.7005962,
+    "rate": 1.11894453,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 52.8764648
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.001845479,
+    "speed": 0.699704647,
+    "rate": 1.11752057,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 36.0462646
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00193799287,
+    "speed": 0.6990115,
+    "rate": 1.11641347,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 37.3844147
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00188699365,
+    "speed": 0.700506866,
+    "rate": 1.11880171,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 53.0368576
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00222122669,
+    "speed": 0.6997205,
+    "rate": 1.11754584,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 36.19392
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.0019239448,
+    "speed": 0.6995779,
+    "rate": 1.11731815,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 37.5319977
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00216376781,
+    "speed": 0.700372,
+    "rate": 1.1185863,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 53.1846848
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00193049014,
+    "speed": 0.6997524,
+    "rate": 1.11759675,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 36.3524666
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00219707564,
+    "speed": 0.699604452,
+    "rate": 1.11736047,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 37.6905251
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00193154812,
+    "speed": 0.699995458,
+    "rate": 1.117985,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 53.34336
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00194987655,
+    "speed": 0.6995854,
+    "rate": 1.11733007,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 36.4935379
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00200170651,
+    "speed": 0.699618638,
+    "rate": 1.11738312,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 37.83158
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00192646682,
+    "speed": 0.700113952,
+    "rate": 1.1181742,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 53.48452
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00213712454,
+    "speed": 0.6996211,
+    "rate": 1.117387,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 36.6351357
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00194590539,
+    "speed": 0.6996081,
+    "rate": 1.11736631,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 37.973175
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00199384987,
+    "speed": 0.6996991,
+    "rate": 1.11751163,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 53.6262054
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00210486352,
+    "speed": 0.699742,
+    "rate": 1.11758018,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 36.7782669
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00208666176,
+    "speed": 0.699530661,
+    "rate": 1.11724269,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 38.1163025
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.002215445,
+    "speed": 0.7003161,
+    "rate": 1.118497,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 53.7693977
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.001881823,
+    "speed": 0.6995833,
+    "rate": 1.11732674,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 36.9232063
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00226036459,
+    "speed": 0.699628055,
+    "rate": 1.11739814,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 38.26124
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00194732845,
+    "speed": 0.700218558,
+    "rate": 1.11834133,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 53.9144363
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00174766779,
+    "speed": 0.699653149,
+    "rate": 1.11743832,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 37.0755348
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.00193863362,
+    "speed": 0.6994783,
+    "rate": 1.117159,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 38.4135551
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00174671412,
+    "speed": 0.69997853,
+    "rate": 1.117958,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 54.0668564
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 2",
+    "gap": 0.00220155716,
+    "speed": 0.6996726,
+    "rate": 1.11746931,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 37.22473
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "gap": 0.001801528,
+    "speed": 0.699700356,
+    "rate": 1.11751366,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 38.56274
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "gap": 0.00221508741,
+    "speed": 0.700124,
+    "rate": 1.11819029,
+    "drive1": 0.0,
+    "drive2": 0.0,
+    "phase": 54.21613
+  }
+]

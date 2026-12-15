@@ -1,0 +1,17 @@
+using System;using System.Linq;using System.Collections.Generic;using UnityEngine;using UnityEditor;using UnityEditor.SceneManagement;
+namespace DivingInBangkok.EditorTools {public static partial class BangkokV5City {
+static void RecoverSurfaceState(){
+city=GameObject.Find("_World/MapRoot/Bangkok V5 City").transform;roadRoot=city.Find("Surface Roads");graphRoot=city.Find("Navigation");markRoot=city.Find("Lane Markings");lightsRoot=city.Find("World Lights");roadGraph=UnityEngine.Object.FindFirstObjectByType<RoadGraph>();graphSO=new SerializedObject(roadGraph);js.Clear();ss.Clear();
+var world=city.parent;asphalt=world.Find("Roads").GetComponentInChildren<Renderer>().sharedMaterial;walk=world.Find("Sidewalks").GetComponentInChildren<Renderer>().sharedMaterial;paint=Mat("V5 Lane White",new Color(.82f,.83f,.77f));concrete=Mat("V5 Bridge Concrete",new Color(.45f,.46f,.43f));
+Action<float,float,bool> add=(x,z,old)=>{var p=new Vector3(x,0,z);if(z==446&&x>=442&&x<=624)p.z+=x==442?20:x==532?36:24;var j=new J{p=p,old=old,radius=old?8.4f:14};js[new Vector2(x,z)]=j;for(int arm=0;arm<4;arm++){foreach(float lane in new[]{2.5f,2.85f,5.25f,8.75f}){var left=Vector3.Cross(D[arm],Vector3.up);if(!j.ins[arm])j.ins[arm]=Existing(p+D[arm]*j.radius-left*lane);if(!j.outs[arm])j.outs[arm]=Existing(p+D[arm]*j.radius+left*lane);}}j.signal=UnityEngine.Object.FindObjectsByType<IntersectionController>(FindObjectsSortMode.None).FirstOrDefault(s=>(s.transform.position-p).sqrMagnitude<.01f);};
+for(int z=0;z<CZ.Length;z++)for(int x=0;x<CX.Length;x++)add(CX[x],CZ[z],x==0&&(z==2||z==3||z==4));
+foreach(float x in new[]{-48f,48f,150f})foreach(float z in new[]{352f,446f,552f})add(x,z,z==352);add(204,102,true);
+foreach(var filter in roadRoot.GetComponentsInChildren<MeshFilter>()){if(filter.name!="Surface avenue")continue;var v=filter.sharedMesh.vertices;var center=new List<Vector3>();for(int i=0;i<v.Length;i+=2)center.Add((v[i]+v[i+1])*.5f);var a=js.Values.OrderBy(j=>(j.p-center[0]).sqrMagnitude).First();var b=js.Values.OrderBy(j=>(j.p-center.Last()).sqrMagnitude).First();var dir=center[1]-center[0];int arm=Mathf.Abs(dir.x)>Mathf.Abs(dir.z)?(dir.x>0?1:3):(dir.z>0?0:2);int back=(arm+2)%4;if(!a.outs[arm]||!b.ins[back])throw new Exception("Recover missing port "+a.p+" to "+b.p);
+float lane=(a.outs[arm].position-center[0]).magnitude;var f=Offset(center,lane);f[0]=a.outs[arm].position;f[f.Count-1]=b.ins[back].position;var r=Offset(center,-lane);r.Reverse();r[0]=b.outs[back].position;r[r.Count-1]=a.ins[arm].position;ss.Add(new S{a=a,b=b,arm=arm,width=(v[1]-v[0]).magnitude,center=center,forward=f,reverse=r});}
+}
+public static void FinishSurfaceRecovery(){
+RecoverSurfaceState();var partial=city.Find("District Traffic Routes");if(partial)UnityEngine.Object.DestroyImmediate(partial.gameObject);TrafficLoops();WeatherRoads();
+if(!city.Find("Northern Construction Boundary")){
+Cube("Northern Construction Boundary",new Vector3(351,.5f,567),new Vector3(818,1.2f,1.5f),concrete,city);Cube("Eastern Closure",new Vector3(759,.5f,255),new Vector3(1.5f,1.2f,626),concrete,city);Cube("Southern Closure",new Vector3(486,.5f,-57),new Vector3(548,1.2f,1.5f),concrete,city);Cube("Western Boundary",new Vector3(-57,.5f,311),new Vector3(1.5f,1.2f,514),concrete,city);}
+AssetDatabase.SaveAssets();EditorSceneManager.MarkSceneDirty(UnityEngine.SceneManagement.SceneManager.GetActiveScene());EditorSceneManager.SaveScene(UnityEngine.SceneManagement.SceneManager.GetActiveScene());Debug.Log("V5 surface recovery saved: "+ss.Count+" segments.");}
+}}

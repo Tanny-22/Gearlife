@@ -1,0 +1,191 @@
+{
+  "stages_A_to_C": [
+    {
+      "frame": 1,
+      "max_joint_error_m": 5.106817639890985e-06,
+      "max_rotation_error_deg": 0
+    },
+    {
+      "frame": 2,
+      "max_joint_error_m": 1.0946016116265629e-06,
+      "max_rotation_error_deg": 0
+    },
+    {
+      "frame": 3,
+      "max_joint_error_m": 6.061975704984656e-06,
+      "max_rotation_error_deg": 0
+    },
+    {
+      "frame": 4,
+      "max_joint_error_m": 5.912537141209376e-06,
+      "max_rotation_error_deg": 0
+    },
+    {
+      "frame": 5,
+      "max_joint_error_m": 4.217657542787272e-06,
+      "max_rotation_error_deg": 0
+    },
+    {
+      "frame": 6,
+      "max_joint_error_m": 1.336065900374513e-05,
+      "max_rotation_error_deg": 0
+    },
+    {
+      "frame": 7,
+      "max_joint_error_m": 1.501345788793981e-05,
+      "max_rotation_error_deg": 0
+    },
+    {
+      "frame": 8,
+      "max_joint_error_m": 6.7446435508711475e-06,
+      "max_rotation_error_deg": 0
+    },
+    {
+      "frame": 9,
+      "max_joint_error_m": 1.5889474120265427e-05,
+      "max_rotation_error_deg": 0
+    },
+    {
+      "frame": 10,
+      "max_joint_error_m": 5.772757734645103e-07,
+      "max_rotation_error_deg": 0
+    },
+    {
+      "frame": 11,
+      "max_joint_error_m": 2.1232009038020697e-05,
+      "max_rotation_error_deg": 0
+    },
+    {
+      "frame": 12,
+      "max_joint_error_m": 1.1803916212359006e-05,
+      "max_rotation_error_deg": 0
+    },
+    {
+      "frame": 13,
+      "max_joint_error_m": 1.2389231415698454e-05,
+      "max_rotation_error_deg": 0
+    },
+    {
+      "frame": 14,
+      "max_joint_error_m": 9.156639275394211e-07,
+      "max_rotation_error_deg": 0
+    },
+    {
+      "frame": 15,
+      "max_joint_error_m": 2.3375476784755434e-06,
+      "max_rotation_error_deg": 0
+    },
+    {
+      "frame": 16,
+      "max_joint_error_m": 6.1201860687882405e-06,
+      "max_rotation_error_deg": 0
+    },
+    {
+      "frame": 17,
+      "max_joint_error_m": 2.2911110779660972e-06,
+      "max_rotation_error_deg": 0
+    },
+    {
+      "frame": 18,
+      "max_joint_error_m": 4.963428942961438e-06,
+      "max_rotation_error_deg": 0
+    },
+    {
+      "frame": 19,
+      "max_joint_error_m": 3.1284149747117485e-06,
+      "max_rotation_error_deg": 0
+    },
+    {
+      "frame": 20,
+      "max_joint_error_m": 2.9593814925765006e-06,
+      "max_rotation_error_deg": 0
+    },
+    {
+      "frame": 21,
+      "max_joint_error_m": 3.3344074389548436e-06,
+      "max_rotation_error_deg": 0
+    },
+    {
+      "frame": 22,
+      "max_joint_error_m": 7.274995993606877e-06,
+      "max_rotation_error_deg": 0
+    },
+    {
+      "frame": 23,
+      "max_joint_error_m": 3.992472992179411e-06,
+      "max_rotation_error_deg": 0
+    },
+    {
+      "frame": 24,
+      "max_joint_error_m": 8.245945012135826e-07,
+      "max_rotation_error_deg": 0
+    },
+    {
+      "frame": 25,
+      "max_joint_error_m": 8.671496356388525e-06,
+      "max_rotation_error_deg": 0
+    },
+    {
+      "frame": 26,
+      "max_joint_error_m": 1.478831163016561e-05,
+      "max_rotation_error_deg": 0
+    },
+    {
+      "frame": 27,
+      "max_joint_error_m": 1.5047819418608577e-05,
+      "max_rotation_error_deg": 0
+    },
+    {
+      "frame": 28,
+      "max_joint_error_m": 7.209760191084709e-07,
+      "max_rotation_error_deg": 0
+    },
+    {
+      "frame": 29,
+      "max_joint_error_m": 3.159070861833518e-05,
+      "max_rotation_error_deg": 0
+    },
+    {
+      "frame": 30,
+      "max_joint_error_m": 6.990623132097438e-06,
+      "max_rotation_error_deg": 0
+    },
+    {
+      "frame": 31,
+      "max_joint_error_m": 8.711967956014785e-06,
+      "max_rotation_error_deg": 0
+    },
+    {
+      "frame": 32,
+      "max_joint_error_m": 6.437971056405848e-06,
+      "max_rotation_error_deg": 0
+    },
+    {
+      "frame": 33,
+      "max_joint_error_m": 4.450824102999205e-06,
+      "max_rotation_error_deg": 0
+    },
+    {
+      "frame": 34,
+      "max_joint_error_m": 9.703345098160252e-06,
+      "max_rotation_error_deg": 0
+    },
+    {
+      "frame": 35,
+      "max_joint_error_m": 5.712866281149425e-06,
+      "max_rotation_error_deg": 0
+    },
+    {
+      "frame": 36,
+      "max_joint_error_m": 3.749541697542125e-06,
+      "max_rotation_error_deg": 0
+    },
+    {
+      "frame": 37,
+      "max_joint_error_m": 5.106817639890985e-06,
+      "max_rotation_error_deg": 0
+    }
+  ],
+  "max_joint_error_m": 3.159070861833518e-05,
+  "max_rotation_error_deg": 0
+}

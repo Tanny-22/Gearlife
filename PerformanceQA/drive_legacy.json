@@ -1,0 +1,28 @@
+{
+  "scenario": "drive_legacy",
+  "n": 453,
+  "fps": 7.5523482264596575,
+  "avgMs": 132.40914878587023,
+  "p95": 137.02390000071318,
+  "p99": 140.49740000064048,
+  "onePercentLow": 2.8107067690788252,
+  "gpu": 118.26892517439295,
+  "main": 128.06734525386315,
+  "render": 3.6154286975717413,
+  "counters": [
+    4394.5496688741723,
+    26335.192052980132,
+    1114952645.147903,
+    132398494.03973509,
+    942439.412803532,
+    2732935370.9690948
+  ],
+  "weather": "Clear",
+  "time": 13.0,
+  "width": 3840,
+  "height": 2160,
+  "traffic": 16,
+  "travelMetres": 167.328827,
+  "peakMetresPerSecond": 8.003882,
+  "routeStatus": "drive_legacy: PASS Reached destination metres=163.8 seconds=32.8 maxY=0.51 deviation=15.56 position=(23.82, 0.43, -6.74)"
+}

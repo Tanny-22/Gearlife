@@ -1,0 +1,520 @@
+[
+  {
+    "stage": "D AnimationMode preview",
+    "frame": 1,
+    "error": 0.193833873,
+    "worst": "Foot.R",
+    "foot": "(-0.05826, 0.07302, 0.22676)"
+  },
+  {
+    "stage": "D AnimationMode preview",
+    "frame": 2,
+    "error": 0.180607721,
+    "worst": "Foot.R",
+    "foot": "(-0.02275, 0.09039, 0.25561)"
+  },
+  {
+    "stage": "D AnimationMode preview",
+    "frame": 3,
+    "error": 0.169024,
+    "worst": "Foot.L",
+    "foot": "(-0.01351, 0.10339, 0.29005)"
+  },
+  {
+    "stage": "D AnimationMode preview",
+    "frame": 4,
+    "error": 0.19632034,
+    "worst": "Foot.L",
+    "foot": "(-0.01656, 0.10873, 0.30887)"
+  },
+  {
+    "stage": "D AnimationMode preview",
+    "frame": 5,
+    "error": 0.212555438,
+    "worst": "Foot.L",
+    "foot": "(-0.01874, 0.10896, 0.31029)"
+  },
+  {
+    "stage": "D AnimationMode preview",
+    "frame": 6,
+    "error": 0.2203222,
+    "worst": "Foot.L",
+    "foot": "(-0.01895, 0.10619, 0.29980)"
+  },
+  {
+    "stage": "D AnimationMode preview",
+    "frame": 7,
+    "error": 0.222888485,
+    "worst": "Foot.L",
+    "foot": "(-0.01969, 0.10156, 0.28353)"
+  },
+  {
+    "stage": "D AnimationMode preview",
+    "frame": 8,
+    "error": 0.222524837,
+    "worst": "Foot.L",
+    "foot": "(-0.02167, 0.09584, 0.26456)"
+  },
+  {
+    "stage": "D AnimationMode preview",
+    "frame": 9,
+    "error": 0.2345207,
+    "worst": "Foot.R",
+    "foot": "(-0.02425, 0.08975, 0.24469)"
+  },
+  {
+    "stage": "D AnimationMode preview",
+    "frame": 10,
+    "error": 0.269787878,
+    "worst": "Foot.R",
+    "foot": "(-0.02697, 0.08374, 0.22598)"
+  },
+  {
+    "stage": "D AnimationMode preview",
+    "frame": 11,
+    "error": 0.2866196,
+    "worst": "Foot.R",
+    "foot": "(-0.03011, 0.07777, 0.21022)"
+  },
+  {
+    "stage": "D AnimationMode preview",
+    "frame": 12,
+    "error": 0.2833644,
+    "worst": "Foot.R",
+    "foot": "(-0.03355, 0.07154, 0.19569)"
+  },
+  {
+    "stage": "D AnimationMode preview",
+    "frame": 13,
+    "error": 0.281848282,
+    "worst": "Foot.R",
+    "foot": "(-0.03705, 0.06494, 0.17995)"
+  },
+  {
+    "stage": "D AnimationMode preview",
+    "frame": 14,
+    "error": 0.25963968,
+    "worst": "Foot.R",
+    "foot": "(-0.04047, 0.05812, 0.16086)"
+  },
+  {
+    "stage": "D AnimationMode preview",
+    "frame": 15,
+    "error": 0.227344066,
+    "worst": "Foot.L",
+    "foot": "(-0.04317, 0.05157, 0.13772)"
+  },
+  {
+    "stage": "D AnimationMode preview",
+    "frame": 16,
+    "error": 0.222179115,
+    "worst": "Foot.L",
+    "foot": "(-0.04417, 0.04583, 0.11124)"
+  },
+  {
+    "stage": "D AnimationMode preview",
+    "frame": 17,
+    "error": 0.2149853,
+    "worst": "Foot.L",
+    "foot": "(-0.04265, 0.04140, 0.08125)"
+  },
+  {
+    "stage": "D AnimationMode preview",
+    "frame": 18,
+    "error": 0.205668733,
+    "worst": "Foot.L",
+    "foot": "(-0.03836, 0.03868, 0.04732)"
+  },
+  {
+    "stage": "D AnimationMode preview",
+    "frame": 19,
+    "error": 0.193833575,
+    "worst": "Foot.L",
+    "foot": "(-0.03201, 0.03802, 0.00876)"
+  },
+  {
+    "stage": "D AnimationMode preview",
+    "frame": 20,
+    "error": 0.180606931,
+    "worst": "Foot.L",
+    "foot": "(-0.02609, 0.03894, -0.03246)"
+  },
+  {
+    "stage": "D AnimationMode preview",
+    "frame": 21,
+    "error": 0.16902484,
+    "worst": "Foot.R",
+    "foot": "(-0.02195, 0.04188, -0.07764)"
+  },
+  {
+    "stage": "D AnimationMode preview",
+    "frame": 22,
+    "error": 0.196320847,
+    "worst": "Foot.R",
+    "foot": "(-0.02278, 0.04925, -0.13404)"
+  },
+  {
+    "stage": "D AnimationMode preview",
+    "frame": 23,
+    "error": 0.212555766,
+    "worst": "Foot.R",
+    "foot": "(-0.03970, 0.06103, -0.19956)"
+  },
+  {
+    "stage": "D AnimationMode preview",
+    "frame": 24,
+    "error": 0.220322192,
+    "worst": "Foot.R",
+    "foot": "(-0.04552, 0.06432, -0.21072)"
+  },
+  {
+    "stage": "D AnimationMode preview",
+    "frame": 25,
+    "error": 0.222889349,
+    "worst": "Foot.R",
+    "foot": "(-0.02442, 0.05573, -0.15045)"
+  },
+  {
+    "stage": "D AnimationMode preview",
+    "frame": 26,
+    "error": 0.2225254,
+    "worst": "Foot.R",
+    "foot": "(-0.03145, 0.03966, -0.03617)"
+  },
+  {
+    "stage": "D AnimationMode preview",
+    "frame": 27,
+    "error": 0.2345228,
+    "worst": "Foot.L",
+    "foot": "(-0.05755, 0.03910, 0.06487)"
+  },
+  {
+    "stage": "D AnimationMode preview",
+    "frame": 28,
+    "error": 0.269787431,
+    "worst": "Foot.L",
+    "foot": "(-0.03329, 0.06452, 0.14547)"
+  },
+  {
+    "stage": "D AnimationMode preview",
+    "frame": 29,
+    "error": 0.28661707,
+    "worst": "Foot.L",
+    "foot": "(0.02793, 0.11125, 0.18573)"
+  },
+  {
+    "stage": "D AnimationMode preview",
+    "frame": 30,
+    "error": 0.283361375,
+    "worst": "Foot.L",
+    "foot": "(0.05226, 0.14108, 0.21442)"
+  },
+  {
+    "stage": "D AnimationMode preview",
+    "frame": 31,
+    "error": 0.2818467,
+    "worst": "Foot.L",
+    "foot": "(0.03249, 0.14666, 0.28355)"
+  },
+  {
+    "stage": "D AnimationMode preview",
+    "frame": 32,
+    "error": 0.2596391,
+    "worst": "Foot.L",
+    "foot": "(-0.01963, 0.13679, 0.34403)"
+  },
+  {
+    "stage": "D AnimationMode preview",
+    "frame": 33,
+    "error": 0.22734496,
+    "worst": "Foot.R",
+    "foot": "(-0.03213, 0.12857, 0.34875)"
+  },
+  {
+    "stage": "D AnimationMode preview",
+    "frame": 34,
+    "error": 0.222180054,
+    "worst": "Foot.R",
+    "foot": "(-0.01549, 0.10968, 0.29608)"
+  },
+  {
+    "stage": "D AnimationMode preview",
+    "frame": 35,
+    "error": 0.21498546,
+    "worst": "Foot.R",
+    "foot": "(-0.05114, 0.07860, 0.23522)"
+  },
+  {
+    "stage": "D AnimationMode preview",
+    "frame": 36,
+    "error": 0.20566909,
+    "worst": "Foot.R",
+    "foot": "(-0.08237, 0.06652, 0.22407)"
+  },
+  {
+    "stage": "D AnimationMode preview",
+    "frame": 37,
+    "error": 0.193834186,
+    "worst": "Foot.R",
+    "foot": "(-0.05826, 0.07302, 0.22676)"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 1,
+    "error": 0.193833962,
+    "worst": "Foot.R",
+    "foot": "(-0.05826, 0.07302, 0.22676)"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 2,
+    "error": 0.180607975,
+    "worst": "Foot.R",
+    "foot": "(-0.02275, 0.09039, 0.25561)"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 3,
+    "error": 0.169023961,
+    "worst": "Foot.L",
+    "foot": "(-0.01351, 0.10339, 0.29005)"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 4,
+    "error": 0.19632037,
+    "worst": "Foot.L",
+    "foot": "(-0.01656, 0.10873, 0.30887)"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 5,
+    "error": 0.212555438,
+    "worst": "Foot.L",
+    "foot": "(-0.01874, 0.10896, 0.31029)"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 6,
+    "error": 0.2203222,
+    "worst": "Foot.L",
+    "foot": "(-0.01895, 0.10619, 0.29980)"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 7,
+    "error": 0.222888574,
+    "worst": "Foot.L",
+    "foot": "(-0.01969, 0.10156, 0.28353)"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 8,
+    "error": 0.222524911,
+    "worst": "Foot.L",
+    "foot": "(-0.02167, 0.09584, 0.26456)"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 9,
+    "error": 0.234520689,
+    "worst": "Foot.R",
+    "foot": "(-0.02425, 0.08975, 0.24469)"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 10,
+    "error": 0.2697877,
+    "worst": "Foot.R",
+    "foot": "(-0.02697, 0.08374, 0.22598)"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 11,
+    "error": 0.286619484,
+    "worst": "Foot.R",
+    "foot": "(-0.03011, 0.07777, 0.21022)"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 12,
+    "error": 0.283364356,
+    "worst": "Foot.R",
+    "foot": "(-0.03355, 0.07153, 0.19569)"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 13,
+    "error": 0.281848043,
+    "worst": "Foot.R",
+    "foot": "(-0.03705, 0.06494, 0.17995)"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 14,
+    "error": 0.25963968,
+    "worst": "Foot.R",
+    "foot": "(-0.04047, 0.05812, 0.16086)"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 15,
+    "error": 0.227344126,
+    "worst": "Foot.L",
+    "foot": "(-0.04317, 0.05157, 0.13772)"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 16,
+    "error": 0.222179189,
+    "worst": "Foot.L",
+    "foot": "(-0.04417, 0.04583, 0.11124)"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 17,
+    "error": 0.21498549,
+    "worst": "Foot.L",
+    "foot": "(-0.04265, 0.04140, 0.08125)"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 18,
+    "error": 0.205668911,
+    "worst": "Foot.L",
+    "foot": "(-0.03836, 0.03868, 0.04732)"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 19,
+    "error": 0.1938339,
+    "worst": "Foot.L",
+    "foot": "(-0.03201, 0.03801, 0.00876)"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 20,
+    "error": 0.180606991,
+    "worst": "Foot.L",
+    "foot": "(-0.02609, 0.03893, -0.03246)"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 21,
+    "error": 0.169025108,
+    "worst": "Foot.R",
+    "foot": "(-0.02195, 0.04188, -0.07764)"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 22,
+    "error": 0.196320742,
+    "worst": "Foot.R",
+    "foot": "(-0.02278, 0.04925, -0.13404)"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 23,
+    "error": 0.212555975,
+    "worst": "Foot.R",
+    "foot": "(-0.03970, 0.06103, -0.19956)"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 24,
+    "error": 0.220321879,
+    "worst": "Foot.R",
+    "foot": "(-0.04552, 0.06432, -0.21072)"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 25,
+    "error": 0.222889051,
+    "worst": "Foot.R",
+    "foot": "(-0.02442, 0.05573, -0.15045)"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 26,
+    "error": 0.222525373,
+    "worst": "Foot.R",
+    "foot": "(-0.03145, 0.03966, -0.03617)"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 27,
+    "error": 0.234522834,
+    "worst": "Foot.L",
+    "foot": "(-0.05755, 0.03910, 0.06487)"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 28,
+    "error": 0.2697875,
+    "worst": "Foot.L",
+    "foot": "(-0.03329, 0.06452, 0.14547)"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 29,
+    "error": 0.2866174,
+    "worst": "Foot.L",
+    "foot": "(0.02793, 0.11125, 0.18573)"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 30,
+    "error": 0.283361554,
+    "worst": "Foot.L",
+    "foot": "(0.05226, 0.14108, 0.21442)"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 31,
+    "error": 0.2818467,
+    "worst": "Foot.L",
+    "foot": "(0.03249, 0.14666, 0.28355)"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 32,
+    "error": 0.259639323,
+    "worst": "Foot.L",
+    "foot": "(-0.01963, 0.13679, 0.34403)"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 33,
+    "error": 0.227344573,
+    "worst": "Foot.R",
+    "foot": "(-0.03213, 0.12856, 0.34875)"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 34,
+    "error": 0.222179845,
+    "worst": "Foot.R",
+    "foot": "(-0.01549, 0.10968, 0.29608)"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 35,
+    "error": 0.214985609,
+    "worst": "Foot.R",
+    "foot": "(-0.05114, 0.07860, 0.23522)"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 36,
+    "error": 0.205669016,
+    "worst": "Foot.R",
+    "foot": "(-0.08237, 0.06652, 0.22407)"
+  },
+  {
+    "stage": "E isolated Animator",
+    "frame": 37,
+    "error": 0.193833962,
+    "worst": "Foot.R",
+    "foot": "(-0.05826, 0.07302, 0.22676)"
+  }
+]

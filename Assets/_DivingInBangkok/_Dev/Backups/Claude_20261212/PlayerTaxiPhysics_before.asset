@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 100e30cb302a2564c9def5a10d6e7bc2, type: 3}
+  m_Name: PlayerTaxiPhysics_before
+  m_EditorClassIdentifier: Assembly-CSharp::DivingInBangkok.VehiclePhysicsConfig
+  mass: 1380
+  centerOfMass: {x: 0, y: -0.3, z: 0.05}
+  linearDamping: 0.1
+  angularDamping: 0.65
+  airResistance: 0.0015
+  driveTorque: 1250
+  brakeTorque: 2600
+  parkingTorque: 3400
+  maxForwardKph: 68
+  maxReverseKph: 19
+  lowSpeedSteeringAngle: 29
+  highSpeedSteeringAngle: 9
+  steeringResponse: 95
+  fullSteeringUntilKph: 12
+  reducedSteeringAtKph: 45
+  suspensionTravel: 0.23
+  springRate: 38000
+  suspensionDamping: 4550
+  suspensionTargetPosition: 0.5
+  longitudinalGrip: 1
+  lateralGrip: 1.25

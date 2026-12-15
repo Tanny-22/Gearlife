@@ -1,0 +1,95 @@
+{
+    "utc": "2026-12-08T11:39:46.3079438Z",
+    "checks": [
+        {
+            "name": "Humanoid Avatar",
+            "pass": true,
+            "detail": "Character_BaseAvatar"
+        },
+        {
+            "name": "19 explicit humanoid bones",
+            "pass": true,
+            "detail": "Hips,Spine,Chest,Neck,Head,Shoulder.L,UpperArm.L,Forearm.L,Hand.L,Thigh.L,Shin.L,Foot.L,Shoulder.R,UpperArm.R,Forearm.R,Hand.R,Thigh.R,Shin.R,Foot.R"
+        },
+        {
+            "name": "Unit import scale",
+            "pass": true,
+            "detail": "globalScale=1"
+        },
+        {
+            "name": "No control bones",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Idle timing",
+            "pass": true,
+            "detail": "seconds=4 fps=24"
+        },
+        {
+            "name": "Idle shared Avatar and loop",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Idle skeleton-only FBX",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Walk_Loop timing",
+            "pass": true,
+            "detail": "seconds=0.9999999 fps=24"
+        },
+        {
+            "name": "Walk_Loop shared Avatar and loop",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Walk_Loop skeleton-only FBX",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "All scene characters integrated",
+            "pass": true,
+            "detail": "count=14"
+        },
+        {
+            "name": "Independent Animator instances",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Shared model/controller/Avatar",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Root motion disabled",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Shared two mesh resources",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "No visual colliders",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Skin Body.001",
+            "pass": true,
+            "detail": "vertices=10954 bones=19 triangles=13952"
+        },
+        {
+            "name": "Skin Head.001",
+            "pass": true,
+            "detail": "vertices=441 bones=19 triangles=768"
+        }
+    ]
+}

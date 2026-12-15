@@ -1,0 +1,36 @@
+name = "dib-controller"
+main = "worker.js"
+compatibility_date = "2026-11-18"
+workers_dev = true
+preview_urls = false
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = true
+
+[[durable_objects.bindings]]
+name = "ROOMS"
+class_name = "ControllerRoom"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["ControllerRoom"]
+
+[observability]
+enabled = false
+
+[[durable_objects.bindings]]
+name = "DIRECTORY"
+class_name = "PairingDirectory"
+
+[[migrations]]
+tag = "v2"
+new_sqlite_classes = ["PairingDirectory"]
+[[durable_objects.bindings]]
+name = "HOSTS"
+class_name = "HostRegistry"
+
+[[migrations]]
+tag = "v3"
+new_sqlite_classes = ["HostRegistry"]

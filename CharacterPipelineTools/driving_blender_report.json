@@ -1,0 +1,84 @@
+{
+  "clips": [
+    {
+      "clip": "Driving_Idle",
+      "frames": 121,
+      "duration": 4.0,
+      "bytes": 277532
+    },
+    {
+      "clip": "Driving_Steer_Left",
+      "frames": 61,
+      "duration": 2.0,
+      "bytes": 210748
+    },
+    {
+      "clip": "Driving_Steer_Right",
+      "frames": 61,
+      "duration": 2.0,
+      "bytes": 210828
+    },
+    {
+      "clip": "Driving_Accelerate",
+      "frames": 61,
+      "duration": 2.0,
+      "bytes": 210220
+    },
+    {
+      "clip": "Driving_Brake",
+      "frames": 61,
+      "duration": 2.0,
+      "bytes": 210220
+    },
+    {
+      "clip": "Driving_Shift_Gear",
+      "frames": 37,
+      "duration": 1.2,
+      "bytes": 182236
+    },
+    {
+      "clip": "Driving_Handbrake",
+      "frames": 37,
+      "duration": 1.2,
+      "bytes": 182284
+    },
+    {
+      "clip": "Enter_Vehicle",
+      "frames": 61,
+      "duration": 2.0,
+      "bytes": 223308
+    },
+    {
+      "clip": "Exit_Vehicle",
+      "frames": 61,
+      "duration": 2.0,
+      "bytes": 224092
+    },
+    {
+      "clip": "Walk_Loop",
+      "frames": 37,
+      "duration": 1.2,
+      "bytes": 190396
+    }
+  ],
+  "fit": [
+    {
+      "head_top_vehicle_y": 1.0271254731795334,
+      "roof_inner_y": 0.9201,
+      "hands_target_error_m": {
+        "L": 2.7762911922130053e-06,
+        "R": 9.145630361824878e-06
+      },
+      "feet_target_error_m": {
+        "L": 7.876776047303148e-05,
+        "R": 2.6170849609421958e-05
+      }
+    }
+  ],
+  "seat": [
+    0.550000011920929,
+    0.20999999344348907,
+    -0.11999999731779099
+  ],
+  "note": "Existing head/thigh proportions require forward torso lean; no geometry or rig rest edits."
+}

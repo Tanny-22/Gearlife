@@ -1,0 +1,261 @@
+[
+  {
+    "frame": 1,
+    "error": 7.80715E-07,
+    "worst": "Shin.R",
+    "applied": true,
+    "weight": 1.0
+  },
+  {
+    "frame": 2,
+    "error": 7.4380705E-07,
+    "worst": "Neck",
+    "applied": true,
+    "weight": 1.0
+  },
+  {
+    "frame": 3,
+    "error": 7.257435E-07,
+    "worst": "Shin.R",
+    "applied": true,
+    "weight": 1.0
+  },
+  {
+    "frame": 4,
+    "error": 7.34033449E-07,
+    "worst": "Foot.L",
+    "applied": true,
+    "weight": 1.0
+  },
+  {
+    "frame": 5,
+    "error": 9.153001E-07,
+    "worst": "Hand.L",
+    "applied": true,
+    "weight": 1.0
+  },
+  {
+    "frame": 6,
+    "error": 6.28868E-07,
+    "worst": "Shoulder.L",
+    "applied": true,
+    "weight": 1.0
+  },
+  {
+    "frame": 7,
+    "error": 6.073023E-07,
+    "worst": "Hand.L",
+    "applied": true,
+    "weight": 1.0
+  },
+  {
+    "frame": 8,
+    "error": 7.008696E-07,
+    "worst": "Hand.R",
+    "applied": true,
+    "weight": 1.0
+  },
+  {
+    "frame": 9,
+    "error": 4.131119E-07,
+    "worst": "Neck",
+    "applied": true,
+    "weight": 1.0
+  },
+  {
+    "frame": 10,
+    "error": 7.493415E-07,
+    "worst": "Shoulder.L",
+    "applied": true,
+    "weight": 1.0
+  },
+  {
+    "frame": 11,
+    "error": 4.34503647E-07,
+    "worst": "Shin.L",
+    "applied": true,
+    "weight": 1.0
+  },
+  {
+    "frame": 12,
+    "error": 8.50093E-07,
+    "worst": "Hand.R",
+    "applied": true,
+    "weight": 1.0
+  },
+  {
+    "frame": 13,
+    "error": 4.49156317E-07,
+    "worst": "Hand.R",
+    "applied": true,
+    "weight": 1.0
+  },
+  {
+    "frame": 14,
+    "error": 7.17889634E-07,
+    "worst": "Hand.R",
+    "applied": true,
+    "weight": 1.0
+  },
+  {
+    "frame": 15,
+    "error": 6.03497E-07,
+    "worst": "Hand.R",
+    "applied": true,
+    "weight": 1.0
+  },
+  {
+    "frame": 16,
+    "error": 1.2589993E-06,
+    "worst": "Hand.R",
+    "applied": true,
+    "weight": 1.0
+  },
+  {
+    "frame": 17,
+    "error": 7.64038759E-07,
+    "worst": "Shin.R",
+    "applied": true,
+    "weight": 1.0
+  },
+  {
+    "frame": 18,
+    "error": 6.335739E-07,
+    "worst": "Shin.L",
+    "applied": true,
+    "weight": 1.0
+  },
+  {
+    "frame": 19,
+    "error": 7.286897E-07,
+    "worst": "Hand.L",
+    "applied": true,
+    "weight": 1.0
+  },
+  {
+    "frame": 20,
+    "error": 7.20194237E-07,
+    "worst": "Head",
+    "applied": true,
+    "weight": 1.0
+  },
+  {
+    "frame": 21,
+    "error": 5.275858E-07,
+    "worst": "Shin.L",
+    "applied": true,
+    "weight": 1.0
+  },
+  {
+    "frame": 22,
+    "error": 7.93976369E-07,
+    "worst": "Foot.L",
+    "applied": true,
+    "weight": 1.0
+  },
+  {
+    "frame": 23,
+    "error": 6.038189E-07,
+    "worst": "Shin.R",
+    "applied": true,
+    "weight": 1.0
+  },
+  {
+    "frame": 24,
+    "error": 7.50147933E-07,
+    "worst": "Shoulder.L",
+    "applied": true,
+    "weight": 1.0
+  },
+  {
+    "frame": 25,
+    "error": 6.39883E-07,
+    "worst": "Shin.R",
+    "applied": true,
+    "weight": 1.0
+  },
+  {
+    "frame": 26,
+    "error": 8.1379477E-07,
+    "worst": "Hand.R",
+    "applied": true,
+    "weight": 1.0
+  },
+  {
+    "frame": 27,
+    "error": 4.010407E-07,
+    "worst": "Shoulder.L",
+    "applied": true,
+    "weight": 1.0
+  },
+  {
+    "frame": 28,
+    "error": 7.42890165E-07,
+    "worst": "Shoulder.L",
+    "applied": true,
+    "weight": 1.0
+  },
+  {
+    "frame": 29,
+    "error": 3.44604445E-07,
+    "worst": "Foot.L",
+    "applied": true,
+    "weight": 1.0
+  },
+  {
+    "frame": 30,
+    "error": 8.29797443E-07,
+    "worst": "Foot.L",
+    "applied": true,
+    "weight": 1.0
+  },
+  {
+    "frame": 31,
+    "error": 6.882014E-07,
+    "worst": "Hand.L",
+    "applied": true,
+    "weight": 1.0
+  },
+  {
+    "frame": 32,
+    "error": 6.49451749E-07,
+    "worst": "Foot.R",
+    "applied": true,
+    "weight": 1.0
+  },
+  {
+    "frame": 33,
+    "error": 8.70539054E-07,
+    "worst": "Hand.L",
+    "applied": true,
+    "weight": 1.0
+  },
+  {
+    "frame": 34,
+    "error": 5.17909143E-07,
+    "worst": "Shin.R",
+    "applied": true,
+    "weight": 1.0
+  },
+  {
+    "frame": 35,
+    "error": 7.376545E-07,
+    "worst": "Hand.L",
+    "applied": true,
+    "weight": 1.0
+  },
+  {
+    "frame": 36,
+    "error": 5.773118E-07,
+    "worst": "Shin.L",
+    "applied": true,
+    "weight": 1.0
+  },
+  {
+    "frame": 37,
+    "error": 7.80715E-07,
+    "worst": "Shin.R",
+    "applied": true,
+    "weight": 1.0
+  }
+]

@@ -1,0 +1,140 @@
+{
+    "utc": "2026-12-08T11:39:56.2949900Z",
+    "checks": [
+        {
+            "name": "Existing taxi and on-foot wiring",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Seated player hidden",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "NPC initialized District Crossing Pedestrian 1",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "NPC initialized District Crossing Pedestrian 2",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "NPC initialized Crossing Pedestrian 2",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "NPC initialized Northbank Crossing Pedestrian 2",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "NPC initialized PassengerNPC",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "NPC initialized District Crossing Pedestrian 1",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "NPC initialized Northbank Crossing Pedestrian 2",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "NPC initialized Northbank Crossing Pedestrian 1",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "NPC initialized District Crossing Pedestrian 2",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "NPC initialized District Crossing Pedestrian 1",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "NPC initialized District Crossing Pedestrian 2",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "NPC initialized Crossing Pedestrian 1",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "NPC initialized Northbank Crossing Pedestrian 1",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Exit activates collision and visual",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Idle lowered arms, no gameplay T-pose",
+            "pass": true,
+            "detail": "upperArm deltaY=-0.2099612"
+        },
+        {
+            "name": "Stationary player Idle",
+            "pass": true,
+            "detail": "speed=8.149081E-09"
+        },
+        {
+            "name": "Actual player capsule movement",
+            "pass": true,
+            "detail": "distance=1.027696"
+        },
+        {
+            "name": "Player Walk from measured movement",
+            "pass": true,
+            "detail": "max speed=1.550059 animator=0.4531759"
+        },
+        {
+            "name": "Player returns to Idle",
+            "pass": true,
+            "detail": "speed=2.748149E-05"
+        },
+        {
+            "name": "Camera follows on-foot character",
+            "pass": true,
+            "detail": "offset=(-0.81, 1.84, -2.65)"
+        },
+        {
+            "name": "Compatible visual replacement",
+            "pass": true,
+            "detail": ""
+        },
+        {
+            "name": "Existing NPC movement drives Walk",
+            "pass": true,
+            "detail": "max NPC speed=1.559234"
+        },
+        {
+            "name": "Independent NPC playback",
+            "pass": true,
+            "detail": "count=13"
+        },
+        {
+            "name": "Passenger movement integration",
+            "pass": true,
+            "detail": "measuredSpeed=0"
+        },
+        {
+            "name": "Reentry restores seated state",
+            "pass": true,
+            "detail": ""
+        }
+    ]
+}

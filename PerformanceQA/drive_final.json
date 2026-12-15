@@ -1,0 +1,28 @@
+{
+  "scenario": "drive_final",
+  "n": 717,
+  "fps": 11.954096668928381,
+  "avgMs": 83.653330543933478,
+  "p95": 88.902299999972456,
+  "p99": 92.238500000348722,
+  "onePercentLow": 4.5446793677588229,
+  "gpu": 79.198128022315188,
+  "main": 80.430204881450521,
+  "render": 3.063671966527195,
+  "counters": [
+    3098.726638772664,
+    19903.44909344491,
+    1067455214.125523,
+    83642375.453277543,
+    702566.0627615063,
+    2687155644.2998605
+  ],
+  "weather": "Clear",
+  "time": 13.0,
+  "width": 3840,
+  "height": 2160,
+  "traffic": 16,
+  "travelMetres": 163.993439,
+  "peakMetresPerSecond": 7.827533,
+  "routeStatus": "drive_final: PASS Reached destination metres=161.2 seconds=37.7 maxY=0.51 deviation=15.41 position=(24.42, 0.43, -6.56)"
+}

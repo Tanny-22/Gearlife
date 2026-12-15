@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<title>Diving in Bangkok | Mobile Controller</title>
+<link rel="stylesheet" href="/styles.css">
+<script defer src="/relay.js"></script>
+<script defer src="/controller.js"></script>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg">
+<symbol id="wifi" viewBox="0 0 64 64"><path d="M8 24q24-22 48 0M15 33q17-16 34 0M23 42q9-8 18 0"/><circle cx="32" cy="49" r="2"/></symbol>
+<symbol id="mirror" viewBox="0 0 64 64"><path d="M12 44c-4-4 0-16 6-22s16-9 35-8c6 0 8 3 8 8v20c0 6-2 8-8 8H24c-7 0-9-2-12-6Z"/><path opacity=".46" d="M21 41q2-11 12-18"/></symbol>
+<symbol id="wipers" viewBox="0 0 64 64"><path d="M6 23Q32 3 58 23L45 43Q32 34 19 43Z"/><path d="M32 48 21 22m11-3v5m0 7v3"/><circle cx="32" cy="49" r="2"/></symbol>
+<symbol id="horn" viewBox="0 0 64 64"><path class="solid" d="M7 23c12 4 32 5 45-7l5-5c3-2 4 0 4 3v33c0 3-2 4-4 2l-7-7c-7-6-27-8-43-4-2 1-4-1-4-3V26c0-3 2-4 4-3Z"/><ellipse cx="32" cy="43" rx="12" ry="6"/></symbol>
+<symbol id="left" viewBox="0 0 64 64"><path class="solid" d="M6 32 31 9v12h26v22H31v12Z"/></symbol>
+<symbol id="hazard" viewBox="0 0 64 64"><path d="M32 9 57 53H7ZM32 26l11 18H21Z"/></symbol>
+<symbol id="lights" viewBox="0 0 64 64"><path d="M34 15c29 0 29 34 0 34h-6V15ZM7 16l13 2M6 28l14 1M6 40l14-1M7 51l13-2"/></symbol>
+<symbol id="forward" viewBox="0 0 64 64"><path d="M16 11H7v10m41-10h9v10M16 53H7V43m41 10h9V43M14 47l13-25m23 25L37 22m-5 2v5m0 7v9"/></symbol>
+<symbol id="dash" viewBox="0 0 64 64"><path d="M7 49a25 25 0 1 1 50 0v1H7ZM32 24v4m-12 1 2 4m22-4-2 4M15 39l4 2m30-2-4 2m-13 7 9-11"/><circle cx="32" cy="48" r="3"/></symbol>
+<symbol id="engine" viewBox="0 0 64 64"><path d="M32 7v21m-11-15a22 22 0 1 0 22 0"/></symbol>
+<symbol id="parking" viewBox="0 0 64 64"><circle cx="32" cy="32" r="17"/><path d="M12 12a29 29 0 0 0 0 40m40-40a29 29 0 0 1 0 40M28 42V22h6a6 6 0 0 1 0 12h-6"/></symbol>
+</svg>
+<header>
+<div class="brand" aria-label="Diving in Bangkok"><svg viewBox="0 0 150 28" aria-hidden="true"><path d="M0 26h150v2H0zm4-1 11-5 5 1 7-4 5 2 7-9 6 8 7-2 8-7 4 4 5-5 3-7 3 8 3 1 3 5 3-8 2-7 3 12 4 3 6 1 3-7 5 6 4 1 5 5 7-1 4 4 13 2z"/></svg><strong>DIVING IN<br>BANGKOK</strong></div>
+<button type="button" id="settings-open" class="connection" aria-label="Controller settings"><svg><use href="#wifi"/></svg><span id="connection">DISCONNECTED</span><span class="settings-mark">⚙</span></button>
+<div class="readout"><strong id="speed">—</strong> <span>km/h</span><output id="gear">—</output></div>
+</header>
+<main id="controls" inert>
+<section class="shift" aria-label="Automatic gear selector">
+<div id="gear-slider" class="gear-slider" role="slider" tabindex="0" aria-label="Gear" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="3" aria-valuenow="0" aria-valuetext="Park">
+<svg class="track" viewBox="0 0 88 400" preserveAspectRatio="none" aria-hidden="true">
+<line class="track-base" x1="32" x2="32" y1="15" y2="360"/>
+<rect id="gear-fill" x="25" y="360" width="14" height="0"/>
+<path class="ticks" d="M10 50H54M10 153H54M10 257H54M10 360H54"/>
+<ellipse class="knob" id="knob" cx="32" cy="360" rx="20" ry="20"/>
+</svg>
+<span class="detents" aria-hidden="true"><b>D</b><b>N</b><b>R</b><b>P</b></span>
+</div>
+</section>
+<section class="keys" aria-label="Vehicle controls">
+<div class="row upper">
+<button data-hold="ml" aria-label="Left mirror"><svg><use href="#mirror"/></svg></button>
+<button data-hold="mr" aria-label="Right mirror"><svg class="flip"><use href="#mirror"/></svg></button>
+<button data-action="wipers" aria-label="Wipers"><svg><use href="#wipers"/></svg></button>
+<button data-hold="horn" aria-label="Horn"><svg><use href="#horn"/></svg></button>
+</div>
+<div class="row signals">
+<button data-action="left" aria-label="Left signal"><svg><use href="#left"/></svg></button>
+<button data-action="hazard" aria-label="Hazard lights"><svg><use href="#hazard"/></svg></button>
+<button data-action="right" aria-label="Right signal"><svg class="flip"><use href="#left"/></svg></button>
+</div>
+<div class="row aux">
+<button data-action="lights" aria-label="Headlights"><svg><use href="#lights"/></svg></button>
+<button data-action="forward" aria-label="Forward view"><svg><use href="#forward"/></svg></button>
+<button data-hold="dashboard" aria-label="Dashboard view"><svg><use href="#dash"/></svg></button>
+<button data-action="engine" aria-label="Engine power"><svg><use href="#engine"/></svg></button>
+</div>
+<div class="row pedals">
+<button data-action="parking" aria-label="Parking brake"><svg><use href="#parking"/></svg></button>
+<button data-hold="gas" class="pedal gas"><span aria-hidden="true"></span>GAS</button>
+<button data-hold="brake" class="pedal"><span aria-hidden="true"></span>BRAKE</button>
+</div>
+</section>
+<section class="wheel-dock" aria-label="Steering">
+<svg viewBox="0 0 360 360" id="wheel" aria-label="Drag around the steering wheel to steer">
+<path class="arcs" d="M13 91q21-40 62-59m272 59q-21-40-62-59"/>
+<path class="arrowheads" d="m9 78 3 16 14-8M62 27l16 4-8 13m281 34-3 16-14-8m-36-59-16 4 8 13"/>
+<g id="wheel-rotor">
+<circle class="rim" cx="180" cy="190" r="152"/>
+<circle class="outer" cx="180" cy="190" r="170"/>
+<path class="spoke" d="M47 148q3 15 27 16l52 3q20-28 54-28t54 28l52-3q24-1 27-16l10 76q-10-21-31-17l-56 18q-28 19-30 45v46q0 20 12 23h-76q12-3 12-23v-46q-2-26-30-45l-56-18q-21-4-31 17z"/>
+<circle class="hub" cx="180" cy="190" r="47"/>
+<path class="car" d="m157 188 7-13q1-3 5-3h22q4 0 5 3l7 13 3 4v13h-7v-5h-38v5h-7v-13zm6-2h34l-5-9h-24zm-4 7v4h8v-4zm34 0v4h8v-4z"/>
+<path class="stripe" d="M172 17h16v32h-16z"/>
+</g>
+</svg>
+<div id="motion-status" class="motion-status" hidden>
+<strong>Motion steering</strong>
+<meter id="steering-meter" min="-1" max="1" value="0" aria-label="Steering position"></meter>
+<output id="motion-angle">0°</output>
+<p id="sensor-status" role="status"></p>
+<div class="dialog-actions">
+<button type="button" id="enable-motion">Enable motion sensors</button>
+<button type="button" id="calibrate-motion" disabled>Calibrate</button>
+<button type="button" id="choose-classic" hidden>Use Classic Touch</button>
+</div>
+</div>
+</section>
+</main>
+<div id="feedback" role="status" aria-live="polite"></div>
+<div class="portrait" aria-hidden="true">Rotate your phone to landscape</div>
+<dialog id="panel">
+<form id="panel-form" method="dialog">
+<h1 id="panel-title">Mobile controller</h1>
+<p id="panel-message"></p>
+<label id="code-entry" hidden>Six-digit pairing code
+<input id="pairing-code" type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="off">
+</label>
+<div id="mode-choices" role="group" aria-label="Control mode" hidden>
+<button type="button" data-control-mode="0">Classic Touch</button>
+<button type="button" data-control-mode="1">Motion Steering</button>
+<button type="button" data-control-mode="2">Phone + Keyboard</button>
+</div>
+<div id="settings-controls">
+<button type="button" id="landscape-lock" aria-pressed="false">Lock landscape</button>
+<p id="landscape-status" role="status"></p>
+<label>Steering sensitivity <input id="sensitivity" type="range" min=".5" max="2" step=".05" value="1"></label>
+<label data-classic-setting>Maximum wheel angle <input id="angle" type="range" min="90" max="270" step="5" value="150"></label>
+<label>Deadzone <input id="deadzone" type="range" min="0" max=".2" step=".01" value=".04"></label>
+<label data-classic-setting>Auto-center speed <input id="center" type="range" min="1" max="18" step="1" value="9"></label>
+<label>Smoothing <input id="smooth" type="range" min="4" max="28" step="1" value="16"></label>
+<label><input type="checkbox" id="invert"> Invert steering</label>
+<button type="button" id="restore-steering">Restore steering defaults</button>
+<label id="vibration-option" data-classic-setting><input type="checkbox" id="vibration"> Touch vibration</label>
+</div>
+<div class="dialog-actions">
+<button type="button" id="pair">Retry QR</button>
+<button type="button" id="show-code" hidden>Enter Code</button>
+<button type="submit" id="connect-code" hidden>Connect</button>
+<button type="button" id="disconnect">Disconnect</button>
+<button type="button" id="close-panel">Done</button>
+</div>
+</form>
+</dialog>
+</body>
+</html>
+

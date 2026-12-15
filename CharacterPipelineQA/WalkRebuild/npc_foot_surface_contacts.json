@@ -1,0 +1,51 @@
+[
+  {
+    "name": "Crossing Pedestrian 1",
+    "id": -40968,
+    "minGap": 0.00371544063,
+    "penetratingSamples": 0,
+    "points": 201
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "id": -42496,
+    "minGap": 0.00165491551,
+    "penetratingSamples": 0,
+    "points": 201
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "id": -42610,
+    "minGap": 0.00369695574,
+    "penetratingSamples": 0,
+    "points": 201
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 1",
+    "id": -42268,
+    "minGap": 0.00359936059,
+    "penetratingSamples": 0,
+    "points": 201
+  },
+  {
+    "name": "Northbank Crossing Pedestrian 1",
+    "id": -43066,
+    "minGap": 0.00375300646,
+    "penetratingSamples": 0,
+    "points": 201
+  },
+  {
+    "name": "District Crossing Pedestrian 2",
+    "id": -42724,
+    "minGap": 0.00256926566,
+    "penetratingSamples": 0,
+    "points": 201
+  },
+  {
+    "name": "District Crossing Pedestrian 1",
+    "id": -43180,
+    "minGap": 0.00375410914,
+    "penetratingSamples": 0,
+    "points": 201
+  }
+]

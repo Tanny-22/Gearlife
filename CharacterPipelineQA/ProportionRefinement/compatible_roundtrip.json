@@ -1,0 +1,38 @@
+{
+  "Body": {
+    "before": {
+      "vertices": 7001,
+      "triangles": 13952,
+      "topology": "c13516649509813abd936bce637351877b189f2b16ef5c7a97ba573baf7fa4c7",
+      "uv": "1036236966a236ea4cc070468157036475d4e0e28afbca6ba813011eda76393f",
+      "weights": "f63bb32e4153147cb88f2d1d8a3cbd769a8b8e050e25fd376265a8083e0f1ae7"
+    },
+    "after": {
+      "vertices": 7001,
+      "triangles": 13952,
+      "topology": "c13516649509813abd936bce637351877b189f2b16ef5c7a97ba573baf7fa4c7",
+      "uv": "1036236966a236ea4cc070468157036475d4e0e28afbca6ba813011eda76393f",
+      "weights": "f63bb32e4153147cb88f2d1d8a3cbd769a8b8e050e25fd376265a8083e0f1ae7"
+    }
+  },
+  "Head": {
+    "before": {
+      "vertices": 386,
+      "triangles": 768,
+      "topology": "88ad1865591dd374f7df03e3c32ef690df393b5eaf0ae4a5cba900347094c74a",
+      "uv": "faaa0d0c834c6381700601566625374742736584dadfd71825472218541afd5c",
+      "weights": "623548d05a5ff6c4d9f1deee98e3aab09d4cb6e2320d55016045901afb9dc5c6"
+    },
+    "after": {
+      "vertices": 386,
+      "triangles": 768,
+      "topology": "88ad1865591dd374f7df03e3c32ef690df393b5eaf0ae4a5cba900347094c74a",
+      "uv": "faaa0d0c834c6381700601566625374742736584dadfd71825472218541afd5c",
+      "weights": "623548d05a5ff6c4d9f1deee98e3aab09d4cb6e2320d55016045901afb9dc5c6"
+    }
+  },
+  "bones": {
+    "names_match": true,
+    "max_matrix_difference": 0.0
+  }
+}

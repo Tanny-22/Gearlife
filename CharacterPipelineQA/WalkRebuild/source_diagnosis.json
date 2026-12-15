@@ -1,0 +1,2059 @@
+{
+  "file": "F:\\Unity project\\Diving in bangkok\\CharacterPipelineTools\\Character_Animation_Rework.blend",
+  "scene": "Scene",
+  "action": "Walk_Loop",
+  "object_matrix": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "rest": {
+    "Hips": {
+      "head": [
+        0.0,
+        0.017999999225139618,
+        -1.600000023841858
+      ],
+      "tail": [
+        0.0,
+        0.017999999225139618,
+        -0.8999999761581421
+      ],
+      "length": 0.7000000476837158,
+      "parent": null
+    },
+    "Spine": {
+      "head": [
+        0.0,
+        0.017999999225139618,
+        -0.8999999761581421
+      ],
+      "tail": [
+        0.0,
+        0.017999999225139618,
+        -0.2879999876022339
+      ],
+      "length": 0.6119999885559082,
+      "parent": "Hips"
+    },
+    "Chest": {
+      "head": [
+        0.0,
+        0.017999999225139618,
+        -0.2879999876022339
+      ],
+      "tail": [
+        0.0,
+        0.017999999225139618,
+        0.8700000047683716
+      ],
+      "length": 1.1579999923706055,
+      "parent": "Spine"
+    },
+    "Neck": {
+      "head": [
+        0.0,
+        0.017999999225139618,
+        0.8700000047683716
+      ],
+      "tail": [
+        0.0,
+        0.017999999225139618,
+        1.350000023841858
+      ],
+      "length": 0.48000001907348633,
+      "parent": "Chest"
+    },
+    "Head": {
+      "head": [
+        0.0,
+        0.017999999225139618,
+        1.350000023841858
+      ],
+      "tail": [
+        0.0,
+        0.017999999225139618,
+        3.5
+      ],
+      "length": 2.1500000953674316,
+      "parent": "Neck"
+    },
+    "Shoulder.L": {
+      "head": [
+        0.23999999463558197,
+        0.017999999225139618,
+        0.6299999952316284
+      ],
+      "tail": [
+        1.2300000190734863,
+        0.017999999225139618,
+        0.35600000619888306
+      ],
+      "length": 1.0272176265716553,
+      "parent": "Chest"
+    },
+    "UpperArm.L": {
+      "head": [
+        1.2300000190734863,
+        0.017999999225139618,
+        0.35600000619888306
+      ],
+      "tail": [
+        2.628000020980835,
+        0.054999999701976776,
+        0.35600000619888306
+      ],
+      "length": 1.3984898328781128,
+      "parent": "Shoulder.L"
+    },
+    "Forearm.L": {
+      "head": [
+        2.628000020980835,
+        0.054999999701976776,
+        0.35600000619888306
+      ],
+      "tail": [
+        3.75600004196167,
+        0.017999999225139618,
+        0.35600000619888306
+      ],
+      "length": 1.128606915473938,
+      "parent": "UpperArm.L"
+    },
+    "Hand.L": {
+      "head": [
+        3.75600004196167,
+        0.017999999225139618,
+        0.35600000619888306
+      ],
+      "tail": [
+        4.650000095367432,
+        0.017999999225139618,
+        0.35600000619888306
+      ],
+      "length": 0.8940002918243408,
+      "parent": "Forearm.L"
+    },
+    "Shoulder.R": {
+      "head": [
+        -0.23999999463558197,
+        0.017999999225139618,
+        0.6299999952316284
+      ],
+      "tail": [
+        -1.2300000190734863,
+        0.017999999225139618,
+        0.35600000619888306
+      ],
+      "length": 1.0272176265716553,
+      "parent": "Chest"
+    },
+    "UpperArm.R": {
+      "head": [
+        -1.2300000190734863,
+        0.017999999225139618,
+        0.35600000619888306
+      ],
+      "tail": [
+        -2.628000020980835,
+        0.054999999701976776,
+        0.35600000619888306
+      ],
+      "length": 1.3984899520874023,
+      "parent": "Shoulder.R"
+    },
+    "Forearm.R": {
+      "head": [
+        -2.628000020980835,
+        0.054999999701976776,
+        0.35600000619888306
+      ],
+      "tail": [
+        -3.75600004196167,
+        0.017999999225139618,
+        0.35600000619888306
+      ],
+      "length": 1.1286070346832275,
+      "parent": "UpperArm.R"
+    },
+    "Hand.R": {
+      "head": [
+        -3.75600004196167,
+        0.017999999225139618,
+        0.35600000619888306
+      ],
+      "tail": [
+        -4.650000095367432,
+        0.017999999225139618,
+        0.35600000619888306
+      ],
+      "length": 0.8940003514289856,
+      "parent": "Forearm.R"
+    },
+    "Thigh.L": {
+      "head": [
+        0.7200000286102295,
+        0.017999999225139618,
+        -1.7000000476837158
+      ],
+      "tail": [
+        0.8740000128746033,
+        -0.04500000178813934,
+        -5.064000129699707
+      ],
+      "length": 3.368112325668335,
+      "parent": "Hips"
+    },
+    "Shin.L": {
+      "head": [
+        0.8740000128746033,
+        -0.04500000178813934,
+        -5.064000129699707
+      ],
+      "tail": [
+        0.8740000128746033,
+        0.017999999225139618,
+        -6.584000110626221
+      ],
+      "length": 1.5213052034378052,
+      "parent": "Thigh.L"
+    },
+    "Foot.L": {
+      "head": [
+        0.8740000128746033,
+        0.017999999225139618,
+        -6.584000110626221
+      ],
+      "tail": [
+        0.8740000128746033,
+        -0.8999999761581421,
+        -6.71999979019165
+      ],
+      "length": 0.9280192255973816,
+      "parent": "Shin.L"
+    },
+    "Thigh.R": {
+      "head": [
+        -0.7200000286102295,
+        0.017999999225139618,
+        -1.7000000476837158
+      ],
+      "tail": [
+        -0.8740000128746033,
+        -0.04500000178813934,
+        -5.064000129699707
+      ],
+      "length": 3.368112325668335,
+      "parent": "Hips"
+    },
+    "Shin.R": {
+      "head": [
+        -0.8740000128746033,
+        -0.04500000178813934,
+        -5.064000129699707
+      ],
+      "tail": [
+        -0.8740000128746033,
+        0.017999999225139618,
+        -6.584000110626221
+      ],
+      "length": 1.5213052034378052,
+      "parent": "Thigh.R"
+    },
+    "Foot.R": {
+      "head": [
+        -0.8740000128746033,
+        0.017999999225139618,
+        -6.584000110626221
+      ],
+      "tail": [
+        -0.8740000128746033,
+        -0.8999999761581421,
+        -6.71999979019165
+      ],
+      "length": 0.9280192255973816,
+      "parent": "Shin.R"
+    }
+  },
+  "controls": [
+    {
+      "name": "MCH_Forearm.L",
+      "constraints": [
+        {
+          "name": "Two bone Arm IK",
+          "type": "IK",
+          "target": "Character_Rig",
+          "subtarget": "IK_Hand.L",
+          "pole_subtarget": "IK_ElbowPole.L",
+          "pole_angle": -3.141587734222412,
+          "chain_count": 2,
+          "use_stretch": false
+        }
+      ],
+      "props": {}
+    },
+    {
+      "name": "MCH_Hand.L",
+      "constraints": [
+        {
+          "name": "Copy Rotation",
+          "type": "COPY_ROTATION",
+          "target": "Character_Rig",
+          "subtarget": "IK_Hand.L",
+          "pole_subtarget": null,
+          "pole_angle": null,
+          "chain_count": null,
+          "use_stretch": null
+        }
+      ],
+      "props": {}
+    },
+    {
+      "name": "MCH_Forearm.R",
+      "constraints": [
+        {
+          "name": "Two bone Arm IK",
+          "type": "IK",
+          "target": "Character_Rig",
+          "subtarget": "IK_Hand.R",
+          "pole_subtarget": "IK_ElbowPole.R",
+          "pole_angle": 9.351453627459705e-06,
+          "chain_count": 2,
+          "use_stretch": false
+        }
+      ],
+      "props": {}
+    },
+    {
+      "name": "MCH_Hand.R",
+      "constraints": [
+        {
+          "name": "Copy Rotation",
+          "type": "COPY_ROTATION",
+          "target": "Character_Rig",
+          "subtarget": "IK_Hand.R",
+          "pole_subtarget": null,
+          "pole_angle": null,
+          "chain_count": null,
+          "use_stretch": null
+        }
+      ],
+      "props": {}
+    },
+    {
+      "name": "MCH_Shin.L",
+      "constraints": [
+        {
+          "name": "Two bone Leg IK",
+          "type": "IK",
+          "target": "Character_Rig",
+          "subtarget": "IK_Foot.L",
+          "pole_subtarget": "IK_KneePole.L",
+          "pole_angle": -1.5546571016311646,
+          "chain_count": 2,
+          "use_stretch": false
+        }
+      ],
+      "props": {}
+    },
+    {
+      "name": "MCH_Foot.L",
+      "constraints": [
+        {
+          "name": "Copy Rotation",
+          "type": "COPY_ROTATION",
+          "target": "Character_Rig",
+          "subtarget": "IK_Foot.L",
+          "pole_subtarget": null,
+          "pole_angle": null,
+          "chain_count": null,
+          "use_stretch": null
+        }
+      ],
+      "props": {}
+    },
+    {
+      "name": "MCH_Shin.R",
+      "constraints": [
+        {
+          "name": "Two bone Leg IK",
+          "type": "IK",
+          "target": "Character_Rig",
+          "subtarget": "IK_Foot.R",
+          "pole_subtarget": "IK_KneePole.R",
+          "pole_angle": -1.5869355201721191,
+          "chain_count": 2,
+          "use_stretch": false
+        }
+      ],
+      "props": {}
+    },
+    {
+      "name": "MCH_Foot.R",
+      "constraints": [
+        {
+          "name": "Copy Rotation",
+          "type": "COPY_ROTATION",
+          "target": "Character_Rig",
+          "subtarget": "IK_Foot.R",
+          "pole_subtarget": null,
+          "pole_angle": null,
+          "chain_count": null,
+          "use_stretch": null
+        }
+      ],
+      "props": {}
+    },
+    {
+      "name": "IK_Hand.L",
+      "constraints": [],
+      "props": {
+        "IK_FK": 0.0
+      }
+    },
+    {
+      "name": "IK_Foot.L",
+      "constraints": [],
+      "props": {
+        "IK_FK": 1.0
+      }
+    },
+    {
+      "name": "IK_ElbowPole.L",
+      "constraints": [],
+      "props": {}
+    },
+    {
+      "name": "IK_KneePole.L",
+      "constraints": [],
+      "props": {}
+    },
+    {
+      "name": "IK_Hand.R",
+      "constraints": [],
+      "props": {
+        "IK_FK": 0.0
+      }
+    },
+    {
+      "name": "IK_Foot.R",
+      "constraints": [],
+      "props": {
+        "IK_FK": 1.0
+      }
+    },
+    {
+      "name": "IK_ElbowPole.R",
+      "constraints": [],
+      "props": {}
+    },
+    {
+      "name": "IK_KneePole.R",
+      "constraints": [],
+      "props": {}
+    },
+    {
+      "name": "Hips",
+      "constraints": [
+        {
+          "name": "Control",
+          "type": "COPY_TRANSFORMS",
+          "target": "Character_Rig",
+          "subtarget": "CTRL_Hips",
+          "pole_subtarget": null,
+          "pole_angle": null,
+          "chain_count": null,
+          "use_stretch": null
+        }
+      ],
+      "props": {}
+    },
+    {
+      "name": "Spine",
+      "constraints": [
+        {
+          "name": "Control",
+          "type": "COPY_TRANSFORMS",
+          "target": "Character_Rig",
+          "subtarget": "CTRL_Spine",
+          "pole_subtarget": null,
+          "pole_angle": null,
+          "chain_count": null,
+          "use_stretch": null
+        }
+      ],
+      "props": {}
+    },
+    {
+      "name": "Chest",
+      "constraints": [
+        {
+          "name": "Control",
+          "type": "COPY_TRANSFORMS",
+          "target": "Character_Rig",
+          "subtarget": "CTRL_Chest",
+          "pole_subtarget": null,
+          "pole_angle": null,
+          "chain_count": null,
+          "use_stretch": null
+        }
+      ],
+      "props": {}
+    },
+    {
+      "name": "Neck",
+      "constraints": [
+        {
+          "name": "Control",
+          "type": "COPY_TRANSFORMS",
+          "target": "Character_Rig",
+          "subtarget": "CTRL_Neck",
+          "pole_subtarget": null,
+          "pole_angle": null,
+          "chain_count": null,
+          "use_stretch": null
+        }
+      ],
+      "props": {}
+    },
+    {
+      "name": "Head",
+      "constraints": [
+        {
+          "name": "Control",
+          "type": "COPY_TRANSFORMS",
+          "target": "Character_Rig",
+          "subtarget": "CTRL_Head",
+          "pole_subtarget": null,
+          "pole_angle": null,
+          "chain_count": null,
+          "use_stretch": null
+        }
+      ],
+      "props": {}
+    },
+    {
+      "name": "Shoulder.L",
+      "constraints": [
+        {
+          "name": "Control",
+          "type": "COPY_TRANSFORMS",
+          "target": "Character_Rig",
+          "subtarget": "CTRL_Shoulder.L",
+          "pole_subtarget": null,
+          "pole_angle": null,
+          "chain_count": null,
+          "use_stretch": null
+        }
+      ],
+      "props": {}
+    },
+    {
+      "name": "UpperArm.L",
+      "constraints": [
+        {
+          "name": "FK base",
+          "type": "COPY_TRANSFORMS",
+          "target": "Character_Rig",
+          "subtarget": "FK_UpperArm.L",
+          "pole_subtarget": null,
+          "pole_angle": null,
+          "chain_count": null,
+          "use_stretch": null
+        },
+        {
+          "name": "IK blend",
+          "type": "COPY_TRANSFORMS",
+          "target": "Character_Rig",
+          "subtarget": "MCH_UpperArm.L",
+          "pole_subtarget": null,
+          "pole_angle": null,
+          "chain_count": null,
+          "use_stretch": null
+        }
+      ],
+      "props": {}
+    },
+    {
+      "name": "Forearm.L",
+      "constraints": [
+        {
+          "name": "FK base",
+          "type": "COPY_TRANSFORMS",
+          "target": "Character_Rig",
+          "subtarget": "FK_Forearm.L",
+          "pole_subtarget": null,
+          "pole_angle": null,
+          "chain_count": null,
+          "use_stretch": null
+        },
+        {
+          "name": "IK blend",
+          "type": "COPY_TRANSFORMS",
+          "target": "Character_Rig",
+          "subtarget": "MCH_Forearm.L",
+          "pole_subtarget": null,
+          "pole_angle": null,
+          "chain_count": null,
+          "use_stretch": null
+        }
+      ],
+      "props": {}
+    },
+    {
+      "name": "Hand.L",
+      "constraints": [
+        {
+          "name": "FK base",
+          "type": "COPY_TRANSFORMS",
+          "target": "Character_Rig",
+          "subtarget": "FK_Hand.L",
+          "pole_subtarget": null,
+          "pole_angle": null,
+          "chain_count": null,
+          "use_stretch": null
+        },
+        {
+          "name": "IK blend",
+          "type": "COPY_TRANSFORMS",
+          "target": "Character_Rig",
+          "subtarget": "MCH_Hand.L",
+          "pole_subtarget": null,
+          "pole_angle": null,
+          "chain_count": null,
+          "use_stretch": null
+        }
+      ],
+      "props": {}
+    },
+    {
+      "name": "Shoulder.R",
+      "constraints": [
+        {
+          "name": "Control",
+          "type": "COPY_TRANSFORMS",
+          "target": "Character_Rig",
+          "subtarget": "CTRL_Shoulder.R",
+          "pole_subtarget": null,
+          "pole_angle": null,
+          "chain_count": null,
+          "use_stretch": null
+        }
+      ],
+      "props": {}
+    },
+    {
+      "name": "UpperArm.R",
+      "constraints": [
+        {
+          "name": "FK base",
+          "type": "COPY_TRANSFORMS",
+          "target": "Character_Rig",
+          "subtarget": "FK_UpperArm.R",
+          "pole_subtarget": null,
+          "pole_angle": null,
+          "chain_count": null,
+          "use_stretch": null
+        },
+        {
+          "name": "IK blend",
+          "type": "COPY_TRANSFORMS",
+          "target": "Character_Rig",
+          "subtarget": "MCH_UpperArm.R",
+          "pole_subtarget": null,
+          "pole_angle": null,
+          "chain_count": null,
+          "use_stretch": null
+        }
+      ],
+      "props": {}
+    },
+    {
+      "name": "Forearm.R",
+      "constraints": [
+        {
+          "name": "FK base",
+          "type": "COPY_TRANSFORMS",
+          "target": "Character_Rig",
+          "subtarget": "FK_Forearm.R",
+          "pole_subtarget": null,
+          "pole_angle": null,
+          "chain_count": null,
+          "use_stretch": null
+        },
+        {
+          "name": "IK blend",
+          "type": "COPY_TRANSFORMS",
+          "target": "Character_Rig",
+          "subtarget": "MCH_Forearm.R",
+          "pole_subtarget": null,
+          "pole_angle": null,
+          "chain_count": null,
+          "use_stretch": null
+        }
+      ],
+      "props": {}
+    },
+    {
+      "name": "Hand.R",
+      "constraints": [
+        {
+          "name": "FK base",
+          "type": "COPY_TRANSFORMS",
+          "target": "Character_Rig",
+          "subtarget": "FK_Hand.R",
+          "pole_subtarget": null,
+          "pole_angle": null,
+          "chain_count": null,
+          "use_stretch": null
+        },
+        {
+          "name": "IK blend",
+          "type": "COPY_TRANSFORMS",
+          "target": "Character_Rig",
+          "subtarget": "MCH_Hand.R",
+          "pole_subtarget": null,
+          "pole_angle": null,
+          "chain_count": null,
+          "use_stretch": null
+        }
+      ],
+      "props": {}
+    },
+    {
+      "name": "Thigh.L",
+      "constraints": [
+        {
+          "name": "FK base",
+          "type": "COPY_TRANSFORMS",
+          "target": "Character_Rig",
+          "subtarget": "FK_Thigh.L",
+          "pole_subtarget": null,
+          "pole_angle": null,
+          "chain_count": null,
+          "use_stretch": null
+        },
+        {
+          "name": "IK position",
+          "type": "COPY_LOCATION",
+          "target": "Character_Rig",
+          "subtarget": "MCH_Thigh.L",
+          "pole_subtarget": null,
+          "pole_angle": null,
+          "chain_count": null,
+          "use_stretch": null
+        },
+        {
+          "name": "IK aim preserve twist",
+          "type": "DAMPED_TRACK",
+          "target": "Character_Rig",
+          "subtarget": "MCH_Shin.L",
+          "pole_subtarget": null,
+          "pole_angle": null,
+          "chain_count": null,
+          "use_stretch": null
+        }
+      ],
+      "props": {}
+    },
+    {
+      "name": "Shin.L",
+      "constraints": [
+        {
+          "name": "FK base",
+          "type": "COPY_TRANSFORMS",
+          "target": "Character_Rig",
+          "subtarget": "FK_Shin.L",
+          "pole_subtarget": null,
+          "pole_angle": null,
+          "chain_count": null,
+          "use_stretch": null
+        },
+        {
+          "name": "IK position",
+          "type": "COPY_LOCATION",
+          "target": "Character_Rig",
+          "subtarget": "MCH_Shin.L",
+          "pole_subtarget": null,
+          "pole_angle": null,
+          "chain_count": null,
+          "use_stretch": null
+        },
+        {
+          "name": "IK aim preserve twist",
+          "type": "DAMPED_TRACK",
+          "target": "Character_Rig",
+          "subtarget": "MCH_Foot.L",
+          "pole_subtarget": null,
+          "pole_angle": null,
+          "chain_count": null,
+          "use_stretch": null
+        }
+      ],
+      "props": {}
+    },
+    {
+      "name": "Foot.L",
+      "constraints": [
+        {
+          "name": "FK base",
+          "type": "COPY_TRANSFORMS",
+          "target": "Character_Rig",
+          "subtarget": "FK_Foot.L",
+          "pole_subtarget": null,
+          "pole_angle": null,
+          "chain_count": null,
+          "use_stretch": null
+        },
+        {
+          "name": "IK blend",
+          "type": "COPY_TRANSFORMS",
+          "target": "Character_Rig",
+          "subtarget": "MCH_Foot.L",
+          "pole_subtarget": null,
+          "pole_angle": null,
+          "chain_count": null,
+          "use_stretch": null
+        }
+      ],
+      "props": {}
+    },
+    {
+      "name": "Thigh.R",
+      "constraints": [
+        {
+          "name": "FK base",
+          "type": "COPY_TRANSFORMS",
+          "target": "Character_Rig",
+          "subtarget": "FK_Thigh.R",
+          "pole_subtarget": null,
+          "pole_angle": null,
+          "chain_count": null,
+          "use_stretch": null
+        },
+        {
+          "name": "IK position",
+          "type": "COPY_LOCATION",
+          "target": "Character_Rig",
+          "subtarget": "MCH_Thigh.R",
+          "pole_subtarget": null,
+          "pole_angle": null,
+          "chain_count": null,
+          "use_stretch": null
+        },
+        {
+          "name": "IK aim preserve twist",
+          "type": "DAMPED_TRACK",
+          "target": "Character_Rig",
+          "subtarget": "MCH_Shin.R",
+          "pole_subtarget": null,
+          "pole_angle": null,
+          "chain_count": null,
+          "use_stretch": null
+        }
+      ],
+      "props": {}
+    },
+    {
+      "name": "Shin.R",
+      "constraints": [
+        {
+          "name": "FK base",
+          "type": "COPY_TRANSFORMS",
+          "target": "Character_Rig",
+          "subtarget": "FK_Shin.R",
+          "pole_subtarget": null,
+          "pole_angle": null,
+          "chain_count": null,
+          "use_stretch": null
+        },
+        {
+          "name": "IK position",
+          "type": "COPY_LOCATION",
+          "target": "Character_Rig",
+          "subtarget": "MCH_Shin.R",
+          "pole_subtarget": null,
+          "pole_angle": null,
+          "chain_count": null,
+          "use_stretch": null
+        },
+        {
+          "name": "IK aim preserve twist",
+          "type": "DAMPED_TRACK",
+          "target": "Character_Rig",
+          "subtarget": "MCH_Foot.R",
+          "pole_subtarget": null,
+          "pole_angle": null,
+          "chain_count": null,
+          "use_stretch": null
+        }
+      ],
+      "props": {}
+    },
+    {
+      "name": "Foot.R",
+      "constraints": [
+        {
+          "name": "FK base",
+          "type": "COPY_TRANSFORMS",
+          "target": "Character_Rig",
+          "subtarget": "FK_Foot.R",
+          "pole_subtarget": null,
+          "pole_angle": null,
+          "chain_count": null,
+          "use_stretch": null
+        },
+        {
+          "name": "IK blend",
+          "type": "COPY_TRANSFORMS",
+          "target": "Character_Rig",
+          "subtarget": "MCH_Foot.R",
+          "pole_subtarget": null,
+          "pole_angle": null,
+          "chain_count": null,
+          "use_stretch": null
+        }
+      ],
+      "props": {}
+    }
+  ],
+  "samples": [
+    {
+      "f": 1,
+      "bones": {
+        "Hips": {
+          "head": [
+            0.0,
+            0.017999999225139618,
+            -2.0
+          ],
+          "tail": [
+            4.515574719698989e-11,
+            0.017999999225139618,
+            -1.2999999523162842
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "Thigh.L": {
+          "head": [
+            0.7197533249855042,
+            -0.0008474718779325485,
+            -2.0999999046325684
+          ],
+          "tail": [
+            0.8451287746429443,
+            -1.5760111808776855,
+            -5.074444770812988
+          ],
+          "scale": [
+            1.000001311302185,
+            0.9999999403953552,
+            1.0000001192092896
+          ]
+        },
+        "Shin.L": {
+          "head": [
+            0.8451287746429443,
+            -1.576010823249817,
+            -5.074443817138672
+          ],
+          "tail": [
+            0.8740007281303406,
+            -1.3820217847824097,
+            -6.5830535888671875
+          ],
+          "scale": [
+            1.000001311302185,
+            0.9999997615814209,
+            1.0000001192092896
+          ]
+        },
+        "Foot.L": {
+          "head": [
+            0.8740007281303406,
+            -1.3820219039916992,
+            -6.583052635192871
+          ],
+          "tail": [
+            0.9060386419296265,
+            -2.2994635105133057,
+            -6.719052314758301
+          ],
+          "scale": [
+            1.000003457069397,
+            1.0000009536743164,
+            0.9999990463256836
+          ]
+        },
+        "Thigh.R": {
+          "head": [
+            -0.7197533845901489,
+            0.036847472190856934,
+            -2.0999999046325684
+          ],
+          "tail": [
+            -0.8650122284889221,
+            -0.09806382656097412,
+            -5.462272644042969
+          ],
+          "scale": [
+            1.000001311302185,
+            0.9999999403953552,
+            1.0000003576278687
+          ]
+        },
+        "Shin.R": {
+          "head": [
+            -0.8650122284889221,
+            -0.09806381165981293,
+            -5.462272644042969
+          ],
+          "tail": [
+            -0.8740087151527405,
+            0.9513542652130127,
+            -6.5636396408081055
+          ],
+          "scale": [
+            1.0000014305114746,
+            0.9999997615814209,
+            1.000000238418579
+          ]
+        },
+        "Foot.R": {
+          "head": [
+            -0.8740087151527405,
+            0.9513535499572754,
+            -6.563638687133789
+          ],
+          "tail": [
+            -0.9060466289520264,
+            0.03391134738922119,
+            -6.699638366699219
+          ],
+          "scale": [
+            1.0000032186508179,
+            1.0000016689300537,
+            0.9999991059303284
+          ]
+        }
+      }
+    },
+    {
+      "f": 5,
+      "bones": {
+        "Hips": {
+          "head": [
+            0.05785088613629341,
+            0.017999999225139618,
+            -2.0393924713134766
+          ],
+          "tail": [
+            0.06805811822414398,
+            0.01785820908844471,
+            -1.3394668102264404
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "Thigh.L": {
+          "head": [
+            0.7761714458465576,
+            0.003582312725484371,
+            -2.149881601333618
+          ],
+          "tail": [
+            0.8736048340797424,
+            -1.464884638786316,
+            -5.179450988769531
+          ],
+          "scale": [
+            1.000001311302185,
+            0.9999998807907104,
+            1.000000238418579
+          ]
+        },
+        "Shin.L": {
+          "head": [
+            0.8736048340797424,
+            -1.4648851156234741,
+            -5.179450035095215
+          ],
+          "tail": [
+            0.8740018010139465,
+            -0.8635082244873047,
+            -6.576845645904541
+          ],
+          "scale": [
+            1.000001311302185,
+            0.9999998211860657,
+            1.000000238418579
+          ]
+        },
+        "Foot.L": {
+          "head": [
+            0.8740018010139465,
+            -0.8635088205337524,
+            -6.576844215393066
+          ],
+          "tail": [
+            0.9060397148132324,
+            -1.7809505462646484,
+            -6.712843894958496
+          ],
+          "scale": [
+            1.000003457069397,
+            1.0000011920928955,
+            0.9999986290931702
+          ]
+        },
+        "Thigh.R": {
+          "head": [
+            -0.6633858680725098,
+            0.032458193600177765,
+            -2.12888240814209
+          ],
+          "tail": [
+            -0.8475217819213867,
+            0.3965757489204407,
+            -5.4721879959106445
+          ],
+          "scale": [
+            1.000001311302185,
+            0.9999998807907104,
+            1.000000238418579
+          ]
+        },
+        "Shin.R": {
+          "head": [
+            -0.8475216627120972,
+            0.3965775668621063,
+            -5.472187042236328
+          ],
+          "tail": [
+            -0.8740077614784241,
+            1.4592773914337158,
+            -6.560459136962891
+          ],
+          "scale": [
+            1.0000011920928955,
+            0.9999998211860657,
+            1.000000238418579
+          ]
+        },
+        "Foot.R": {
+          "head": [
+            -0.8740077614784241,
+            1.459276795387268,
+            -6.560458660125732
+          ],
+          "tail": [
+            -0.9060468673706055,
+            0.5417988896369934,
+            -6.6962151527404785
+          ],
+          "scale": [
+            1.0000027418136597,
+            1.000001311302185,
+            0.9999993443489075
+          ]
+        }
+      }
+    },
+    {
+      "f": 10,
+      "bones": {
+        "Hips": {
+          "head": [
+            0.09000000357627869,
+            0.017999999225139618,
+            -2.0
+          ],
+          "tail": [
+            0.10588118433952332,
+            0.018000001087784767,
+            -1.300180196762085
+          ],
+          "scale": [
+            0.9999999403953552,
+            0.9999999403953552,
+            1.0
+          ]
+        },
+        "Thigh.L": {
+          "head": [
+            0.8075459003448486,
+            0.017999999225139618,
+            -2.11630916595459
+          ],
+          "tail": [
+            0.8869327306747437,
+            -1.060299277305603,
+            -5.306159973144531
+          ],
+          "scale": [
+            1.000001311302185,
+            0.9999998807907104,
+            1.000000238418579
+          ]
+        },
+        "Shin.L": {
+          "head": [
+            0.8869327306747437,
+            -1.0602988004684448,
+            -5.306159496307373
+          ],
+          "tail": [
+            0.8740028738975525,
+            -0.21536242961883545,
+            -6.571182727813721
+          ],
+          "scale": [
+            1.0000014305114746,
+            0.9999998211860657,
+            1.0000001192092896
+          ]
+        },
+        "Foot.L": {
+          "head": [
+            0.8740028738975525,
+            -0.2153635025024414,
+            -6.571181297302246
+          ],
+          "tail": [
+            0.9060407876968384,
+            -1.132805347442627,
+            -6.707180976867676
+          ],
+          "scale": [
+            1.0000029802322388,
+            1.0000011920928955,
+            0.9999983310699463
+          ]
+        },
+        "Thigh.R": {
+          "head": [
+            -0.6320834159851074,
+            0.017999999225139618,
+            -2.08363938331604
+          ],
+          "tail": [
+            -0.8558468818664551,
+            -0.5355712175369263,
+            -5.398404121398926
+          ],
+          "scale": [
+            1.0000011920928955,
+            0.9999997615814209,
+            1.000000238418579
+          ]
+        },
+        "Shin.R": {
+          "head": [
+            -0.8558468222618103,
+            -0.5355730056762695,
+            -5.398404121398926
+          ],
+          "tail": [
+            -0.8740106225013733,
+            0.6414382457733154,
+            -6.362086296081543
+          ],
+          "scale": [
+            1.000001311302185,
+            0.9999997615814209,
+            1.000000238418579
+          ]
+        },
+        "Foot.R": {
+          "head": [
+            -0.8740106225013733,
+            0.6414368152618408,
+            -6.362084865570068
+          ],
+          "tail": [
+            -0.9061756730079651,
+            -0.27964699268341064,
+            -6.470676898956299
+          ],
+          "scale": [
+            1.0000030994415283,
+            1.0000014305114746,
+            0.9999985098838806
+          ]
+        }
+      }
+    },
+    {
+      "f": 14,
+      "bones": {
+        "Hips": {
+          "head": [
+            0.06894399970769882,
+            0.017999999225139618,
+            -1.9606077671051025
+          ],
+          "tail": [
+            0.08110886067152023,
+            0.018141793087124825,
+            -1.2607134580612183
+          ],
+          "scale": [
+            0.9999999403953552,
+            1.0,
+            1.0
+          ]
+        },
+        "Thigh.L": {
+          "head": [
+            0.786995530128479,
+            0.03009450063109398,
+            -2.073105812072754
+          ],
+          "tail": [
+            0.8813315033912659,
+            -0.638425886631012,
+            -5.372857093811035
+          ],
+          "scale": [
+            1.000001311302185,
+            0.9999999403953552,
+            1.0000001192092896
+          ]
+        },
+        "Shin.L": {
+          "head": [
+            0.8813315033912659,
+            -0.6384271383285522,
+            -5.372857093811035
+          ],
+          "tail": [
+            0.8740027546882629,
+            0.3031805753707886,
+            -6.5677170753479
+          ],
+          "scale": [
+            1.000001311302185,
+            0.9999998211860657,
+            1.000000238418579
+          ]
+        },
+        "Foot.L": {
+          "head": [
+            0.8740027546882629,
+            0.3031795620918274,
+            -6.567715644836426
+          ],
+          "tail": [
+            0.9060406684875488,
+            -0.6142621040344238,
+            -6.7037153244018555
+          ],
+          "scale": [
+            1.0000033378601074,
+            1.000001072883606,
+            0.9999986886978149
+          ]
+        },
+        "Thigh.R": {
+          "head": [
+            -0.6525833010673523,
+            0.005864989012479782,
+            -2.048079490661621
+          ],
+          "tail": [
+            -0.8406221270561218,
+            -1.4837799072265625,
+            -5.063005447387695
+          ],
+          "scale": [
+            1.0000011920928955,
+            0.9999998211860657,
+            1.000000238418579
+          ]
+        },
+        "Shin.R": {
+          "head": [
+            -0.8406221270561218,
+            -1.4837795495986938,
+            -5.063004493713379
+          ],
+          "tail": [
+            -0.874003529548645,
+            -0.7329962253570557,
+            -6.385721206665039
+          ],
+          "scale": [
+            1.000001072883606,
+            0.9999998807907104,
+            1.0000001192092896
+          ]
+        },
+        "Foot.R": {
+          "head": [
+            -0.8740034699440002,
+            -0.7329967617988586,
+            -6.385719299316406
+          ],
+          "tail": [
+            -0.9061596393585205,
+            -1.653825283050537,
+            -6.496459007263184
+          ],
+          "scale": [
+            1.0000028610229492,
+            1.0000016689300537,
+            0.9999986886978149
+          ]
+        }
+      }
+    },
+    {
+      "f": 19,
+      "bones": {
+        "Hips": {
+          "head": [
+            1.102182101152202e-17,
+            0.017999999225139618,
+            -2.0
+          ],
+          "tail": [
+            4.515575760533075e-11,
+            0.017999999225139618,
+            -1.2999999523162842
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "Thigh.L": {
+          "head": [
+            0.7197533845901489,
+            0.036847472190856934,
+            -2.0999999046325684
+          ],
+          "tail": [
+            0.8650122284889221,
+            -0.09806354343891144,
+            -5.462272644042969
+          ],
+          "scale": [
+            1.000001311302185,
+            0.9999998807907104,
+            1.000000238418579
+          ]
+        },
+        "Shin.L": {
+          "head": [
+            0.8650122284889221,
+            -0.09806352108716965,
+            -5.462272644042969
+          ],
+          "tail": [
+            0.8740089535713196,
+            0.9513543248176575,
+            -6.5636396408081055
+          ],
+          "scale": [
+            1.0000014305114746,
+            0.9999997019767761,
+            1.000000238418579
+          ]
+        },
+        "Foot.L": {
+          "head": [
+            0.8740089535713196,
+            0.9513537287712097,
+            -6.563639163970947
+          ],
+          "tail": [
+            0.9060468673706055,
+            0.03391188383102417,
+            -6.699638843536377
+          ],
+          "scale": [
+            1.000003457069397,
+            1.000001311302185,
+            0.9999989867210388
+          ]
+        },
+        "Thigh.R": {
+          "head": [
+            -0.7197533249855042,
+            -0.0008474718779325485,
+            -2.0999999046325684
+          ],
+          "tail": [
+            -0.84512859582901,
+            -1.5760093927383423,
+            -5.0744452476501465
+          ],
+          "scale": [
+            1.000001311302185,
+            0.9999999403953552,
+            1.000000238418579
+          ]
+        },
+        "Shin.R": {
+          "head": [
+            -0.84512859582901,
+            -1.5760092735290527,
+            -5.074444770812988
+          ],
+          "tail": [
+            -0.8740009665489197,
+            -1.3820216655731201,
+            -6.583054542541504
+          ],
+          "scale": [
+            1.000001311302185,
+            0.9999997019767761,
+            1.0000001192092896
+          ]
+        },
+        "Foot.R": {
+          "head": [
+            -0.8740009665489197,
+            -1.3820216655731201,
+            -6.583054065704346
+          ],
+          "tail": [
+            -0.9060388803482056,
+            -2.2994637489318848,
+            -6.719053745269775
+          ],
+          "scale": [
+            1.0000029802322388,
+            1.0000014305114746,
+            0.9999993443489075
+          ]
+        }
+      }
+    },
+    {
+      "f": 23,
+      "bones": {
+        "Hips": {
+          "head": [
+            -0.05785088613629341,
+            0.017999999225139618,
+            -2.0393924713134766
+          ],
+          "tail": [
+            -0.06805811822414398,
+            0.01785820722579956,
+            -1.3394668102264404
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "Thigh.L": {
+          "head": [
+            0.6633858680725098,
+            0.032458193600177765,
+            -2.12888240814209
+          ],
+          "tail": [
+            0.8475218415260315,
+            0.3965741693973541,
+            -5.4721879959106445
+          ],
+          "scale": [
+            1.000001311302185,
+            0.9999998807907104,
+            1.000000238418579
+          ]
+        },
+        "Shin.L": {
+          "head": [
+            0.8475217223167419,
+            0.39657604694366455,
+            -5.472187519073486
+          ],
+          "tail": [
+            0.8740078806877136,
+            1.4592773914337158,
+            -6.560458183288574
+          ],
+          "scale": [
+            1.0000011920928955,
+            0.9999998211860657,
+            1.0000001192092896
+          ]
+        },
+        "Foot.L": {
+          "head": [
+            0.8740078806877136,
+            1.4592769145965576,
+            -6.560457706451416
+          ],
+          "tail": [
+            0.9060470461845398,
+            0.5417992472648621,
+            -6.696214199066162
+          ],
+          "scale": [
+            1.0000033378601074,
+            1.000001072883606,
+            0.9999991059303284
+          ]
+        },
+        "Thigh.R": {
+          "head": [
+            -0.7761714458465576,
+            0.003582315519452095,
+            -2.149881601333618
+          ],
+          "tail": [
+            -0.873604953289032,
+            -1.464884638786316,
+            -5.179450988769531
+          ],
+          "scale": [
+            1.000001311302185,
+            0.9999999403953552,
+            1.000000238418579
+          ]
+        },
+        "Shin.R": {
+          "head": [
+            -0.873604953289032,
+            -1.4648847579956055,
+            -5.179450035095215
+          ],
+          "tail": [
+            -0.8740018010139465,
+            -0.8635083436965942,
+            -6.576846122741699
+          ],
+          "scale": [
+            1.0000011920928955,
+            0.9999998211860657,
+            1.000000238418579
+          ]
+        },
+        "Foot.R": {
+          "head": [
+            -0.8740018010139465,
+            -0.863508939743042,
+            -6.576844215393066
+          ],
+          "tail": [
+            -0.9060397148132324,
+            -1.7809512615203857,
+            -6.712844371795654
+          ],
+          "scale": [
+            1.0000030994415283,
+            1.0000017881393433,
+            0.9999988079071045
+          ]
+        }
+      }
+    },
+    {
+      "f": 28,
+      "bones": {
+        "Hips": {
+          "head": [
+            -0.09000000357627869,
+            0.017999999225139618,
+            -2.0
+          ],
+          "tail": [
+            -0.10588118433952332,
+            0.01799999736249447,
+            -1.300180196762085
+          ],
+          "scale": [
+            0.9999999403953552,
+            0.9999999403953552,
+            1.0
+          ]
+        },
+        "Thigh.L": {
+          "head": [
+            0.6320834159851074,
+            0.017999999225139618,
+            -2.08363938331604
+          ],
+          "tail": [
+            0.8558470606803894,
+            -0.5355712175369263,
+            -5.398404121398926
+          ],
+          "scale": [
+            1.0000011920928955,
+            0.9999997615814209,
+            1.0000001192092896
+          ]
+        },
+        "Shin.L": {
+          "head": [
+            0.8558470010757446,
+            -0.535571813583374,
+            -5.398403644561768
+          ],
+          "tail": [
+            0.8740102052688599,
+            0.6414384841918945,
+            -6.362086772918701
+          ],
+          "scale": [
+            1.000001311302185,
+            0.9999997615814209,
+            1.0000001192092896
+          ]
+        },
+        "Foot.L": {
+          "head": [
+            0.8740101456642151,
+            0.6414371728897095,
+            -6.362085342407227
+          ],
+          "tail": [
+            0.9061751961708069,
+            -0.2796463966369629,
+            -6.470677375793457
+          ],
+          "scale": [
+            1.0000030994415283,
+            1.0000011920928955,
+            0.9999982714653015
+          ]
+        },
+        "Thigh.R": {
+          "head": [
+            -0.8075459003448486,
+            0.017999999225139618,
+            -2.11630916595459
+          ],
+          "tail": [
+            -0.8869326114654541,
+            -1.060299277305603,
+            -5.306159973144531
+          ],
+          "scale": [
+            1.000001311302185,
+            0.9999998807907104,
+            1.000000238418579
+          ]
+        },
+        "Shin.R": {
+          "head": [
+            -0.8869326114654541,
+            -1.0602985620498657,
+            -5.306159496307373
+          ],
+          "tail": [
+            -0.8740029335021973,
+            -0.21536201238632202,
+            -6.571182727813721
+          ],
+          "scale": [
+            1.0000014305114746,
+            0.9999998211860657,
+            1.000000238418579
+          ]
+        },
+        "Foot.R": {
+          "head": [
+            -0.8740029335021973,
+            -0.21536308526992798,
+            -6.571181297302246
+          ],
+          "tail": [
+            -0.9060407876968384,
+            -1.1328051090240479,
+            -6.707180976867676
+          ],
+          "scale": [
+            1.0000029802322388,
+            1.0000014305114746,
+            0.9999986290931702
+          ]
+        }
+      }
+    },
+    {
+      "f": 32,
+      "bones": {
+        "Hips": {
+          "head": [
+            -0.06894399970769882,
+            0.017999999225139618,
+            -1.9606077671051025
+          ],
+          "tail": [
+            -0.08110886067152023,
+            0.018141791224479675,
+            -1.2607134580612183
+          ],
+          "scale": [
+            0.9999999403953552,
+            1.0,
+            1.0
+          ]
+        },
+        "Thigh.L": {
+          "head": [
+            0.6525833010673523,
+            0.0058649880811572075,
+            -2.048079490661621
+          ],
+          "tail": [
+            0.8406220078468323,
+            -1.4837812185287476,
+            -5.063004493713379
+          ],
+          "scale": [
+            1.000001311302185,
+            0.9999998211860657,
+            1.000000238418579
+          ]
+        },
+        "Shin.L": {
+          "head": [
+            0.8406219482421875,
+            -1.4837806224822998,
+            -5.0630035400390625
+          ],
+          "tail": [
+            0.8740034103393555,
+            -0.7329962253570557,
+            -6.385719299316406
+          ],
+          "scale": [
+            1.0000011920928955,
+            0.9999998807907104,
+            1.0000001192092896
+          ]
+        },
+        "Foot.L": {
+          "head": [
+            0.8740033507347107,
+            -0.732996940612793,
+            -6.385717868804932
+          ],
+          "tail": [
+            0.906159520149231,
+            -1.6538255214691162,
+            -6.496457576751709
+          ],
+          "scale": [
+            1.0000030994415283,
+            1.0000016689300537,
+            0.9999985098838806
+          ]
+        },
+        "Thigh.R": {
+          "head": [
+            -0.7869954705238342,
+            0.03009449876844883,
+            -2.073105812072754
+          ],
+          "tail": [
+            -0.8813314437866211,
+            -0.6384279727935791,
+            -5.372857093811035
+          ],
+          "scale": [
+            1.0000011920928955,
+            0.9999998807907104,
+            1.000000238418579
+          ]
+        },
+        "Shin.R": {
+          "head": [
+            -0.8813314437866211,
+            -0.6384279727935791,
+            -5.372857093811035
+          ],
+          "tail": [
+            -0.8740030527114868,
+            0.3031803369522095,
+            -6.567716598510742
+          ],
+          "scale": [
+            1.000001311302185,
+            0.9999998211860657,
+            1.000000238418579
+          ]
+        },
+        "Foot.R": {
+          "head": [
+            -0.8740030527114868,
+            0.3031797409057617,
+            -6.567715167999268
+          ],
+          "tail": [
+            -0.9060409069061279,
+            -0.6142621040344238,
+            -6.703714847564697
+          ],
+          "scale": [
+            1.0000028610229492,
+            1.000001311302185,
+            0.9999988675117493
+          ]
+        }
+      }
+    },
+    {
+      "f": 37,
+      "bones": {
+        "Hips": {
+          "head": [
+            0.0,
+            0.017999999225139618,
+            -2.0
+          ],
+          "tail": [
+            4.515574719698989e-11,
+            0.017999999225139618,
+            -1.2999999523162842
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "Thigh.L": {
+          "head": [
+            0.7197533249855042,
+            -0.0008474718779325485,
+            -2.0999999046325684
+          ],
+          "tail": [
+            0.8451287746429443,
+            -1.5760111808776855,
+            -5.074444770812988
+          ],
+          "scale": [
+            1.000001311302185,
+            0.9999999403953552,
+            1.0000001192092896
+          ]
+        },
+        "Shin.L": {
+          "head": [
+            0.8451287746429443,
+            -1.576010823249817,
+            -5.074443817138672
+          ],
+          "tail": [
+            0.8740007281303406,
+            -1.3820217847824097,
+            -6.5830535888671875
+          ],
+          "scale": [
+            1.000001311302185,
+            0.9999997615814209,
+            1.0000001192092896
+          ]
+        },
+        "Foot.L": {
+          "head": [
+            0.8740007281303406,
+            -1.3820219039916992,
+            -6.583052635192871
+          ],
+          "tail": [
+            0.9060386419296265,
+            -2.2994635105133057,
+            -6.719052314758301
+          ],
+          "scale": [
+            1.000003457069397,
+            1.0000009536743164,
+            0.9999990463256836
+          ]
+        },
+        "Thigh.R": {
+          "head": [
+            -0.7197533845901489,
+            0.036847472190856934,
+            -2.0999999046325684
+          ],
+          "tail": [
+            -0.8650122284889221,
+            -0.09806382656097412,
+            -5.462272644042969
+          ],
+          "scale": [
+            1.000001311302185,
+            0.9999999403953552,
+            1.0000003576278687
+          ]
+        },
+        "Shin.R": {
+          "head": [
+            -0.8650122284889221,
+            -0.09806381165981293,
+            -5.462272644042969
+          ],
+          "tail": [
+            -0.8740087151527405,
+            0.9513542652130127,
+            -6.5636396408081055
+          ],
+          "scale": [
+            1.0000014305114746,
+            0.9999997615814209,
+            1.000000238418579
+          ]
+        },
+        "Foot.R": {
+          "head": [
+            -0.8740087151527405,
+            0.9513535499572754,
+            -6.563638687133789
+          ],
+          "tail": [
+            -0.9060466289520264,
+            0.03391134738922119,
+            -6.699638366699219
+          ],
+          "scale": [
+            1.0000032186508179,
+            1.0000016689300537,
+            0.9999991059303284
+          ]
+        }
+      }
+    }
+  ]
+}

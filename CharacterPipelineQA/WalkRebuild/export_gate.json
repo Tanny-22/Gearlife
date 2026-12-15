@@ -1,0 +1,16 @@
+{
+  "stageB_baked": {
+    "position_error_m": 1.3498797069403954e-07,
+    "rotation_error_deg": 0,
+    "worst_bone": "Shoulder.R"
+  },
+  "stageC_roundtrip": {
+    "position_error_m": 6.045998105009898e-07,
+    "rotation_error_deg": 1.0017912669061661e-05,
+    "worst_bone": "Hand.R"
+  },
+  "bones": 19,
+  "duration": 1.2333333333333334,
+  "fps": 30,
+  "fbx_bytes": 189724
+}

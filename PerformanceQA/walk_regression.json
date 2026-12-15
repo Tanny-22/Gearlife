@@ -1,0 +1,97 @@
+[
+  {
+    "test": "Initial driving isolation",
+    "passed": true,
+    "detail": "walk pose weight=0 hand errors=5.960464E-08,3.81656E-07"
+  },
+  {
+    "test": "Exit using existing door sequence",
+    "passed": true,
+    "detail": "state=OnFoot"
+  },
+  {
+    "test": "Standing",
+    "passed": true,
+    "detail": "Speed=0"
+  },
+  {
+    "test": "Start walking",
+    "passed": true,
+    "detail": "mean horizontal m/s=0.3502932 max rate error=2.740738E-08 max limb length error=0 backward knee=0"
+  },
+  {
+    "test": "Start walking driving layers disabled",
+    "passed": true,
+    "detail": "layers=0,0"
+  },
+  {
+    "test": "Slow walking",
+    "passed": true,
+    "detail": "mean horizontal m/s=0.2500335 max rate error=1.412602E-08 max limb length error=0 backward knee=0"
+  },
+  {
+    "test": "Slow walking driving layers disabled",
+    "passed": true,
+    "detail": "layers=0,0"
+  },
+  {
+    "test": "Normal walking five cycles",
+    "passed": true,
+    "detail": "mean horizontal m/s=0.5005878 max rate error=5.938102E-08 max limb length error=0 backward knee=0"
+  },
+  {
+    "test": "Normal walking five cycles driving layers disabled",
+    "passed": true,
+    "detail": "layers=0,0"
+  },
+  {
+    "test": "Five continuous cycles without restart",
+    "passed": false,
+    "detail": "phase delta=4.717669"
+  },
+  {
+    "test": "Turn",
+    "passed": true,
+    "detail": "mean horizontal m/s=0.700196 max rate error=5.209712E-08 max limb length error=0 backward knee=0"
+  },
+  {
+    "test": "Turn driving layers disabled",
+    "passed": true,
+    "detail": "layers=0,0"
+  },
+  {
+    "test": "Stop",
+    "passed": true,
+    "detail": "Speed=1.990286E-06"
+  },
+  {
+    "test": "Enter using existing sequence",
+    "passed": true,
+    "detail": "state=Driving"
+  },
+  {
+    "test": "Driving regression",
+    "passed": true,
+    "detail": "walk pose weight=0 hand errors=7.251218E-07,7.633119E-07"
+  },
+  {
+    "test": "Exit and walk again",
+    "passed": true,
+    "detail": "state=OnFoot"
+  },
+  {
+    "test": "Walking after exit",
+    "passed": true,
+    "detail": "mean horizontal m/s=0.699921 max rate error=5.413532E-08 max limb length error=0 backward knee=0"
+  },
+  {
+    "test": "Walking after exit driving layers disabled",
+    "passed": true,
+    "detail": "layers=0,0"
+  },
+  {
+    "test": "Independent existing NPC movement",
+    "passed": true,
+    "detail": "maximum NPC m/s=0.7008959"
+  }
+]

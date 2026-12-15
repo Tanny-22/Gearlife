@@ -1,0 +1,119 @@
+{
+  "status": "Functional animation integration implemented; driver geometry-fit acceptance remains unresolved",
+  "causes": [
+    "Blender anatomical forward -Y became native Unity -Z while the gameplay visual root faced +Z; measured support-foot motion confirmed reversed apparent locomotion.",
+    "Previous walk reference speed was 0.5063264 m/s; 1.55 m/s movement multiplied playback about 3.06x on a one-second cycle.",
+    "Model and animation-only FBXs had different implicit root/bind-axis conversion; corrected with an explicit shared wrapper and regenerated validated Humanoid Avatar.",
+    "Raw transform-speed sampling caused rate jitter. The Humanoid foot-IK option also lifted the corrected rig; replaced with authored ankle-height curves and semantic two-bone IK."
+  ],
+  "blender": {
+    "editableFile": "CharacterPipelineTools/Character_Animation_Rework.blend",
+    "originalFilePreserved": "C:/Users/ADMIN/เอกสาร/Blander/52_23_22_walk.blend",
+    "walk": {
+      "fps": 30,
+      "frames": [
+        1,
+        37
+      ],
+      "durationSeconds": 1.2,
+      "primaryFrames": [
+        1,
+        5,
+        10,
+        14,
+        19,
+        23,
+        28,
+        32,
+        37
+      ],
+      "inPlace": true,
+      "nativeSpeedMetersPerSecond": 0.60453199,
+      "virtualCycleDistanceMeters": 0.725438388
+    },
+    "changes": "Moderate stride, reduced arm swing, knee-pole fitting, pelvis/chest motion, contact refinement and exact loop closure; original walk retained as Walk_Loop_PreRework.",
+    "sourceIntegrity": "SHA-256 comparison passed for original mesh coordinates, topology, UVs, materials, skin weights, modifiers and all 60 rest bones.",
+    "export": "One shared two-mesh static model and 11 animation-only FBXs; identical 19-bone hierarchy, unit armature scale, no leaf/control bones or mesh duplication in animation files.",
+    "clips": [
+      "Idle",
+      "Walk_Loop",
+      "Driving_Idle",
+      "Driving_Steer_Left",
+      "Driving_Steer_Right",
+      "Driving_Accelerate",
+      "Driving_Brake",
+      "Driving_Shift_Gear",
+      "Driving_Handbrake",
+      "Enter_Vehicle",
+      "Exit_Vehicle"
+    ]
+  },
+  "unity": {
+    "assetRoot": "Assets/_DivingInBangkok/Characters",
+    "avatar": "Valid Humanoid; 19 mapped bones; original model GUID and compatible hierarchy retained.",
+    "controller": "Existing Shared/AnimatorControllers/AC_Character_Base.controller extended with Vehicle sub-state machine, steering Blend Tree, left-arm gesture mask/layer, right-leg pedal mask/layer; Locomotion Idle/Walk retained.",
+    "parameters": [
+      "Speed",
+      "WalkRate",
+      "IsDriving",
+      "Steering",
+      "Throttle",
+      "Brake",
+      "Pedal",
+      "EnterVehicle",
+      "ExitVehicle",
+      "ShiftGear",
+      "Handbrake",
+      "LeftFootHeight",
+      "RightFootHeight"
+    ],
+    "movement": "Existing controls, movement/AI routes, cameras, vehicle physics and hotkeys retained. Walking animation uses filtered measured horizontal speed in m/s and a single positive WalkRate factor. Player/pedestrians 0.70 m/s, passenger 0.80 m/s; typical rates 1.16 and 1.32. Apply Root Motion disabled.",
+    "driver": "VehicleDriverAnimation follows the taxi and physical wheel/accelerator transforms. Two-bone IK, staggered regripping, right-foot pedal switching, state-edge gear/handbrake triggers and actual door-open/closed waits. Walking/capsule and service input locks are restored after exit. Head renderer hidden only for the driver camera.",
+    "sharedArchitecture": "14 independent Animator instances share one character model, Avatar, controller and clips. CharacterVisual separates visuals from root gameplay and preserves animation phase during replacement; semantic Humanoid bones drive IK."
+  },
+  "modified": {
+    "scripts": [
+      "Assets/_DivingInBangkok/Characters/Shared/Scripts/CharacterVisual.cs",
+      "Assets/_DivingInBangkok/Characters/Player/Scripts/DriverOnFootCharacter.cs",
+      "Assets/_DivingInBangkok/Characters/Player/Scripts/VehicleDriverAnimation.cs",
+      "Assets/_DivingInBangkok/Characters/Player/Scripts/DriverRigAnchors.cs",
+      "Assets/_DivingInBangkok/Scripts/Vehicles/TaxiInput.cs",
+      "Assets/_DivingInBangkok/Scripts/Vehicles/VehicleDoorController.cs",
+      "Assets/_DivingInBangkok/Editor/DriverAnimationAuthoring.cs",
+      "Assets/_DivingInBangkok/Editor/DriverAnimationValidation.cs",
+      "Assets/_DivingInBangkok/Editor/CharacterPoseQA.cs"
+    ],
+    "prefabs": [
+      "Characters/Player/Prefabs/Player_Character.prefab",
+      "Characters/Shared/Prefabs/Character_Visual.prefab",
+      "Prefabs/Vehicles/PlayerTaxi.prefab",
+      "Prefabs/NPCs/Pedestrian.prefab",
+      "Prefabs/NPCs/PassengerNPC.prefab"
+    ],
+    "scene": "Assets/_DivingInBangkok/Scenes/PathumWan_Prototype.unity",
+    "assets": "Character_Base.fbx; Character_Base@Idle.fbx; Character_Base@Walk_Loop.fbx; nine new driving FBXs; existing AC_Character_Base; AM_Driver_LeftArm.mask and AM_Driver_RightLeg.mask",
+    "backups": "CharacterPipelineBackups/DriverRework"
+  },
+  "tests": {
+    "runtimeReport": "CharacterPipelineQA/DriverRework/runtime_validation.json",
+    "runtime": {
+      "passed": 24,
+      "failed": 1,
+      "unavailable": 1
+    },
+    "performed": "Play Mode with frozen chassis for controlled visual inspection; existing wheel/pedal actuators and controllers ran. Slow/normal walking, sustained cycles, turning/stopping, independent NPC movement, seated idle, steering both ways/full lock, accelerator/brake, combined steering/pedals, selector/parking-brake state events, exit and re-entry.",
+    "pose": "Unity Walk loop matrix/rotation error 0, root drift 0; sampled foot-surface heights 0.0000504 to 0.0019593 m; skin remap passed.",
+    "fbxReport": "CharacterPipelineQA/DriverRework/fbx_validation.json",
+    "sourceReport": "CharacterPipelineQA/DriverRework/source_integrity.json",
+    "console": "Zero current compilation errors or warnings after final import and runtime suite.",
+    "firstPerson": "Actual driver-camera screenshot captured; head hidden and view/cockpit/mirrors render. Large preserved hands limit wheel visibility.",
+    "notPerformed": "Standalone/production build; physical keyboard playthrough; unconstrained moving-taxi road trial; exhaustive mesh-intersection proof during every enter/exit frame."
+  },
+  "limitations": [
+    "Measured seated head top 1.027075 m versus inner roof 0.9201 m: approximately 10.7 cm clearance failure. Current preserved proportions require excessive torso lean; driver pose is not accepted as a fully natural, clipping-free final fit.",
+    "Large existing hand geometry obscures part of the steering wheel in first person. Meshes and character proportions were deliberately preserved.",
+    "No separate brake pedal, gear selector or handbrake actuator exists in the taxi geometry. Logical anchors and vehicle state events work, but physical actuator contact/synchronization cannot be validated.",
+    "Source inherited zero-area/overlapping UVs and open neck boundary were preserved under the requirement to keep topology and UVs.",
+    "Enter/exit sequencing and controller restoration passed; exhaustive clipping/contact validation remains incomplete."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+    "scene": "Assets/_DivingInBangkok/Scenes/PathumWan_Prototype.unity",
+    "assetRoot": "Assets/_DivingInBangkok/Characters",
+    "fbx": [
+        "Shared/Models/Character_Base.fbx",
+        "Shared/Animations/Character_Base@Walk_Loop.fbx",
+        "Shared/Animations/Character_Base@Idle.fbx"
+    ],
+    "avatar": "Valid Humanoid, 19 mapped deform bones, shared model subasset",
+    "controller": "AC_Character_Base: Speed blend tree Idle/Walk; WalkRate calibrated to 0.5063264 m/s; foot IK enabled; root motion disabled",
+    "player": "Player_Character.prefab; existing taxi Tab state and configured movement actions; additive on-foot controller and existing camera anchor",
+    "npc": "NPC_Base.prefab variant plus updated existing Pedestrian.prefab and PassengerNPC.prefab; 12 pedestrians and 1 passenger integrated",
+    "skins": "CharacterVisual.ReplaceVisual, RemapSkin, SetSharedMaterial; gameplay components preserved",
+    "changedExisting": [
+        "Assets/_DivingInBangkok/Prefabs/NPCs/Pedestrian.prefab",
+        "Assets/_DivingInBangkok/Prefabs/NPCs/PassengerNPC.prefab",
+        "Assets/_DivingInBangkok/Scenes/PathumWan_Prototype.unity",
+        "ProjectSettings/QualitySettings.asset"
+    ],
+    "addedScripts": [
+        "Characters/Shared/Scripts/CharacterVisual.cs",
+        "Characters/Player/Scripts/DriverOnFootCharacter.cs",
+        "Editor/CharacterPipeline.cs",
+        "Editor/CharacterPipelineQA.cs",
+        "Editor/CharacterPoseQA.cs",
+        "Editor/CharacterGrounding.cs",
+        "Editor/CharacterSkinQuality.cs",
+        "Editor/CharacterPipelineInspection.cs"
+    ],
+    "source": "Original source file/control rig/Walk_Loop preserved; clean editable export copy and pre-integration Blender backup in CharacterPipelineBackups",
+    "staticTests": "18/18 passed; static_validation.json",
+    "runtimeTests": "27/27 passed; runtime_validation.json; synthetic keyboard drove configured input action; NPC existing movement; passenger API; visual replacement",
+    "poseTests": "Exact Unity loop endpoints; zero root drift; sampled foot surface +0.485 to +4.217 mm; compatible skin bone remap passed; pose_validation.txt",
+    "console": "No errors or warnings after final Play Mode tests",
+    "limitations": [
+        "Existing body UV zero-area faces, overlaps, and open neck boundary preserved by request",
+        "No source materials existed; neutral shared material added to export/Unity only",
+        "Live Blender MCP bake and subsequent scene read timed out; isolated Blender CLI completed export from MCP-saved backup",
+        "Full taxi mission flow, physical user input and mobile controls were not tested; no production build made"
+    ]
+}

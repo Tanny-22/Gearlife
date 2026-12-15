@@ -1,0 +1,37 @@
+[
+  {
+    "caseName": "all",
+    "ms": 139.03374929134159,
+    "gpu": 131.65983210958905,
+    "draw": 3601.4109589041095,
+    "samples": 73
+  },
+  {
+    "caseName": "mirror-off diagnostic",
+    "ms": 133.73979612400657,
+    "gpu": 125.8614298947368,
+    "draw": 2456.1315789473683,
+    "samples": 76
+  },
+  {
+    "caseName": "ambient occlusion off diagnostic",
+    "ms": 133.45950841903687,
+    "gpu": 132.680704,
+    "draw": 2496.0,
+    "samples": 1
+  },
+  {
+    "caseName": "mirror range 80",
+    "ms": 139.87938243232361,
+    "gpu": 114.10482498630138,
+    "draw": 3654.4657534246576,
+    "samples": 73
+  },
+  {
+    "caseName": "main camera 150",
+    "ms": 138.47940690713386,
+    "gpu": 129.23323265753424,
+    "draw": 3359.0821917808221,
+    "samples": 73
+  }
+]

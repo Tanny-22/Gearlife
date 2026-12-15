@@ -1,0 +1,1503 @@
+{
+  "version": "4.6",
+  "buildings": 52,
+  "modules": 17,
+  "totalFBX": 69,
+  "validatedFBX": 69,
+  "materials": 47,
+  "textureFiles": 2,
+  "triangleRange": [
+    28,
+    7532
+  ],
+  "totalTriangles": 131226,
+  "errors": [],
+  "assets": [
+    {
+      "name": "BLD_COM_Barber_01",
+      "fileExists": true,
+      "bytes": 46940,
+      "triangles": 1180,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 4.76837158203125e-07,
+      "maxVertexErrorM": 6.743495646333031e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_COM_Cafe_01",
+      "fileExists": true,
+      "bytes": 43660,
+      "triangles": 1098,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 4.76837158203125e-07,
+      "maxVertexErrorM": 6.743495646333031e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_COM_Convenience_01",
+      "fileExists": true,
+      "bytes": 46316,
+      "triangles": 1184,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 4.76837158203125e-07,
+      "maxVertexErrorM": 6.743495646333031e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_COM_Corner_01",
+      "fileExists": true,
+      "bytes": 58380,
+      "triangles": 1918,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 9.5367431640625e-07,
+      "maxVertexErrorM": 9.5367431640625e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_COM_Grocery_01",
+      "fileExists": true,
+      "bytes": 43980,
+      "triangles": 1130,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 4.76837158203125e-07,
+      "maxVertexErrorM": 6.743495646333031e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_COM_Laundromat_01",
+      "fileExists": true,
+      "bytes": 43036,
+      "triangles": 1130,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 4.76837158203125e-07,
+      "maxVertexErrorM": 6.743495646333031e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_COM_ModernShophouse_01",
+      "fileExists": true,
+      "bytes": 35964,
+      "triangles": 1124,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 4.76837158203125e-07,
+      "maxVertexErrorM": 7.152557373046875e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_COM_NoodleShop_01",
+      "fileExists": true,
+      "bytes": 44140,
+      "triangles": 1122,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 4.76837158203125e-07,
+      "maxVertexErrorM": 6.743495646333031e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_COM_OldShophouse_01",
+      "fileExists": true,
+      "bytes": 36924,
+      "triangles": 1180,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 4.76837158203125e-07,
+      "maxVertexErrorM": 6.743495646333031e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_COM_Pharmacy_01",
+      "fileExists": true,
+      "bytes": 46060,
+      "triangles": 1342,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 4.76837158203125e-07,
+      "maxVertexErrorM": 6.743495646333031e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_COM_Repair_01",
+      "fileExists": true,
+      "bytes": 41580,
+      "triangles": 1124,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 4.76837158203125e-07,
+      "maxVertexErrorM": 6.743495646333031e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_COM_Restaurant_01",
+      "fileExists": true,
+      "bytes": 41660,
+      "triangles": 1120,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 4.76837158203125e-07,
+      "maxVertexErrorM": 6.743495646333031e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_GEN_Apartment_01",
+      "fileExists": true,
+      "bytes": 60284,
+      "triangles": 2928,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 9.5367431640625e-07,
+      "maxVertexErrorM": 1.3486991292666062e-06,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_GEN_Cafe_01",
+      "fileExists": true,
+      "bytes": 35804,
+      "triangles": 656,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 3.019916050561733e-07,
+      "maxVertexErrorM": 6.743495646333031e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_GEN_Condo_01",
+      "fileExists": true,
+      "bytes": 94364,
+      "triangles": 5878,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 1.430511474609375e-06,
+      "maxVertexErrorM": 1.719260808386025e-06,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_GEN_Convenience_01",
+      "fileExists": true,
+      "bytes": 40764,
+      "triangles": 746,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 4.76837158203125e-07,
+      "maxVertexErrorM": 6.743495646333031e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_GEN_Garage_01",
+      "fileExists": true,
+      "bytes": 35916,
+      "triangles": 736,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 4.76837158203125e-07,
+      "maxVertexErrorM": 6.743495646333031e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_GEN_GlassTower_01",
+      "fileExists": true,
+      "bytes": 112428,
+      "triangles": 6546,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 4.76837158203125e-07,
+      "maxVertexErrorM": 2.2649765014648438e-06,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_GEN_Grocery_01",
+      "fileExists": true,
+      "bytes": 31868,
+      "triangles": 462,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 4.76837158203125e-07,
+      "maxVertexErrorM": 6.743495646333031e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_GEN_Hospital_01",
+      "fileExists": true,
+      "bytes": 128236,
+      "triangles": 6086,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 6.039832101123466e-07,
+      "maxVertexErrorM": 1.0132789611816406e-06,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_GEN_Hotel_01",
+      "fileExists": true,
+      "bytes": 125868,
+      "triangles": 5126,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 9.5367431640625e-07,
+      "maxVertexErrorM": 1.430511474609375e-06,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_GEN_Mall_01",
+      "fileExists": true,
+      "bytes": 103516,
+      "triangles": 4224,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 7.549789984295785e-07,
+      "maxVertexErrorM": 1.3486991292666062e-06,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_GEN_Office_01",
+      "fileExists": true,
+      "bytes": 78652,
+      "triangles": 4232,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 1.430511474609375e-06,
+      "maxVertexErrorM": 1.430511474609375e-06,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_GEN_Shophouse_01",
+      "fileExists": true,
+      "bytes": 47404,
+      "triangles": 1756,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 4.76837158203125e-07,
+      "maxVertexErrorM": 8.596304041930125e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_GEN_ThaiHouse_01",
+      "fileExists": true,
+      "bytes": 28940,
+      "triangles": 742,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 4.76837158203125e-07,
+      "maxVertexErrorM": 6.743495646333031e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_GEN_ThaiRestaurant_01",
+      "fileExists": true,
+      "bytes": 45852,
+      "triangles": 1346,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 4.76837158203125e-07,
+      "maxVertexErrorM": 6.743495646333031e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_GEN_Townhouse_01",
+      "fileExists": true,
+      "bytes": 30732,
+      "triangles": 780,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 4.76837158203125e-07,
+      "maxVertexErrorM": 6.743495646333031e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_GEN_Warehouse_01",
+      "fileExists": true,
+      "bytes": 29740,
+      "triangles": 716,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 4.76837158203125e-07,
+      "maxVertexErrorM": 6.743495646333031e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_RES_CarportHouse_01",
+      "fileExists": true,
+      "bytes": 28540,
+      "triangles": 606,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 4.76837158203125e-07,
+      "maxVertexErrorM": 5.331201577973843e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_RES_ConcreteHouse_01",
+      "fileExists": true,
+      "bytes": 30428,
+      "triangles": 720,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 4.76837158203125e-07,
+      "maxVertexErrorM": 5.331201577973843e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_RES_Corner_01",
+      "fileExists": true,
+      "bytes": 34892,
+      "triangles": 1040,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 4.76837158203125e-07,
+      "maxVertexErrorM": 6.743495646333031e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_RES_Dormitory_01",
+      "fileExists": true,
+      "bytes": 58844,
+      "triangles": 2690,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 9.5367431640625e-07,
+      "maxVertexErrorM": 9.5367431640625e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_RES_FamilyHouse_01",
+      "fileExists": true,
+      "bytes": 39532,
+      "triangles": 1420,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 4.76837158203125e-07,
+      "maxVertexErrorM": 6.743495646333031e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_RES_MixedUse_01",
+      "fileExists": true,
+      "bytes": 44124,
+      "triangles": 1812,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 9.5367431640625e-07,
+      "maxVertexErrorM": 9.5367431640625e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_RES_ModernHouse_01",
+      "fileExists": true,
+      "bytes": 46204,
+      "triangles": 1688,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 4.76837158203125e-07,
+      "maxVertexErrorM": 7.152557373046875e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_RES_RentalApartment_01",
+      "fileExists": true,
+      "bytes": 59676,
+      "triangles": 2784,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 9.5367431640625e-07,
+      "maxVertexErrorM": 1.1920928955078125e-06,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_RES_RowHouse_01",
+      "fileExists": true,
+      "bytes": 34124,
+      "triangles": 1116,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 4.76837158203125e-07,
+      "maxVertexErrorM": 6.743495646333031e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_RES_ShopHouse_01",
+      "fileExists": true,
+      "bytes": 37804,
+      "triangles": 1018,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 4.76837158203125e-07,
+      "maxVertexErrorM": 6.743495646333031e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_RES_TownhouseRow_01",
+      "fileExists": true,
+      "bytes": 39708,
+      "triangles": 1244,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 4.76837158203125e-07,
+      "maxVertexErrorM": 6.743495646333031e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_RES_WoodHouse_01",
+      "fileExists": true,
+      "bytes": 30252,
+      "triangles": 760,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 4.76837158203125e-07,
+      "maxVertexErrorM": 6.743495646333031e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_URB_Commercial_01",
+      "fileExists": true,
+      "bytes": 49068,
+      "triangles": 1994,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 9.5367431640625e-07,
+      "maxVertexErrorM": 9.5367431640625e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_URB_Condo_01",
+      "fileExists": true,
+      "bytes": 79452,
+      "triangles": 4208,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 9.5367431640625e-07,
+      "maxVertexErrorM": 1.6689300537109375e-06,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_URB_GlassTower_01",
+      "fileExists": true,
+      "bytes": 124668,
+      "triangles": 7208,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 1.430511474609375e-06,
+      "maxVertexErrorM": 2.0265579223632812e-06,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_URB_Government_01",
+      "fileExists": true,
+      "bytes": 77164,
+      "triangles": 3004,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 9.5367431640625e-07,
+      "maxVertexErrorM": 9.5367431640625e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_URB_Headquarters_01",
+      "fileExists": true,
+      "bytes": 131036,
+      "triangles": 7532,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 9.5367431640625e-07,
+      "maxVertexErrorM": 1.6689300537109375e-06,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_URB_Hospital_01",
+      "fileExists": true,
+      "bytes": 107372,
+      "triangles": 4690,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 6.039832101123466e-07,
+      "maxVertexErrorM": 9.5367431640625e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_URB_Hotel_01",
+      "fileExists": true,
+      "bytes": 116892,
+      "triangles": 4620,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 9.5367431640625e-07,
+      "maxVertexErrorM": 1.430511474609375e-06,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_URB_Mall_01",
+      "fileExists": true,
+      "bytes": 80076,
+      "triangles": 2626,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 9.5367431640625e-07,
+      "maxVertexErrorM": 1.3486991292666062e-06,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_URB_MixedOffice_01",
+      "fileExists": true,
+      "bytes": 52508,
+      "triangles": 2600,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 9.5367431640625e-07,
+      "maxVertexErrorM": 1.0728836059570312e-06,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_URB_MixedResidential_01",
+      "fileExists": true,
+      "bytes": 58428,
+      "triangles": 2850,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 9.5367431640625e-07,
+      "maxVertexErrorM": 1.3486991292666062e-06,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_URB_Office_01",
+      "fileExists": true,
+      "bytes": 98412,
+      "triangles": 6348,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 1.430511474609375e-06,
+      "maxVertexErrorM": 1.430511474609375e-06,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "BLD_URB_Parking_01",
+      "fileExists": true,
+      "bytes": 90684,
+      "triangles": 3826,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 9.5367431640625e-07,
+      "maxVertexErrorM": 1.3486991292666062e-06,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "MOD_ApartmentMiddleFloor",
+      "fileExists": true,
+      "bytes": 22412,
+      "triangles": 410,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 6.039832101123466e-07,
+      "maxVertexErrorM": 7.152557373046875e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "MOD_BalconyFloor",
+      "fileExists": true,
+      "bytes": 20972,
+      "triangles": 288,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 6.039832101123466e-07,
+      "maxVertexErrorM": 7.152557373046875e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "MOD_CondoMiddleFloor",
+      "fileExists": true,
+      "bytes": 21180,
+      "triangles": 396,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 6.039832101123466e-07,
+      "maxVertexErrorM": 7.152557373046875e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "MOD_CornerBay",
+      "fileExists": true,
+      "bytes": 21708,
+      "triangles": 266,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 6.039832101123466e-07,
+      "maxVertexErrorM": 7.152557373046875e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "MOD_DormitoryMiddleFloor",
+      "fileExists": true,
+      "bytes": 25820,
+      "triangles": 494,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 6.039832101123466e-07,
+      "maxVertexErrorM": 7.152557373046875e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "MOD_GlassFloor",
+      "fileExists": true,
+      "bytes": 19196,
+      "triangles": 238,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 6.039832101123466e-07,
+      "maxVertexErrorM": 7.152557373046875e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "MOD_GlassTowerMiddleFloor",
+      "fileExists": true,
+      "bytes": 22892,
+      "triangles": 344,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 6.039832101123466e-07,
+      "maxVertexErrorM": 7.152557373046875e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "MOD_GroundFloor",
+      "fileExists": true,
+      "bytes": 20588,
+      "triangles": 262,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 6.039832101123466e-07,
+      "maxVertexErrorM": 8.596304041930125e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "MOD_MiddleFloor",
+      "fileExists": true,
+      "bytes": 20396,
+      "triangles": 248,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 6.039832101123466e-07,
+      "maxVertexErrorM": 7.152557373046875e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "MOD_OfficeMiddleFloor",
+      "fileExists": true,
+      "bytes": 20956,
+      "triangles": 388,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 6.039832101123466e-07,
+      "maxVertexErrorM": 7.152557373046875e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "MOD_ParkingFloor",
+      "fileExists": true,
+      "bytes": 20396,
+      "triangles": 248,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 6.039832101123466e-07,
+      "maxVertexErrorM": 7.152557373046875e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "MOD_PlainWall",
+      "fileExists": true,
+      "bytes": 17356,
+      "triangles": 36,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 2.2351741790771484e-07,
+      "maxVertexErrorM": 2.2649371089755732e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "MOD_RoofCap",
+      "fileExists": true,
+      "bytes": 16380,
+      "triangles": 28,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 6.039832101123466e-07,
+      "maxVertexErrorM": 6.039832101123466e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "MOD_RowHouseBay",
+      "fileExists": true,
+      "bytes": 25068,
+      "triangles": 526,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 6.039832101123466e-07,
+      "maxVertexErrorM": 8.596304041930125e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "MOD_ShopfrontFloor",
+      "fileExists": true,
+      "bytes": 20604,
+      "triangles": 266,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 6.039832101123466e-07,
+      "maxVertexErrorM": 7.152557373046875e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "MOD_SingleBay",
+      "fileExists": true,
+      "bytes": 25324,
+      "triangles": 542,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 9.5367431640625e-07,
+      "maxVertexErrorM": 1.0662403155947686e-06,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    },
+    {
+      "name": "MOD_WindowWall",
+      "fileExists": true,
+      "bytes": 22364,
+      "triangles": 230,
+      "connectedComponents": 1,
+      "nonManifoldEdges": 0,
+      "maxBoundsErrorM": 2.2351741790771484e-07,
+      "maxVertexErrorM": 2.2649371089755732e-07,
+      "rootRotationDegrees": [
+        89.999995674289,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "issues": []
+    }
+  ],
+  "unityEditorExecuted": false,
+  "notes": [
+    "FBX re-import verified in Blender: bounds, pivots, unit scale, triangle counts, per-material triangle counts and all triangle corner positions/normals/UVs.",
+    "Solid surfaces intentionally have no meaningful UV layout. Optional lightmap UV generation is disabled to honor strict UV policy.",
+    "Unity automation supplied but not run against a Unity project.",
+    "Default optional collision uses nonconvex static mesh colliders. No automatic box collider: architectural openings must not be blocked."
+  ],
+  "textureValidation": [
+    {
+      "path": "Textures/Signage/T_Bangkok_TextOnly.png",
+      "validPNG": true,
+      "bytes": 131599
+    },
+    {
+      "path": "Textures/Walls/T_V44_Concrete_256.png",
+      "validPNG": true,
+      "bytes": 42347
+    }
+  ],
+  "acceptedSourceFindings": [
+    "BLD_COM_Pharmacy_01: 17 n-gons",
+    "BLD_GEN_Hospital_01: 27 n-gons",
+    "hidden back-to-back faces: BLD_GEN_Mall_01 (2 pairs) - delete to save tris",
+    "hidden back-to-back faces: BLD_GEN_Shophouse_01 (1 pairs) - delete to save tris"
+  ],
+  "packageBytes": 7211131,
+  "sourcePreservation": {
+    "assetsCompared": 69,
+    "maxWorldVertexDifferenceM": 4.76837158203125e-07,
+    "all17ModularPivotsAndGeometryIdentical": true,
+    "errors": [],
+    "method": "Compare matrix derived from stored transform channels, including unlinked library objects, with float64 world coordinates."
+  },
+  "maxVertexDifferenceM": 2.2649765014648438e-06,
+  "validationMethod": "All FBXs round-tripped in isolated Blender; source compared using the same BMesh triangulation as the exporter. Vertices matched spatially within 0.00001m; every triangle material, normal and corner UV compared. Unity Y-up conversion produces expected +90 degree X roots when re-imported into Z-up Blender.",
+  "unresolvedExportIssues": [],
+  "unityProjectValidation": "Optional importer supplied; Unity compilation, active-pipeline rendering and gameplay collision not executed in an existing project."
+}

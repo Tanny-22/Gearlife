@@ -1,0 +1,135 @@
+{
+    "checks": [
+        {
+            "name": "Driving idle",
+            "status": "FAIL",
+            "detail": "state=Entering"
+        },
+        {
+            "name": "Seat pelvis alignment",
+            "status": "FAIL",
+            "detail": ""
+        },
+        {
+            "name": "Head clearance against measured inner roof",
+            "status": "FAIL",
+            "detail": "skinned top=1.168214 roof=.9201; preserved character proportion conflict"
+        },
+        {
+            "name": "Steer left",
+            "status": "PASS",
+            "detail": "wheel=37.99999 hands=7.748604E-07,0 foot=2.457562E-07"
+        },
+        {
+            "name": "Steer left hand reach",
+            "status": "PASS",
+            "detail": "left/right wrist target error=7.748604E-07,0"
+        },
+        {
+            "name": "Steer right",
+            "status": "PASS",
+            "detail": "wheel=-58 hands=2.665601E-07,6.743496E-07 foot=0"
+        },
+        {
+            "name": "Steer right hand reach",
+            "status": "PASS",
+            "detail": "left/right wrist target error=2.665601E-07,6.743496E-07"
+        },
+        {
+            "name": "Full lock and accelerate",
+            "status": "PASS",
+            "detail": "wheel=116 hands=4.80548E-07,2.384186E-07 foot=2.665601E-07"
+        },
+        {
+            "name": "Full lock and accelerate hand reach",
+            "status": "PASS",
+            "detail": "left/right wrist target error=4.80548E-07,2.384186E-07"
+        },
+        {
+            "name": "Full lock and brake",
+            "status": "PASS",
+            "detail": "wheel=-116 hands=4.172325E-07,2.384186E-07 foot=5.960464E-08"
+        },
+        {
+            "name": "Full lock and brake hand reach",
+            "status": "PASS",
+            "detail": "left/right wrist target error=4.172325E-07,2.384186E-07"
+        },
+        {
+            "name": "Accelerator",
+            "status": "PASS",
+            "detail": "wheel=0 hands=7.633119E-07,2.384186E-07 foot=3.371748E-07"
+        },
+        {
+            "name": "Accelerator hand reach",
+            "status": "PASS",
+            "detail": "left/right wrist target error=7.633119E-07,2.384186E-07"
+        },
+        {
+            "name": "Brake",
+            "status": "PASS",
+            "detail": "wheel=0 hands=4.915125E-07,2.665601E-07 foot=2.457562E-07"
+        },
+        {
+            "name": "Brake hand reach",
+            "status": "PASS",
+            "detail": "left/right wrist target error=4.915125E-07,2.665601E-07"
+        },
+        {
+            "name": "Gear change",
+            "status": "PASS",
+            "detail": "event count=1 (selector state, not held key)"
+        },
+        {
+            "name": "Handbrake",
+            "status": "PASS",
+            "detail": "event count=1"
+        },
+        {
+            "name": "Exit vehicle",
+            "status": "PASS",
+            "detail": "state=OnFoot"
+        },
+        {
+            "name": "Slow walking",
+            "status": "PASS",
+            "detail": "measured=0.3466296 rate=0.5536132 cycle phase=0.9248308"
+        },
+        {
+            "name": "Normal walking for consecutive cycles",
+            "status": "PASS",
+            "detail": "measured=0.6992959 rate=1.116868 cycle phase=4.201919"
+        },
+        {
+            "name": "Continuous cycles do not restart",
+            "status": "PASS",
+            "detail": "phase delta=3.277088"
+        },
+        {
+            "name": "Turn while walking",
+            "status": "PASS",
+            "detail": "position=(-33.18, 0.02, 0.01) visual forward=(0.96, 0.00, -0.29)"
+        },
+        {
+            "name": "Stop",
+            "status": "PASS",
+            "detail": "speed=4.759533E-05"
+        },
+        {
+            "name": "Existing NPC controllers move independently",
+            "status": "PASS",
+            "detail": "maximum NPC speed=0.7009761"
+        },
+        {
+            "name": "Enter vehicle",
+            "status": "PASS",
+            "detail": "state=Driving"
+        },
+        {
+            "name": "Physical brake / selector / handbrake contact",
+            "status": "UNAVAILABLE",
+            "detail": "Those separate actuators are absent in the preserved taxi mesh; targets are virtual."
+        }
+    ],
+    "fixture": "Play Mode; frozen chassis for safe visual-control inspection; existing controllers, wheel actuator and pedal actuator run normally."
+}

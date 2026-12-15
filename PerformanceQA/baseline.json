@@ -1,0 +1,33 @@
+{
+  "Main Thread": 132986694.55645162,
+  "Render Thread": null,
+  "Draw Calls Count": 3185.8729838709678,
+  "SetPass Calls Count": 307.84072580645159,
+  "Triangles Count": 677684.11693548388,
+  "GC Allocated In Frame": 26463.824596774193,
+  "Total Used Memory": 2652675691.6290321,
+  "Batches Count": 2833.796370967742,
+  "Vertices Count": 1044730.4415322581,
+  "Physics.Simulate": 847808.87096774194,
+  "Animation.Update": 0.0,
+  "Gfx Used Memory": 1104426877.5967741,
+  "seconds": 66.034787399999914,
+  "samples": 496,
+  "fps": 7.51838600455114,
+  "avgMs": 133.00727036290306,
+  "p95Ms": 142.94670000072074,
+  "p99Ms": 147.02320000014879,
+  "onePercentLow": 1.2836922357105327,
+  "gpuMs": 116.71227045161295,
+  "feedFrames": {
+    "Rear Camera": 0,
+    "Interior Rearview Mirror": 493,
+    "Left Side Mirror": 493,
+    "Right Side Mirror": 493
+  },
+  "resolution": [
+    3840,
+    2160
+  ],
+  "processWorkingSet": 0
+}

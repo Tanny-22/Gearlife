@@ -1,0 +1,23 @@
+{
+  "Walk_Loop_Rebuilt": true,
+  "Walk_Loop_PreRework": true,
+  "Walk_Loop": true,
+  "EXPORT_Walk_Loop": true,
+  "EXPORT_Idle": true,
+  "Exit_Vehicle": true,
+  "Enter_Vehicle": true,
+  "Driving_Steer_Right": true,
+  "Driving_Steer_Left": true,
+  "Driving_Shift_Gear": true,
+  "Driving_Idle": true,
+  "Driving_Handbrake": true,
+  "Driving_Brake": true,
+  "Driving_Accelerate": true,
+  "Character_Skeleton|TEMP_Idle_Root_Repair": true,
+  "Character_Skeleton|Driver_Animation_Export": true,
+  "Character_Skeleton.001|Unity_Export_Staging": true,
+  "Character_Skeleton.001|Driver_Animation_Export.001": true,
+  "Character_Skeleton.001|Driver_Animation_Export": true,
+  "Character_Base|TEMP_Idle_Root_Repair": true,
+  "Character_Base|Driver_Animation_Export": true
+}

@@ -1,0 +1,27 @@
+{
+  "entered": "Driving",
+  "reverseShown": true,
+  "reverseRendered": 20,
+  "inactiveStable": true,
+  "gpsResumed": true,
+  "destination": "PICKUP",
+  "route": 46,
+  "mirrorFrames": [
+    {
+      "name": "Interior Rearview Mirror",
+      "RenderedFrames": 4722
+    },
+    {
+      "name": "Rear Camera",
+      "RenderedFrames": 21
+    },
+    {
+      "name": "Right Side Mirror",
+      "RenderedFrames": 4722
+    },
+    {
+      "name": "Left Side Mirror",
+      "RenderedFrames": 4722
+    }
+  ]
+}
