@@ -23,6 +23,12 @@ namespace DivingInBangkok
         [SerializeField, Min(.1f)] private float returnSpeed = 10f;
         [SerializeField, Min(.1f)] private float seatTransitionSpeed = 9f;
         [SerializeField, Range(35f, 105f)] private float fieldOfView = 68f;
+        [Header("มองเบาะหลัง (กดค้าง C)")]
+        [SerializeField, Tooltip("จุดที่หันไปมอง เช่น เบาะผู้โดยสาร (เว้นว่าง = ใช้มุมด้านล่าง)")] private Transform backSeatTarget;
+        [SerializeField, Range(-180f, 180f), Tooltip("หันซ้าย(-)/ขวา(+) กี่องศา")] private float lookBackYaw = -150f;
+        [SerializeField, Range(-30f, 45f), Tooltip("ก้มลงกี่องศา")] private float lookBackPitch = 14f;
+        [SerializeField, Tooltip("ขยับหัวตอนหันหลัง (เมตร, ในรถ)")] private Vector3 lookBackLean = new Vector3(-.12f, .02f, -.05f);
+        public bool IsLookingBack { get; private set; }
 
         private float yaw;
         private float pitch;
@@ -114,7 +120,19 @@ namespace DivingInBangkok
             float response = returnSpeed;
             bool zooming = seated && IsInstrumentZoomed && instrumentTarget;
             bool showingDashboard = dashboardTarget && mobileDashboard;
-            if (seated && (zooming || showingDashboard || ((IsForwardLocked || input.MobileOwnsInput) && input.MirrorLook != 0f)))
+            IsLookingBack = seated && !zooming && input.LookBackHeld;
+            if (IsLookingBack)
+            {
+                if (backSeatTarget)
+                {
+                    Vector3 direction = transform.InverseTransformDirection(backSeatTarget.position - driverCamera.transform.position);
+                    rotation = direction.sqrMagnitude > .0001f ? Quaternion.LookRotation(direction, Vector3.up) : rotation;
+                }
+                else
+                    rotation = Quaternion.AngleAxis(lookBackYaw, Vector3.up) * anchor.localRotation * Quaternion.AngleAxis(lookBackPitch, Vector3.right);
+                response = cameraSmoothing;
+            }
+            else if (seated && (zooming || showingDashboard || ((IsForwardLocked || input.MobileOwnsInput) && input.MirrorLook != 0f)))
             {
                 Transform target = zooming ? instrumentTarget : showingDashboard ? dashboardTarget : input.MirrorLook < 0f ? leftMirrorTarget : rightMirrorTarget;
                 Vector3 direction = transform.InverseTransformDirection(target.position - forwardView.position);
@@ -131,7 +149,7 @@ namespace DivingInBangkok
 
             driverCamera.fieldOfView = Mathf.Lerp(driverCamera.fieldOfView, zooming ? instrumentZoomFieldOfView : fieldOfView, Blend(cameraSmoothing, deltaTime));
             Transform view = driverCamera.transform;
-            view.localPosition = Vector3.Lerp(view.localPosition, anchor.localPosition, Blend(seatTransitionSpeed, deltaTime));
+            view.localPosition = Vector3.Lerp(view.localPosition, anchor.localPosition + (IsLookingBack ? lookBackLean : Vector3.zero),Blend(seatTransitionSpeed, deltaTime));
             view.localRotation = Quaternion.Slerp(view.localRotation, rotation, Blend(response / Mathf.Clamp(SettingsService.Current.smoothing, .4f, 2.5f), deltaTime));
         }
 

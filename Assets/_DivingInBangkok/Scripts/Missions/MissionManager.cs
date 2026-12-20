@@ -6,6 +6,17 @@ namespace DivingInBangkok
     {
         public enum Stage { ToPickup, Boarding, ToDropoff, Result, Idle }
 
+        /// <summary>ผลเที่ยวแท็กซี่ที่จบแล้ว (ใช้ให้ดาวลูกค้า)</summary>
+        public struct TripReport
+        {
+            public int tripId, fare, latePenalty, unsafeCost;
+            public float damageTaken;
+            public string dropoff;
+        }
+
+        public event System.Action<TripReport> TripCompleted;
+        private float boardingCondition = 1f;
+
         [System.Serializable]
         private sealed class TripStops
         {
@@ -49,6 +60,7 @@ namespace DivingInBangkok
 
         public Stage CurrentStage { get; private set; }
         public int LastFare { get; private set; }
+        public int TripId => tripId;
         public bool CanLeaveTaxiJob => CurrentStage == Stage.Idle ||
             (CurrentStage == Stage.Result && !passenger.IsWalking && !doorServiceBusy);
         public string Objective => ui.Title;
@@ -157,6 +169,7 @@ namespace DivingInBangkok
                     if (vehicleDoors && !vehicleDoors.PassengerClosed) return;
                     CurrentStage = Stage.ToDropoff;
                     unsafeDriftSeconds = tripSeconds = tripMeters = stopSeconds = 0f;
+                    boardingCondition = taxi.Damage ? taxi.Damage.Condition : 1f;
                     lastPosition = taxi.transform.position;
                     ui.SetStatus("DROP OFF PASSENGER", "Follow the dashboard GPS to drop-off.");
                     navigation.SetDestination(ActiveDropoff.transform, "DROP-OFF");
@@ -245,6 +258,12 @@ namespace DivingInBangkok
             string lateNote = penalty > 0 ? $"  |  LATE -{penalty} THB" : "";
             string safetyNote = safetyCost > 0 ? $"  |  UNSAFE -{safetyCost} THB" : "";
             ui.SetStatus("TRIP COMPLETE", $"FARE  {LastFare} THB{lateNote}{safetyNote}");
+            TripCompleted?.Invoke(new TripReport
+            {
+                tripId = tripId, fare = LastFare, latePenalty = penalty, unsafeCost = safetyCost,
+                damageTaken = Mathf.Max(0f, boardingCondition - (taxi.Damage ? taxi.Damage.Condition : 1f)),
+                dropoff = ActiveDropoff ? ActiveDropoff.name : ""
+            });
             navigation.SetDestination(null);
         }
 

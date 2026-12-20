@@ -59,7 +59,7 @@ namespace DivingInBangkok
             if (stoppedSeconds >= fallbackSurrenderSeconds || (stoppedSeconds >= surrenderSeconds && (distance < 12f || disabled)))
             {
                 LastFine = Mathf.Min(wallet.Balance, fineBaht);
-                if (LastFine > 0) wallet.TrySpend(LastFine);
+                if (LastFine > 0) wallet.TrySpend(LastFine, "ค่าปรับจราจร", "Traffic fine");
                 wanted.Resolve();
                 RetirePatrol();
                 stoppedSeconds = dispatch = 0f;

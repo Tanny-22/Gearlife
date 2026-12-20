@@ -54,6 +54,8 @@ namespace DivingInBangkok
         [SerializeField] private GameObject trainingPedestrian;
         [SerializeField] private MissionManager missions;
         [SerializeField] private DriverInfoMenuController phone;
+        [SerializeField, Tooltip("มือถือใหม่ 2D (เว้นว่าง = หาเอง)")] private PhoneManager phone2D;
+        private bool phoneSeen;
         [SerializeField] private DriverJobManager jobs;
         [SerializeField] private DeliveryOrderManager delivery;
         [SerializeField] private TutorialUIController ui;
@@ -80,7 +82,17 @@ namespace DivingInBangkok
 
         private void Update()
         {
+            if (!phone2D) phone2D = PhoneManager.Instance;
+            if (phone2D && phone2D.IsOpen) phoneSeen = true;
             if (Time.timeScale > 0f) Evaluate();
+        }
+
+        private void ClosePhones()
+        {
+            phoneSeen = false;
+            if (phone && phone.isActiveAndEnabled) phone.Close();
+            if (!phone2D) phone2D = PhoneManager.Instance;
+            if (phone2D) phone2D.Close();
         }
 
         public void Evaluate()
@@ -127,7 +139,7 @@ namespace DivingInBangkok
             brakeHeld = greenObserved = false;
             contactInvalid = pastStopLine = signalledAndChecked = turnReported = parkingReported = backedIntoBay = false;
             contacts.Clear();
-            phone.Close();
+            ClosePhones();
             if (delivery.isActiveAndEnabled) delivery.ResetPractice();
             if (jobs.isActiveAndEnabled) jobs.ResetPractice();
             jobs.gameObject.SetActive(mode == Mode.Extras && lesson == 7);
@@ -204,7 +216,7 @@ namespace DivingInBangkok
                 case Check.LegalParking: return secured && InsideParking();
                 case Check.TaxiPickup: return missions.CurrentStage == MissionManager.Stage.ToDropoff;
                 case Check.TaxiDropoff: return missions.CurrentStage == MissionManager.Stage.Result && missions.CanLeaveTaxiJob;
-                case Check.OpenPhone: return phone.IsOpen;
+                case Check.OpenPhone: return phoneSeen || (phone && phone.isActiveAndEnabled && phone.IsOpen);
                 case Check.SelectDelivery: return jobs.ActiveJob == DriverJobManager.Job.FoodDelivery;
                 case Check.AcceptOrder: return delivery.Busy;
                 case Check.CollectOrder: return delivery.CurrentState == DeliveryOrderManager.State.ToDropoff;
@@ -390,7 +402,7 @@ namespace DivingInBangkok
         {
             ended = true;
             SetStationMarkers();
-            phone.Close();
+            ClosePhones();
             if (delivery.isActiveAndEnabled) delivery.ResetPractice();
             jobs.gameObject.SetActive(false);
             trainingPedestrian.SetActive(false);

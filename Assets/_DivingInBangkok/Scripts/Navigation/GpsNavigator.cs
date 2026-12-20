@@ -23,8 +23,11 @@ namespace DivingInBangkok
         private float heading;
         [SerializeField, Min(0f)] private float laneHoldBias = .85f;
         [SerializeField, Min(1f)] private float etaCruiseKph = 24f;
+        [SerializeField, Min(1f), Tooltip("จุดหมายที่ไม่ได้ลงทะเบียนในแผนที่: เข้าใกล้กี่เมตรถือว่าถึง")] private float pointArrivalRadius = 8f;
+        public float EtaCruiseKph => etaCruiseKph;
         private RoadGraph.Edge lastEdge;
         private float nextUpdate;
+        private bool started;
 
         public Transform Destination => destination;
         public string DestinationLabel => destinationLabel;
@@ -32,6 +35,9 @@ namespace DivingInBangkok
         public float RemainingMeters { get; private set; } = -1f;
         public float NextTurnMeters { get; private set; } = -1f;
         public RoadGraph.Turn NextTurn { get; private set; }
+        [SerializeField, Min(20f), Tooltip("บอกให้เลี้ยวเมื่อเหลือระยะถึงจุดเลี้ยวไม่เกินกี่เมตร (ไกลกว่านี้บอก \"ตรงไป\")")] private float turnAnnounceMeters = 150f;
+        /// <summary>ทิศที่ควรบอกผู้เล่นตอนนี้ (None = ตรงไป เพราะจุดเลี้ยวยังไกล)</summary>
+        public RoadGraph.Turn AnnouncedTurn => NextTurn != RoadGraph.Turn.None && NextTurnMeters <= turnAnnounceMeters ? NextTurn : RoadGraph.Turn.None;
 
         private void Start()
         {
@@ -42,6 +48,7 @@ namespace DivingInBangkok
                 return;
             }
 
+            started = true;
             display.Map.SetRoads(graph.Edges);
             heading = taxi.eulerAngles.y;
             display.Map.SetVehicle(taxi.position, heading);
@@ -63,6 +70,15 @@ namespace DivingInBangkok
             destination = target;
             destinationLabel = label;
             nextUpdate = 0f;
+            // คำนวณทันที เผื่อเวลาหยุดอยู่ (เช่น กดรับงานจากมือถือ) จะได้เห็นเส้นทางและระยะเลย
+            if (started) RefreshRoute();
+        }
+
+        /// <summary>จุดรับส่ง: รถต้องวิ่งตามทิศของจุด (จุดอยู่ฝั่งซ้ายรถ) เพื่อไม่ต้องกลับรถ</summary>
+        private static Vector3? Approach(Transform target)
+        {
+            if (target && target.GetComponent<JobStop>()) return target.forward;
+            return null;
         }
 
         public void RefreshRoute()
@@ -78,16 +94,14 @@ namespace DivingInBangkok
                 return;
             }
 
-            if (!graph.TryGetDestination(destination, out int goal, out Vector3 target))
-            {
-                display.Map.SetRoute(route, false, default);
-                display.Show(destinationLabel, "STOP NOT MAPPED", "", -1, -1);
-                return;
-            }
+            // จุดที่ลงทะเบียนในแผนที่แบบเดิม หรือจุดใดก็ได้ใกล้ถนน (แผนที่ที่สร้างจาก CityKit)
+            bool mapped = graph.TryGetDestination(destination, out int goal, out Vector3 target);
+            if (!mapped) target = destination.position;
+            float arrival = mapped ? arrivalRadius : pointArrivalRadius;
 
             Vector3 difference = taxi.position - target;
             // Retain height: a flyover above a stop is not an arrival.
-            if (difference.sqrMagnitude <= arrivalRadius * arrivalRadius)
+            if (difference.sqrMagnitude <= arrival * arrival)
             {
                 display.Map.SetRoute(route, true, target);
                 display.Show(destinationLabel, "STOP IN BAY", "", 0, 0);
@@ -96,7 +110,8 @@ namespace DivingInBangkok
             }
 
             if (!graph.TrySnap(taxi.position, taxi.forward, roadSnapDistance, wrongHeadingCost, out var from, lastEdge, laneHoldBias) ||
-                !graph.TryPlan(from, goal, route, out var turn, out float next, out float total))
+                !(mapped ? graph.TryPlan(from, goal, route, out var turn, out float next, out float total)
+                         : graph.TryPlanToPoint(from, target, route, out turn, out next, out total, Approach(destination))))
             {
                 lastEdge = null;
                 display.Map.SetRoute(route, true, target);
@@ -108,10 +123,13 @@ namespace DivingInBangkok
             NextTurn = turn;
             NextTurnMeters = turn == RoadGraph.Turn.None ? -1f : next;
             RemainingMeters = total;
-            string instruction = turn == RoadGraph.Turn.Left ? "TURN LEFT" :
-                turn == RoadGraph.Turn.Right ? "TURN RIGHT" : "CONTINUE";
-            string icon = turn == RoadGraph.Turn.Left ? "←" : turn == RoadGraph.Turn.Right ? "→" : "↑";
+            // จุดเลี้ยวยังไกล: บอก "ตรงไป" ก่อน ใกล้แล้วค่อยบอกเลี้ยว
+            var shown = AnnouncedTurn;
+            string instruction = shown == RoadGraph.Turn.Left ? "TURN LEFT" :
+                shown == RoadGraph.Turn.Right ? "TURN RIGHT" : "CONTINUE";
+            string icon = shown == RoadGraph.Turn.Left ? "←" : shown == RoadGraph.Turn.Right ? "→" : "↑";
             display.Map.SetRoute(route, true, target);
+            display.Map.SetLookAhead(turn == RoadGraph.Turn.None ? total : next);
             display.Show(destinationLabel, instruction, icon, Mathf.CeilToInt(turn == RoadGraph.Turn.None ? total : next),
                 Mathf.CeilToInt(total), total / (etaCruiseKph / 3.6f), (from.Edge.RoadName ?? string.Empty).Replace("V5 Reviewed Legacy Junction", "Northbank Junction").Replace("V5 ", string.Empty));
         }

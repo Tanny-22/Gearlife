@@ -34,6 +34,7 @@ namespace DivingInBangkok
         private Mesh groundMesh, wallMesh;
         private Transform target;
         private MissionTrigger trigger;
+        private JobStop jobStop;
 
         public bool TaxiReady { get; private set; }
 
@@ -71,6 +72,7 @@ namespace DivingInBangkok
             {
                 target = next;
                 trigger = target ? target.GetComponent<MissionTrigger>() : null;
+                jobStop = target ? target.GetComponent<JobStop>() : null;
                 if (target) Place();
             }
 
@@ -79,7 +81,8 @@ namespace DivingInBangkok
             if (!show) { TaxiReady = false; return; }
 
             TaxiReady = trigger && taxiChassis && passengerDoor &&
-                        trigger.ContainsTaxi(taxiChassis) && trigger.CanReachDoor(passengerDoor.position);
+                        trigger.ContainsTaxi(taxiChassis) && trigger.CanReachDoor(passengerDoor.position)
+                        || jobStop && taxiChassis && jobStop.Contains(taxiChassis.transform.position);
             float pulse = TaxiReady ? 1f : 1f - pulseAmount * .5f * (1f + Mathf.Sin(Time.time * pulseSpeed));
             Color c = TaxiReady ? readyColor : pendingColor;
             Apply(groundRenderer, c, groundAlpha * pulse);

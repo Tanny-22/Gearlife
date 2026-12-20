@@ -52,6 +52,7 @@ namespace DivingInBangkok
         [SerializeField] private InputAction horn = Key("Horn", "y");
         [SerializeField] private InputAction wipers = Key("Toggle Wipers", "k");
         [SerializeField] private InputAction dashboard = Key("Look at Dashboard", "p");
+        [SerializeField, Tooltip("กดค้างเพื่อหันดูเบาะหลัง")] private InputAction lookBack = Key("Look at Back Seat", "c");
         private bool serviceControlsLocked;
         private bool mobileOwnsInput;
         private bool mobileOwnsSteering;
@@ -130,6 +131,7 @@ namespace DivingInBangkok
         public bool KeyboardHornHeld => isActiveAndEnabled && MobileCanDrive && !mobileOwnsInput && horn.IsPressed();
         public bool KeyboardDashboardHeld => isActiveAndEnabled && MobileCanDrive && !mobileOwnsInput && dashboard.IsPressed();
         public bool InstrumentZoomPressed => isActiveAndEnabled && MobileCanDrive && dashboard.WasPressedThisFrame();
+        public bool LookBackHeld => isActiveAndEnabled && MobileCanDrive && !mobileOwnsInput && lookBack.IsPressed();
 
         private static InputAction Key(string name, string key) =>
             new InputAction(name, InputActionType.Button, "<Keyboard>/" + key);
@@ -137,7 +139,7 @@ namespace DivingInBangkok
         private InputAction[] CreateActions() => new[] { throttle, brake, steerLeft, steerRight, lookLeft, lookRight, ignition,
                 park, reverse, neutral, drive, parkingBrake, leftSignal, rightSignal, headlights, seat,
                 mouseLook, forwardLock, cockpitInteraction, hazardLights, highBeam, serviceInteraction, toggleHud, toggleDriverInfo, toggleCenterDisplay,
-                horn, wipers, dashboard };
+                horn, wipers, dashboard, lookBack };
 
         private void OnEnable()
         {

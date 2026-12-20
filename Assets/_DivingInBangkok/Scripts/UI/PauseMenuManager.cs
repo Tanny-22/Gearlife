@@ -10,6 +10,7 @@ namespace DivingInBangkok
     {
         [SerializeField] private TaxiInput taxiInput;
         [SerializeField] private DriverInfoMenuController driverInfo;
+        [SerializeField, Tooltip("มือถือใหม่ (เว้นว่าง = หาเอง)")] private PhoneManager phone;
         [SerializeField] private EventSystem eventSystem;
         [SerializeField] private GameObject pauseOverlay;
         [SerializeField] private GameObject menuPanel;
@@ -68,6 +69,12 @@ namespace DivingInBangkok
         private void OnPausePressed(InputAction.CallbackContext context)
         {
             if (SettingsPanel.SuppressPauseShortcut) return;
+            if (!phone) phone = PhoneManager.Instance;
+            if (!IsPaused && phone && phone.IsOpen)
+            {
+                phone.Close();
+                return;
+            }
 
             if (IsPaused && settingsPanel.activeSelf)
                 settingsPanel.GetComponentInChildren<SettingsPanel>(true).Close();
@@ -83,6 +90,8 @@ namespace DivingInBangkok
                 return;
 
             if (driverInfo) driverInfo.Close();
+            if (!phone) phone = PhoneManager.Instance;
+            if (phone) phone.Close();
             previousSelection = eventSystem.currentSelectedGameObject;
             previousTimeScale = Time.timeScale;
             wasTaxiInputEnabled = taxiInput.enabled;

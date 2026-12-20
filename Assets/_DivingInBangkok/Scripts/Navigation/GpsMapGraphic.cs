@@ -11,7 +11,12 @@ namespace DivingInBangkok
         [SerializeField] private Color routeColor = new Color(.22f, .69f, 1f);
         [SerializeField] private Color carColor = Color.white;
         [SerializeField] private Color destinationColor = new Color(1f, .77f, .26f);
-        [SerializeField, Min(10f)] private float forwardViewMeters = 65f;
+        [SerializeField, Min(10f), Tooltip("ระยะมองข้างหน้าน้อยสุด (เมตร) ตอนจุดเลี้ยวอยู่ใกล้")] private float forwardViewMeters = 65f;
+        [Header("ซูมอัตโนมัติ")]
+        [SerializeField, Tooltip("ซูมออกให้เห็นจุดเลี้ยวถัดไป")] private bool autoZoom = true;
+        [SerializeField, Min(10f), Tooltip("ซูมออกได้ไกลสุด (เมตรข้างหน้า)")] private float maxViewMeters = 260f;
+        [SerializeField, Min(1f), Tooltip("ความเร็วการซูม")] private float zoomSpeed = 2.5f;
+        private float viewMeters = -1f, targetView;
         [SerializeField, Range(.15f,.45f)] private float vehicleAnchor = .25f;
         [SerializeField, Range(.65f,1f)] private float verticalScale = .88f;
         [SerializeField, Min(1f)] private float roadWidth = 3f;
@@ -39,6 +44,22 @@ namespace DivingInBangkok
             SetVerticesDirty();
         }
 
+        /// <summary>บอกระยะถึงจุดเลี้ยวถัดไป (หรือถึงปลายทาง) จอจะซูมให้เห็นจุดนั้น ค่าติดลบ = ไม่มี</summary>
+        public void SetLookAhead(float meters)
+        {
+            targetView = !autoZoom || meters < 0f ? forwardViewMeters
+                : Mathf.Clamp(meters * 1.25f + 15f, forwardViewMeters, Mathf.Max(forwardViewMeters, maxViewMeters));
+            if (viewMeters < 0f) viewMeters = targetView;
+        }
+
+        private void Update()
+        {
+            if (viewMeters < 0f) { viewMeters = forwardViewMeters; targetView = forwardViewMeters; }
+            if (Mathf.Abs(viewMeters - targetView) < .5f) return;
+            viewMeters = Mathf.Lerp(viewMeters, targetView, 1f - Mathf.Exp(-zoomSpeed * Time.unscaledDeltaTime));
+            SetVerticesDirty();
+        }
+
         public void SetVehicle(Vector3 location, float degrees)
         {
             if ((car - location).sqrMagnitude < .0004f && Mathf.Abs(Mathf.DeltaAngle(heading, degrees)) < .2f)
@@ -59,7 +80,7 @@ namespace DivingInBangkok
             float radians = heading * Mathf.Deg2Rad;
             Vector2 forward = new Vector2(Mathf.Sin(radians), Mathf.Cos(radians));
             Vector2 right = new Vector2(forward.y, -forward.x);
-            float vertical = (rect.yMax - here.y) / forwardViewMeters;
+            float vertical = (rect.yMax - here.y) / (viewMeters > 0f ? viewMeters : forwardViewMeters);
             Vector2 scale = new Vector2(vertical / verticalScale, vertical);
 
             foreach (RoadGraph.Edge edge in roads)

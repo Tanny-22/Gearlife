@@ -7,6 +7,7 @@ namespace DivingInBangkok
     public sealed class GasStationManager : MonoBehaviour
     {
         [SerializeField] private VehicleServiceBay bay;
+        public VehicleServiceBay Bay => bay;
         [SerializeField] private TaxiPowertrain taxi;
         [SerializeField] private TaxiInput input;
         [SerializeField] private BoxCollider chassis;
@@ -131,7 +132,7 @@ namespace DivingInBangkok
             }
 
             Close();
-            if (wallet.TrySpend(cost))
+            if (wallet.TrySpend(cost, "เติมน้ำมัน", "Fuel"))
                 Notify($"Added {fuel.AddFuel(liters):0.##} L   |   Paid {cost} THB");
         }
 

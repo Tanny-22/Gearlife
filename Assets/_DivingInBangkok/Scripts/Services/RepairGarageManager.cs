@@ -6,6 +6,7 @@ namespace DivingInBangkok
     public sealed class RepairGarageManager : MonoBehaviour
     {
         [SerializeField] private VehicleServiceBay bay;
+        public VehicleServiceBay Bay => bay;
         [SerializeField] private TaxiPowertrain taxi;
         [SerializeField] private TaxiInput input;
         [SerializeField] private BoxCollider chassis;
@@ -89,7 +90,7 @@ namespace DivingInBangkok
             if (price <= 0 || price > wallet.Balance) { RefreshQuote(); return; }
 
             Close();
-            if (wallet.TrySpend(price))
+            if (wallet.TrySpend(price, "ซ่อมรถที่อู่", "Garage repair"))
             {
                 damage.RepairAll();
                 Notify($"Taxi restored   |   Paid {price} THB");

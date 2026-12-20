@@ -1,0 +1,268 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ed467a744ec39e4a84c341f23eef8ba, type: 3}
+  m_Name: PhoneSkin_Default
+  m_EditorClassIdentifier: Assembly-CSharp::DivingInBangkok.PhoneSkin
+  images:
+  - slot: 0
+    sprite: {fileID: 21300000, guid: ec187d33a0b28b54dbea621517be4692, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    type: 1
+    pixelsPerUnitMultiplier: 1
+    preserveAspect: 0
+  - slot: 1
+    sprite: {fileID: 21300000, guid: f2daa74043bd67c4aa5e8fa8bb32a2d1, type: 3}
+    color: {r: 1, g: 0.9647059, b: 0.8980392, a: 1}
+    type: 1
+    pixelsPerUnitMultiplier: 1
+    preserveAspect: 0
+  - slot: 2
+    sprite: {fileID: 21300000, guid: 4dbf55ef73b79594091cc71a6f0d24dd, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    type: 0
+    pixelsPerUnitMultiplier: 1
+    preserveAspect: 0
+  - slot: 3
+    sprite: {fileID: 21300000, guid: d7ff2a95cb652e3469e5b9f5335f04e6, type: 3}
+    color: {r: 0, g: 0, b: 0, a: 0}
+    type: 0
+    pixelsPerUnitMultiplier: 1
+    preserveAspect: 0
+  - slot: 4
+    sprite: {fileID: 21300000, guid: 2ade6a06420647042836c3811a0fefb6, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 0.92}
+    type: 1
+    pixelsPerUnitMultiplier: 1
+    preserveAspect: 0
+  - slot: 5
+    sprite: {fileID: 21300000, guid: 2ade6a06420647042836c3811a0fefb6, type: 3}
+    color: {r: 0.18039216, g: 0.5137255, b: 0.45490196, a: 1}
+    type: 1
+    pixelsPerUnitMultiplier: 1
+    preserveAspect: 0
+  - slot: 6
+    sprite: {fileID: 21300000, guid: 2ade6a06420647042836c3811a0fefb6, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    type: 1
+    pixelsPerUnitMultiplier: 1
+    preserveAspect: 0
+  - slot: 7
+    sprite: {fileID: 21300000, guid: 2ade6a06420647042836c3811a0fefb6, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    type: 1
+    pixelsPerUnitMultiplier: 1
+    preserveAspect: 0
+  - slot: 8
+    sprite: {fileID: 21300000, guid: 2ade6a06420647042836c3811a0fefb6, type: 3}
+    color: {r: 0.94509804, g: 0.8862745, b: 0.7764706, a: 1}
+    type: 1
+    pixelsPerUnitMultiplier: 1
+    preserveAspect: 0
+  - slot: 9
+    sprite: {fileID: 21300000, guid: 2ade6a06420647042836c3811a0fefb6, type: 3}
+    color: {r: 0.18039216, g: 0.5137255, b: 0.45490196, a: 1}
+    type: 1
+    pixelsPerUnitMultiplier: 1
+    preserveAspect: 0
+  - slot: 10
+    sprite: {fileID: 21300000, guid: 2ade6a06420647042836c3811a0fefb6, type: 3}
+    color: {r: 0.9411765, g: 0.41568628, b: 0.2509804, a: 1}
+    type: 1
+    pixelsPerUnitMultiplier: 1
+    preserveAspect: 0
+  - slot: 11
+    sprite: {fileID: 21300000, guid: 90775a40daefac14fb3e19251d5ea77d, type: 3}
+    color: {r: 0.94509804, g: 0.8862745, b: 0.7764706, a: 1}
+    type: 1
+    pixelsPerUnitMultiplier: 1
+    preserveAspect: 0
+  - slot: 12
+    sprite: {fileID: 21300000, guid: 90775a40daefac14fb3e19251d5ea77d, type: 3}
+    color: {r: 0.18039216, g: 0.5137255, b: 0.45490196, a: 1}
+    type: 1
+    pixelsPerUnitMultiplier: 1
+    preserveAspect: 0
+  - slot: 13
+    sprite: {fileID: 21300000, guid: b27b47390c7bfa24eb4ac9a5cb31e09d, type: 3}
+    color: {r: 0.8784314, g: 0.25490198, b: 0.18431373, a: 1}
+    type: 0
+    pixelsPerUnitMultiplier: 1
+    preserveAspect: 0
+  - slot: 14
+    sprite: {fileID: 21300000, guid: 2ade6a06420647042836c3811a0fefb6, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    type: 1
+    pixelsPerUnitMultiplier: 1
+    preserveAspect: 0
+  - slot: 15
+    sprite: {fileID: 21300000, guid: d7ff2a95cb652e3469e5b9f5335f04e6, type: 3}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    type: 0
+    pixelsPerUnitMultiplier: 1
+    preserveAspect: 0
+  - slot: 16
+    sprite: {fileID: 21300000, guid: 2ade6a06420647042836c3811a0fefb6, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    type: 1
+    pixelsPerUnitMultiplier: 1
+    preserveAspect: 0
+  - slot: 17
+    sprite: {fileID: 21300000, guid: 2ade6a06420647042836c3811a0fefb6, type: 3}
+    color: {r: 0.9843137, g: 0.8901961, b: 0.6509804, a: 1}
+    type: 1
+    pixelsPerUnitMultiplier: 1
+    preserveAspect: 0
+  - slot: 18
+    sprite: {fileID: 21300000, guid: b27b47390c7bfa24eb4ac9a5cb31e09d, type: 3}
+    color: {r: 0.9490196, g: 0.68235296, b: 0.14117648, a: 1}
+    type: 0
+    pixelsPerUnitMultiplier: 1
+    preserveAspect: 1
+  - slot: 19
+    sprite: {fileID: 21300000, guid: 2ade6a06420647042836c3811a0fefb6, type: 3}
+    color: {r: 0.91764706, g: 0.8862745, b: 0.8156863, a: 1}
+    type: 1
+    pixelsPerUnitMultiplier: 1
+    preserveAspect: 0
+  - slot: 20
+    sprite: {fileID: 21300000, guid: 3465fedea7c613d46a57bba02180e3a3, type: 3}
+    color: {r: 0.9411765, g: 0.41568628, b: 0.2509804, a: 1}
+    type: 0
+    pixelsPerUnitMultiplier: 1
+    preserveAspect: 1
+  - slot: 21
+    sprite: {fileID: 21300000, guid: 18e64e0084c07f04aae8a5c90a77d2a1, type: 3}
+    color: {r: 0.9490196, g: 0.68235296, b: 0.14117648, a: 1}
+    type: 0
+    pixelsPerUnitMultiplier: 1
+    preserveAspect: 1
+  - slot: 22
+    sprite: {fileID: 21300000, guid: 18e64e0084c07f04aae8a5c90a77d2a1, type: 3}
+    color: {r: 0.8509804, g: 0.29411766, b: 0.22745098, a: 1}
+    type: 0
+    pixelsPerUnitMultiplier: 1
+    preserveAspect: 1
+  - slot: 23
+    sprite: {fileID: 21300000, guid: 18e64e0084c07f04aae8a5c90a77d2a1, type: 3}
+    color: {r: 0.24705882, g: 0.4862745, b: 0.76862746, a: 1}
+    type: 0
+    pixelsPerUnitMultiplier: 1
+    preserveAspect: 1
+  - slot: 24
+    sprite: {fileID: 21300000, guid: b8944613eff8a9a458a19cf300ccab5b, type: 3}
+    color: {r: 0.9490196, g: 0.68235296, b: 0.14117648, a: 1}
+    type: 0
+    pixelsPerUnitMultiplier: 1
+    preserveAspect: 1
+  - slot: 25
+    sprite: {fileID: 21300000, guid: dd7d8b92ccbef1847b53befa3886ea6b, type: 3}
+    color: {r: 0.7882353, g: 0.7490196, b: 0.68235296, a: 1}
+    type: 0
+    pixelsPerUnitMultiplier: 1
+    preserveAspect: 1
+  - slot: 26
+    sprite: {fileID: 21300000, guid: a83e758fc5054ac42a504db0bb653e42, type: 3}
+    color: {r: 0.16470589, g: 0.14901961, b: 0.13333334, a: 1}
+    type: 0
+    pixelsPerUnitMultiplier: 1
+    preserveAspect: 1
+  - slot: 27
+    sprite: {fileID: 21300000, guid: c81e382e3555c5d41851317ff604be62, type: 3}
+    color: {r: 0.16470589, g: 0.14901961, b: 0.13333334, a: 1}
+    type: 0
+    pixelsPerUnitMultiplier: 1
+    preserveAspect: 1
+  - slot: 28
+    sprite: {fileID: 21300000, guid: 186770154b35a1c44a456b7c89823747, type: 3}
+    color: {r: 0.16470589, g: 0.14901961, b: 0.13333334, a: 1}
+    type: 0
+    pixelsPerUnitMultiplier: 1
+    preserveAspect: 1
+  - slot: 29
+    sprite: {fileID: 21300000, guid: 2798d14ba551f0d4a8e1895aa47e1e28, type: 3}
+    color: {r: 0.16470589, g: 0.14901961, b: 0.13333334, a: 1}
+    type: 0
+    pixelsPerUnitMultiplier: 1
+    preserveAspect: 1
+  - slot: 30
+    sprite: {fileID: 21300000, guid: ec16a5d603bb22744a4ef9472f4bfbc3, type: 3}
+    color: {r: 0.16470589, g: 0.14901961, b: 0.13333334, a: 1}
+    type: 0
+    pixelsPerUnitMultiplier: 1
+    preserveAspect: 1
+  - slot: 31
+    sprite: {fileID: 21300000, guid: 90775a40daefac14fb3e19251d5ea77d, type: 3}
+    color: {r: 0.94509804, g: 0.8862745, b: 0.7764706, a: 1}
+    type: 1
+    pixelsPerUnitMultiplier: 1
+    preserveAspect: 0
+  - slot: 32
+    sprite: {fileID: 21300000, guid: 90775a40daefac14fb3e19251d5ea77d, type: 3}
+    color: {r: 0.9411765, g: 0.41568628, b: 0.2509804, a: 1}
+    type: 1
+    pixelsPerUnitMultiplier: 1
+    preserveAspect: 0
+  - slot: 33
+    sprite: {fileID: 21300000, guid: d7ff2a95cb652e3469e5b9f5335f04e6, type: 3}
+    color: {r: 0.16470589, g: 0.14901961, b: 0.13333334, a: 0.12}
+    type: 0
+    pixelsPerUnitMultiplier: 1
+    preserveAspect: 0
+  - slot: 34
+    sprite: {fileID: 21300000, guid: f2daa74043bd67c4aa5e8fa8bb32a2d1, type: 3}
+    color: {r: 1, g: 0.9647059, b: 0.8980392, a: 1}
+    type: 1
+    pixelsPerUnitMultiplier: 1
+    preserveAspect: 0
+  texts:
+  - slot: 0
+    font: {fileID: 11400000, guid: e234e6c28d0008941b6c52753d50ec4e, type: 2}
+    color: {r: 0.16470589, g: 0.14901961, b: 0.13333334, a: 1}
+    size: 24
+    style: 0
+  - slot: 1
+    font: {fileID: 11400000, guid: 999efb83638e4234b99e7b485a2279af, type: 2}
+    color: {r: 0.16470589, g: 0.14901961, b: 0.13333334, a: 1}
+    size: 19
+    style: 0
+  - slot: 2
+    font: {fileID: 11400000, guid: 999efb83638e4234b99e7b485a2279af, type: 2}
+    color: {r: 0.41960785, g: 0.38039216, b: 0.34509805, a: 1}
+    size: 16
+    style: 0
+  - slot: 3
+    font: {fileID: 11400000, guid: e234e6c28d0008941b6c52753d50ec4e, type: 2}
+    color: {r: 0.16470589, g: 0.14901961, b: 0.13333334, a: 1}
+    size: 52
+    style: 0
+  - slot: 4
+    font: {fileID: 11400000, guid: e234e6c28d0008941b6c52753d50ec4e, type: 2}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 20
+    style: 0
+  - slot: 5
+    font: {fileID: 11400000, guid: e234e6c28d0008941b6c52753d50ec4e, type: 2}
+    color: {r: 0.18039216, g: 0.5137255, b: 0.45490196, a: 1}
+    size: 20
+    style: 0
+  - slot: 6
+    font: {fileID: 11400000, guid: e234e6c28d0008941b6c52753d50ec4e, type: 2}
+    color: {r: 0.8509804, g: 0.29411766, b: 0.22745098, a: 1}
+    size: 20
+    style: 0
+  - slot: 7
+    font: {fileID: 11400000, guid: 5591127b8a1b51b48804e4c9fbcc5d77, type: 2}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    size: 18
+    style: 0
+  mapRoad: {r: 0.86, g: 0.82, b: 0.74, a: 1}
+  mapRoute: {r: 0.18, g: 0.51, b: 0.45, a: 1}

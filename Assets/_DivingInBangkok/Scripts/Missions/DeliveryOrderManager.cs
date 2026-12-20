@@ -8,6 +8,17 @@ namespace DivingInBangkok
     {
         public enum State { Idle, Available, ToPickup, Collecting, ToDropoff, HandingOff, Completed, Failed, Cancelled }
 
+        /// <summary>ผลออเดอร์ที่จบแล้ว (ใช้ให้ดาวลูกค้า)</summary>
+        public struct DeliveryReport
+        {
+            public int orderId, reward;
+            public State result;
+            public float lateRatio, damageTaken;
+            public string customer;
+        }
+
+        public event System.Action<DeliveryReport> OrderFinished;
+
         [System.Serializable] private sealed class Route
         {
             public string restaurant, pickupLabel, customer;
@@ -34,7 +45,7 @@ namespace DivingInBangkok
         private Route route;
         private float meters, targetSeconds, elapsed, nextOffer;
         private float startingCondition, lowestCondition;
-        private int sequence, estimate;
+        private int sequence, estimate, lastReward;
         private string summary = "No deliveries yet.";
         private readonly List<string> history = new();
         private string lastFailure;
@@ -126,7 +137,7 @@ namespace DivingInBangkok
                     }
                     else
                     {
-                        int reward = CalculateReward();
+                        int reward = lastReward = CalculateReward();
                         if (wallet.CreditDelivery(OrderId, reward)) CompletedCount++;
                         summary = $"#{OrderId:000} · Delivered · {reward} THB";
                         End(State.Completed);
@@ -239,6 +250,14 @@ namespace DivingInBangkok
         {
             if (handoff.Playing) FinishHandoff();
             CurrentState = result;
+            bool carried = result == State.Completed || result == State.Failed;
+            OrderFinished?.Invoke(new DeliveryReport
+            {
+                orderId = OrderId, result = result, reward = result == State.Completed ? lastReward : 0,
+                lateRatio = targetSeconds > 0f ? elapsed / targetSeconds : 0f,
+                damageTaken = carried ? Mathf.Max(0f, startingCondition - lowestCondition) : 0f,
+                customer = route?.customer
+            });
             history.Insert(0, summary);
             if (history.Count > 3) history.RemoveAt(3);
             nextOffer = offerDelay;

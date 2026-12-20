@@ -25,7 +25,7 @@ namespace DivingInBangkok
 
         public string SafeStopProblem()
         {
-            if (!input.isActiveAndEnabled || input.ServiceControlsLocked || Time.timeScale <= 0f)
+            if (!input.isActiveAndEnabled || input.ServiceControlsLocked || (Time.timeScale <= 0f && !PhoneManager.PausedByPhone))
                 return "Finish the current interaction first.";
             if (!taxi.IsSeated) return "Return to the driver seat.";
             if (taxi.SpeedMetersPerSecond > stoppedSpeed ||
